@@ -3,6 +3,7 @@ import { writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { sidebar } from './sidebar'
 import { buildHelpMap } from './helpmap'
+import { buildHoiDap } from './hoidap'
 
 
 export default defineConfig({
@@ -18,7 +19,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Bắt đầu', link: '/bat-dau/gioi-thieu' },
-      { text: 'Câu hỏi thường gặp', link: '/hoi-dap/' }
+      { text: 'Câu hỏi thường gặp', link: '/hoi-dap/' },
+      { text: 'Trợ lý The Light', link: '/chat.html' } // mở khung chat nổi (Layout.vue), không sang trang
     ],
     sidebar,
     outline: { level: [2, 3], label: 'Trong trang này' },
@@ -75,6 +77,10 @@ export default defineConfig({
     const pages = await createContentLoader('**/*.md').load()
     const map = buildHelpMap(pages)
     writeFileSync(resolve(siteConfig.outDir, 'help-map.json'), JSON.stringify(map, null, 2), 'utf8')
+    // Dữ liệu chatbox (cũng dùng được cho bản chatbox AI sau này)
+    const pagesSrc = await createContentLoader('**/*.md', { includeSrc: true }).load()
+    const hoiDap = buildHoiDap(pagesSrc as any)
+    writeFileSync(resolve(siteConfig.outDir, 'hoi-dap.json'), JSON.stringify(hoiDap, null, 1), 'utf8')
   }
 })
 

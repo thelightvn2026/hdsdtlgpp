@@ -28,13 +28,22 @@ routes:
 3. Đọc dòng xem trước, ví dụ **1 Hộp = 10 Viên**. Kiểm tra cho đúng.
 4. Bấm **Lưu đơn vị tính**.
 
-::: warning Thêm đơn vị nhỏ hơn không làm lại được
-Chọn **Nhỏ hơn** sẽ đổi ĐVT gốc của sản phẩm và **không sửa lại được**. Hộp có dải vàng và hỏi lại trước khi lưu. Đọc kỹ trước khi đồng ý.
+## Nhập sai tỉ lệ quy đổi thì sửa thế nào? {#sai-ti-le}
+
+| Đã thêm | Sửa được không | Cách làm |
+|---|---|---|
+| Đơn vị **lớn hơn** (Vỉ, Hộp…) | **Được** | Vào [form hàng hóa](/khai-bao/them-sua-hang-hoa#don-vi-tinh), **xóa dòng ĐVT** nhập sai rồi thêm lại với tỉ lệ đúng. Tồn kho tính theo ĐVT gốc nên không bị ảnh hưởng. |
+| Đơn vị **nhỏ hơn** (Viên, ml…) | **Không hoàn tác được** | Lúc lưu, phần mềm đã **quy đổi toàn bộ tồn kho** sang đơn vị nhỏ mới (vd 5 Hộp × 10 → 50 Viên). Không xóa hay sửa tỉ lệ được nữa. Gọi hỗ trợ **08.1800.3233** nếu đã lỡ lưu sai. |
+
+::: danger Kiểm tra thật kỹ trước khi thêm đơn vị nhỏ hơn
+Chọn **Nhỏ hơn** sẽ đổi ĐVT gốc và quy đổi ngay số tồn của sản phẩm. Hộp có dải vàng và hỏi lại trước khi lưu: đọc dòng xem trước (vd **1 Hộp = 10 Viên**), đếm lại số viên trong một hộp thật rồi mới bấm đồng ý.
 :::
+
 
 ## Lỗi hay gặp
 
 | Hiện tượng | Cách xử lý |
 |---|---|
 | Không thấy mục Thêm ĐVT khi chuột phải | Phiếu đang ở trạng thái **Đang xem**. Bấm **Sửa phiếu**. |
-| Nhập nhầm tỉ lệ | Sửa trong [form hàng hóa](/khai-bao/them-sua-hang-hoa#don-vi-tinh) (với đơn vị lớn hơn). |
+| Nhập nhầm tỉ lệ đơn vị lớn hơn | Xóa dòng ĐVT đó trong [form hàng hóa](/khai-bao/them-sua-hang-hoa#don-vi-tinh) rồi thêm lại. |
+| Nhập nhầm tỉ lệ đơn vị nhỏ hơn | Không hoàn tác được vì tồn kho đã quy đổi. Xem [mục này](#sai-ti-le), gọi hỗ trợ. |

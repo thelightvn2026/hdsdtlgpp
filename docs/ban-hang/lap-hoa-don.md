@@ -25,28 +25,32 @@ Màn Bán hàng mở ở **tab mới** của trình duyệt, mở được **nhi
 Dải xanh trên cùng:
 
 - 🏠 **Về trang chủ**.
-- **Hóa đơn 1, Hóa đơn 2…**: bấm **+** để mở thêm hóa đơn (tối đa 10), **×** để đóng.
+- **Hóa đơn 1, Hóa đơn 2…** (1): mỗi tab là một hóa đơn. Bấm **+** (2) để mở thêm hóa đơn (tối đa 10), **×** để đóng.
 - Bên phải: chi nhánh và tài khoản đang bán.
 
 ## Các bước bán hàng
 
 ### 1. Khách hàng
 
-- Gõ tên hoặc số điện thoại vào ô **Khách hàng**. Khách lẻ thì có thể bỏ trống.
-- **+**: thêm khách mới (xem [Khách hàng](/khai-bao/khach-hang#them)).
-- Biểu tượng đồng hồ: [lịch sử mua hàng](/ban-hang/lich-su-khach) <span class="the the--pro">Bản PRO</span>.
+- Gõ tên hoặc số điện thoại vào ô **Khách hàng** (3). Khách lẻ thì để khách mặc định.
+- Biểu tượng đồng hồ (4): [lịch sử mua hàng](/ban-hang/lich-su-khach) <span class="the the--pro">Bản PRO</span>.
+- **+** (5): thêm khách mới (xem [Khách hàng](/khai-bao/khach-hang#them)).
 - Chọn khách xong, ô **Điểm** hiện điểm tích lũy; chân trang hiện **Còn nợ** nếu khách đang nợ.
 
 Các ô khác: **Số phiếu** (tự sinh), **Ngày bán**, **HTTT**, **Người bán**.
+
+<Anh src="/anh/ban-hang/ban-hang-buoc-1.jpg" alt="Bước 1: (1) tab hóa đơn, (2) mở thêm hóa đơn, (3) khách hàng, (4) lịch sử mua, (5) thêm khách mới" />
 
 ### 2. Thêm thuốc
 
 Khung thêm thuốc (nền xanh nhạt):
 
-1. **Tìm sản phẩm** (<kbd>F3</kbd>): gõ tên, mã hoặc quét mã vạch → <kbd>Enter</kbd>. Nút ⟳ cạnh ô để **làm mới danh mục** (khi vừa thêm sản phẩm ở máy khác).
-2. Chọn **ĐVT**.
-3. Chọn **Số lô / HSD**: danh sách hiện tồn của từng lô; lô hạn gần nhất ở trên.
-4. Nhập **SL**, kiểm tra **Giá bán**, **VAT** → <kbd>Enter</kbd> để thêm dòng.
+1. **Tìm sản phẩm** (1, phím <kbd>F3</kbd>): gõ tên, mã hoặc quét mã vạch → <kbd>Enter</kbd>. Nút ⟳ cạnh ô để **làm mới danh mục** (khi vừa thêm sản phẩm ở máy khác).
+2. **ĐVT** (2) tự chọn theo đơn vị mặc định bán; đổi nếu khách mua theo Vỉ, Hộp.
+3. **Số lô / Hạn dùng** (3) tự chọn lô **hạn gần nhất**. Nhãn trên ô ghi **Tồn: N** của lô đang chọn; số trong ngoặc ở mỗi lô là tồn của lô đó. Bấm mở danh sách để chọn lô khác.
+4. Con trỏ nhảy sang **Số lượng** (4): gõ số, kiểm tra **Giá bán** rồi <kbd>Enter</kbd> để thêm dòng. Con trỏ quay về ô tìm cho thuốc tiếp theo.
+
+<Anh src="/anh/ban-hang/ban-hang-buoc-2.jpg" alt="Bước 2: (1) tìm thuốc, (2) ĐVT, (3) chọn số lô và xem tồn, (4) số lượng và giá bán" />
 
 Các nút cạnh khung:
 
@@ -63,19 +67,24 @@ Rê chuột lên các nút biểu tượng để xem chú thích.
 
 ### 3. Sửa trong bảng
 
-- Ô **gạch chân xanh** sửa được: ĐVT, lô, SL, giá bán, % CK, chỉ dẫn (cách dùng in trên hóa đơn).
-- Thùng rác để xóa dòng. Dòng khuyến mại, quà tặng có nhãn **KM** / **QT**.
-- **Chuột phải** vào dòng: Thêm ĐVT, Sửa sản phẩm, [Xem tồn các kho](/kho/ton-cac-chi-nhanh).
+- Ô **gạch chân xanh** (1) sửa được ngay trên dòng: ĐVT, lô, SL, giá bán, % CK.
+- **Chỉ dẫn** (4): cách dùng in trên hóa đơn, vd "Ngày 2 lần, mỗi lần 1 viên sau ăn".
+- **Chuột phải** vào dòng (2): **Thêm ĐVT**, [Xem tồn các kho](/kho/ton-cac-chi-nhanh) (có tài khoản thấy thêm Sửa sản phẩm).
+- Thùng rác (3) để xóa dòng, bấm **Đồng ý** ở ô hỏi. Dòng khuyến mại, quà tặng có nhãn **KM** / **QT**.
+
+<Anh src="/anh/ban-hang/ban-hang-buoc-3.jpg" alt="Bước 3: (1) dòng thuốc sửa được, (2) menu chuột phải, (3) xóa dòng, (4) chỉ dẫn cách dùng" />
 
 ### 4. Thu tiền và lưu
 
 Chân trang dính dưới đáy màn hình:
 
-- **Chẩn đoán – ghi chú**, **Điểm SD** (điểm khách dùng), **Tổng tiền**, **Tiền đổi điểm**, **CK**, **VAT**, **Tiền phải thu**, **Khách trả**.
-- Bấm **Lưu** (<kbd>F6</kbd>) hoặc **Lưu & in** (<kbd>F7</kbd>).
-- Khách trả thiếu: phần còn lại ghi vào **công nợ** của khách (cần chọn khách).
+- **Tiền phải thu** (1, chữ đỏ) = tổng tiền − chiết khấu − tiền đổi điểm (+ VAT nếu có).
+- **Khách trả** (2): số tiền khách đưa thực tế. Thường tự bằng tiền phải thu; khách trả thiếu thì sửa lại, phần còn thiếu ghi vào **công nợ** của khách (phải chọn đúng khách, không dùng khách lẻ).
+- **Tiền thừa (F5)** (3): mở hộp tính tiền trả lại khách (xem [bên dưới](#tien-thua)).
+- Bấm **Lưu** (4, <kbd>F6</kbd>) hoặc **Lưu & in** (5, <kbd>F7</kbd>). Lưu xong hàng trừ khỏi kho, tài khoản liên thông gửi lên Dược quốc gia.
+- **Chẩn đoán – ghi chú** (6): ghi chú in kèm hóa đơn. **Điểm SD**: số điểm khách muốn dùng để trừ tiền.
 
-<Anh src="/anh/ban-hang/lap-hoa-don-02.jpg" alt="Chân trang bán hàng: tiền phải thu, khách trả, các nút lưu" />
+<Anh src="/anh/ban-hang/ban-hang-buoc-4.jpg" alt="Bước 4: (1) tiền phải thu, (2) khách trả, (3) tiền thừa F5, (4) Lưu F6, (5) Lưu và in F7, (6) chẩn đoán, ghi chú" />
 
 Các ô tích và nút ở chân trang:
 
@@ -141,4 +150,6 @@ Khách mua lại đúng đơn lần trước:
 | Tìm không ra thuốc vừa thêm ở máy khác | Bấm ⟳ cạnh ô Tìm sản phẩm để làm mới danh mục. |
 | Lô không đủ tồn | Chọn thêm lô khác (thêm dòng thứ 2), hoặc kiểm tra phiếu nhập chưa lưu. |
 | Không lưu được khi khách trả thiếu | Phải chọn khách hàng thì mới ghi nợ được. |
+| Bấm Enter báo "Sản phẩm chưa được chọn" | Ô tìm đang trống: gõ tên thuốc và chọn trong danh sách gợi ý trước. |
+| Nhãn **Tồn:** trống, không chọn được lô | Thuốc đã hết hàng ở chi nhánh này. Kiểm tra phiếu nhập hoặc [tồn các kho](/kho/ton-cac-chi-nhanh). |
 | Không thấy nút In phiếu | Chỉ hiện với phiếu đã lưu; phiếu mới dùng **Lưu & in** (<kbd>F7</kbd>). |

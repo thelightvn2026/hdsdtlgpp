@@ -80,4 +80,5 @@ Khi **sửa** sản phẩm đã có, hộp có tên **Sửa thông tin sản ph�
 |---|---|
 | Không lưu được, ô Tên / Nhóm viền đỏ | Nhập đủ các ô có dấu *. |
 | Bán ra giá sai theo đơn vị | Kiểm tra **Tỉ lệ quy đổi** và giá ở từng dòng ĐVT; xem dòng tóm tắt quy đổi dưới bảng. |
-| Muốn đổi ĐVT gốc sang đơn vị nhỏ hơn | Dùng hộp [Thêm đơn vị tính](/kho/them-don-vi-tinh), chọn **Nhỏ hơn**. Thao tác này không làm lại được, đọc kỹ lưu ý trước khi lưu. |
+| Nhập sai tỉ lệ ở đơn vị **lớn hơn** (Vỉ, Hộp) | **Xóa dòng ĐVT** đó rồi thêm lại với tỉ lệ đúng. |
+| Muốn đổi ĐVT gốc sang đơn vị nhỏ hơn | Dùng hộp [Thêm đơn vị tính](/kho/them-don-vi-tinh), chọn **Nhỏ hơn**. Lúc lưu, tồn kho được **quy đổi ngay** sang đơn vị mới nên **không hoàn tác được** nếu sai tỉ lệ ([xem thêm](/kho/them-don-vi-tinh#sai-ti-le)). |

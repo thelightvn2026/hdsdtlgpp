@@ -23,20 +23,28 @@ Ghi hàng mua về từ nhà cung cấp: thuốc gì, số lô, hạn dùng, s�
 
 | Ô | Ghi chú |
 |---|---|
-| **Nhà cung cấp** | Chọn trong danh sách. Chưa có thì bấm **+ Thêm nhà cung cấp mới** ở cuối danh sách. |
+| **Nhà cung cấp** (1) | Chọn trong danh sách, gõ vài chữ để lọc. Chưa có thì bấm **+ Thêm nhà cung cấp mới** ở cuối danh sách. |
 | **Số phiếu** | Tự sinh. |
-| **Số hóa đơn** | Số trên hóa đơn của nhà cung cấp. |
-| **Ngày nhập** | Mặc định hôm nay. |
-| **HTTT** | Hình thức thanh toán (Tiền mặt, Chuyển khoản…). |
+| **Số hóa đơn** (2) | Số trên hóa đơn của nhà cung cấp, để sau này đối chiếu. |
+| **Ngày nhập** (3) | Mặc định lúc mở phiếu. Nhập bù hàng hôm trước thì sửa lại ngày. |
+| **HTTT** (4) | Hình thức thanh toán (Tiền mặt, Chuyển khoản…). |
 | **Người nhập** | Mặc định tài khoản đang dùng. |
+
+<Anh src="/anh/nhap-hang/phieu-nhap-buoc-1.jpg" alt="Bước 1: (1) Nhà cung cấp, (2) Số hóa đơn, (3) Ngày nhập, (4) Hình thức thanh toán" />
 
 ### 2. Thêm hàng vào phiếu
 
 Khung thêm hàng (nền xanh nhạt):
 
-1. **Tìm sản phẩm** (<kbd>F3</kbd>): gõ tên, mã hoặc quét mã vạch, chọn sản phẩm, <kbd>Enter</kbd>.
-2. Chọn **ĐVT**, nhập **Số lô**, **Hạn dùng**, **Số lượng**, **Giá nhập**. <kbd>Enter</kbd> để sang ô tiếp.
-3. <kbd>Enter</kbd> ở ô cuối để thêm dòng vào bảng. Con trỏ quay về ô tìm, nhập tiếp mặt hàng sau.
+1. **Tìm sản phẩm** (1, phím <kbd>F3</kbd>): gõ tên, mã, số đăng ký hoặc quét mã vạch. Danh sách gợi ý hiện tên, SĐK, hãng, quy cách; chọn đúng thuốc rồi <kbd>Enter</kbd>. Con trỏ nhảy sang ô **Số lô**.
+2. Điền các ô (2), bấm chuột vào từng ô:
+   - **ĐVT**: đơn vị trên hóa đơn (Viên, Hộp…). Chưa có đơn vị đó thì xem [Thêm đơn vị tính](/kho/them-don-vi-tinh).
+   - **Số lô**, **Hạn dùng** (gõ `31122028` hoặc `31/12/2028`).
+   - **Số lượng** theo ĐVT đã chọn.
+   - **Giá nhập**: phần mềm tự điền giá nhập lần trước, sửa nếu giá mới khác.
+3. Bấm <kbd>Enter</kbd> ở ô **Giá nhập** để thêm dòng vào bảng. Con trỏ quay về ô tìm, nhập tiếp mặt hàng sau.
+
+<Anh src="/anh/nhap-hang/phieu-nhap-buoc-2.jpg" alt="Bước 2: (1) tìm sản phẩm, (2) điền ĐVT, số lô, hạn dùng, số lượng, giá nhập rồi Enter" />
 
 Các nút cạnh khung:
 
@@ -46,21 +54,29 @@ Các nút cạnh khung:
 
 ### 3. Sửa trong bảng
 
-- Sửa ĐVT, số lô, hạn dùng, số lượng, giá, % chiết khấu… ngay trong bảng.
-- Thùng rác để xóa dòng.
-- **Chuột phải** vào dòng: **Thêm ĐVT** (xem [Thêm đơn vị tính](/kho/them-don-vi-tinh)), **Sửa sản phẩm**, **Xem tồn các kho**.
+- Các ô **gạch chân xanh** (1) sửa được ngay trong bảng: ĐVT, số lô, hạn dùng, số lượng, giá nhập, giá bán lẻ, %CK, %VAT. Bấm vào ô, sửa, <kbd>Enter</kbd>.
+- Chữ **(Chọn)** cạnh tên thuốc đánh dấu dòng đang chọn.
+- **Chuột phải** vào dòng (2): **Thêm ĐVT** (xem [Thêm đơn vị tính](/kho/them-don-vi-tinh)), **Sửa sản phẩm**, **Xem tồn các kho**.
+- Thùng rác (3) để xóa dòng, bấm **Đồng ý** ở ô hỏi.
+
+<Anh src="/anh/nhap-hang/phieu-nhap-buoc-3.jpg" alt="Bước 3: (1) dòng hàng sửa được trong bảng, (2) menu chuột phải, (3) xóa dòng" />
 
 ### 4. Chân trang và lưu
 
 Chân trang luôn nằm dưới đáy màn hình:
 
-- **Ghi chú**, **Tổng tiền**, **Chiết khấu**, **VAT**, **Tiền phải trả**, **Tiền thanh toán** (số đã trả nhà cung cấp; phần còn lại thành công nợ).
-- Ô tích **Giá đã có VAT**: tích nếu giá nhập đã gồm thuế.
-- Bấm **Lưu** (<kbd>F6</kbd>) hoặc **Lưu & in** (<kbd>F7</kbd>).
+- **Tổng tiền**, **Chiết khấu**, **VAT** tự cộng từ bảng.
+- **Tiền phải trả** (1) = tổng tiền + VAT − chiết khấu.
+- **Tiền thanh toán** (2): số tiền **đã trả** nhà cung cấp lúc nhập. Phần còn thiếu (phải trả − thanh toán) thành **công nợ** với nhà cung cấp.
+  - Nếu bật thiết lập trả đủ, ô này tự bằng Tiền phải trả. Mua nợ thì sửa lại số đã trả (vd `0` nếu chưa trả đồng nào).
+  - Sau khi lưu, ô này **bị khóa**; trả nợ sau thì dùng [Phiếu chi](/thu-chi/quan-ly-thu-chi).
+- Ô tích **Giá đã có VAT** (3): tích nếu giá nhập đã gồm thuế, phần mềm không cộng VAT thêm nữa.
+- Bấm **Lưu** (4, <kbd>F6</kbd>) hoặc **Lưu & in** (5, <kbd>F7</kbd>). Lưu xong hàng vào tồn kho ngay.
+
+<Anh src="/anh/nhap-hang/phieu-nhap-buoc-4.jpg" alt="Bước 4: (1) Tiền phải trả, (2) Tiền thanh toán, (3) Giá đã có VAT, (4) Lưu F6, (5) Lưu và in F7" />
 
 Các nút khác: **Nhập từ HĐĐT** (chỉ với phiếu mới, xem [Nhập từ hóa đơn điện tử](/nhap-hang/nhap-tu-hddt)), **Thêm ĐVT**, **In mã vạch**; với phiếu đã lưu có thêm **In BBKN** (biên bản kiểm nhập) và **In phiếu**.
 
-<Anh src="/anh/nhap-hang/lap-phieu-nhap-02.jpg" alt="Chân trang phiếu nhập: tổng tiền, VAT, các nút In và Lưu" />
 
 ## Xem và sửa phiếu đã lưu {#sua-phieu}
 
@@ -91,5 +107,6 @@ Phiếu đang làm được tự lưu tạm trên máy khoảng 1 giây sau mỗ
 | Không thấy nút In phiếu, In BBKN | Hai nút này chỉ hiện sau khi phiếu đã lưu. |
 | Không thấy nút Nhập từ HĐĐT | Nút chỉ có ở phiếu mới và tài khoản có quyền hóa đơn điện tử. |
 | ĐVT nhập (Hộp) chưa có trong sản phẩm | Chuột phải dòng › **Thêm ĐVT**, chọn **Lớn hơn**, nhập tỉ lệ. |
+| Nhập sai tỉ lệ khi thêm ĐVT | Đơn vị **lớn hơn**: xóa ĐVT đó trong form hàng hóa rồi tạo lại. Đơn vị **nhỏ hơn**: tồn kho đã quy đổi, **không hoàn tác được** ([xem thêm](/kho/them-don-vi-tinh#sai-ti-le)). |
 | Báo "Hạn dụng không đúng định dạng(dd/mm/yyyy)" | Nhập hạn dùng đúng dạng ngày/tháng/năm, vd 31/12/2027. |
 | Nhập nhầm hạn dùng đã qua | Phần mềm **không chặn** hàng đã hết hạn. Kiểm tra cột Hạn dùng trước khi lưu, sửa ngay trong bảng nếu sai. |

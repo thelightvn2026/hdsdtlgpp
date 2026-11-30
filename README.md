@@ -59,6 +59,46 @@ dqg: true                   # nhãn "Tài khoản liên thông DQG"
 - Ảnh: `<Anh src="/anh/khai-bao/danh-muc-san-pham-01.jpg" alt="Mô tả" />`. Chưa có file ảnh thì hiện khung "Ảnh chờ chụp".
 - Chỗ cần kiểm tra lại trên phần mềm thật: ghi `<!-- KIỂM TRA: ... -->`.
 
+## Chatbox (trợ lý hỏi đáp, không dùng AI)
+
+- Trang: `/chat.html` (khung gọn ~380×560 để nhúng vào góc phần mềm). Nút "Trợ lý The Light" trên thanh menu (mở khung chat nổi) của site.
+- **Dữ liệu lấy từ chính các trang hướng dẫn**, sinh lúc build (`docs/.vitepress/hoidap.ts`):
+  câu trong Câu hỏi thường gặp (`### ... {#id}`), từng dòng bảng **Lỗi hay gặp**, các mục `##`/`###`, đoạn "Dùng để làm gì".
+  Bản build có thêm `hoi-dap.json` (dùng lại được cho chatbox AI sau này).
+- Tìm kiếm không dấu (MiniSearch) chạy trên trình duyệt, không cần máy chủ.
+- Thêm cách hỏi khác cho một trang: frontmatter `hoi: ["nhập hàng tồn", "khai báo tồn ban đầu"]`.
+- Gợi ý theo màn hình: `/chat.html?route=/apply/exportUpdateAdd`, hoặc khi người dùng đổi màn, phần mềm gửi vào iframe:
+
+```js
+iframe.contentWindow.postMessage({ type: 'tlgpp-route', route: this.$route.path }, '*')
+```
+
+### Gắn vào góc phần mềm (kho giao diện, cần duyệt riêng)
+
+Nút tròn cố định ở **góc dưới bên trái** (góc phải có nút Lưu F6/F7 của các màn phiếu), bấm mở khung `iframe` tới `chat.html`:
+
+```vue
+<!-- App.vue -->
+<div class="chat-bubble" :class="{ mo: moChat }">
+  <iframe v-if="daMoChat" v-show="moChat" ref="chatFrame" :src="linkChat" title="Trợ lý The Light" />
+  <button @click="moChat = !moChat; daMoChat = true" v-tooltip.right="'Trợ lý The Light'">
+    <i :class="moChat ? 'pi pi-times' : 'pi pi-comments'" />
+  </button>
+</div>
+```
+
+```js
+data: () => ({ moChat: false, daMoChat: false }),
+computed: { linkChat() { return process.env.VUE_APP_URL_HDSD + '/chat.html?route=' + encodeURIComponent(this.$route.path) } },
+watch: { '$route.path'(r) { this.$refs.chatFrame?.contentWindow?.postMessage({ type: 'tlgpp-route', route: r }, '*') } }
+```
+
+```css
+.chat-bubble { position: fixed; left: 16px; bottom: 16px; z-index: 1000; }
+.chat-bubble iframe { width: 380px; height: 560px; border: 0; border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.18); margin-bottom: 8px; display: block; }
+.chat-bubble button { width: 48px; height: 48px; border-radius: 50%; border: 0; background: #2f63ed; color: #fff; font-size: 20px; cursor: pointer; }
+```
+
 ## Nhúng vào phần mềm (mở đúng hướng dẫn của từng màn hình)
 
 ### Địa chỉ gọi

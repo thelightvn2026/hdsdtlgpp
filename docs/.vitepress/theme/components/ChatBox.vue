@@ -1,0 +1,423 @@
+<script setup lang="ts">
+// Trợ lý hỏi đáp TL GPP – bản KHÔNG dùng AI.
+// Tìm trong dữ liệu sinh từ các trang hướng dẫn (hoidap.data.ts), không dấu, chạy trên trình duyệt.
+// Gợi ý theo màn hình: ?route=/apply/exportUpdateAdd  hoặc phần mềm gửi
+//   window.postMessage({ type: 'tlgpp-route', route: '/declare/product' }, '*')
+import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
+import { useRouter, withBase } from 'vitepress'
+import MiniSearch from 'minisearch'
+import { data as hoiDap } from '../../hoidap.data'
+import { data as helpMap } from '../../helpmap.data'
+import { timTrang } from '../../helpmap'
+
+type HoiDap = (typeof hoiDap)[number]
+type TinNhan = { ai: 'ban' | 'tro-ly'; html?: string; text?: string; goiY?: HoiDap[]; link?: string; tenLink?: string }
+
+const HOTLINE = '08.1800.3233' // hiện cho người dùng
+const HOTLINE_TEL = '0818003233' // dùng cho link gọi
+
+// trongSite: chatbox nổi ngay trong site hướng dẫn (không phải trang /chat.html riêng)
+//   trang: địa chỉ trang hướng dẫn đang xem (vd /nhap-hang/nhap-ton-dau-ky.html) để gợi ý theo trang
+const props = defineProps<{ trongSite?: boolean; trang?: string }>()
+const emit = defineEmits<{ (e: 'dong'): void; (e: 'di'): void }>()
+const router = useRouter()
+
+function boDau(s: string) {
+  return s
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'D')
+    .toLowerCase()
+}
+
+// Từ quá phổ biến, bỏ khi tìm để kết quả sát hơn
+const TU_BO = new Set(['the', 'nao', 'lam', 'sao', 'o', 'dau', 'cach', 'khi', 'thi', 'co', 'duoc', 'khong', 'cho', 'toi', 'minh', 'em', 'anh', 'chi', 'gi', 'la', 'va', 'de', 'cua', 'mot', 'nhu', 'bang', 'tren', 'vao', 'ra', 'muon', 'can', 'phai', 'hay', 'nhe', 'a', 'oi', 'giup'])
+
+const search = new MiniSearch<HoiDap>({
+  idField: 'id',
+  fields: ['q', 'khac', 'trang', 'aText'],
+  storeFields: ['id'],
+  processTerm: (t) => {
+    const x = boDau(t)
+    return x.length < 1 || TU_BO.has(x) ? null : x
+  },
+  searchOptions: { boost: { q: 3, khac: 3, trang: 1.5, aText: 1 }, fuzzy: 0.2, prefix: true, combineWith: 'OR' }
+})
+const byId = new Map<string, HoiDap>()
+search.addAll(
+  hoiDap.map((x) => {
+    byId.set(x.id, x)
+    return { ...x, aText: x.a.replace(/<[^>]+>/g, ' ') } as any
+  })
+)
+
+const route = ref('')
+const tinNhan = ref<TinNhan[]>([])
+const nhap = ref('')
+const khungTin = ref<HTMLElement | null>(null)
+const oNhap = ref<HTMLInputElement | null>(null)
+
+const trangHienTai = computed(() => {
+  if (props.trang) return props.trang.replace(/[?#].*$/, '')
+  if (!route.value) return ''
+  const u = timTrang(helpMap, route.value)
+  return u ? u.split('#')[0] : ''
+})
+
+const tenManHinh = computed(() => {
+  const t = hoiDap.find((x) => x.loai === 'trang' && x.url === trangHienTai.value)
+  return t ? t.trang : ''
+})
+
+function goiYTheoMan(): HoiDap[] {
+  const p = trangHienTai.value
+  if (p) {
+    const cuaTrang = hoiDap.filter((x) => x.url.split('#')[0] === p)
+    const muc = cuaTrang.filter((x) => x.loai === 'muc').slice(0, 4)
+    const loi = cuaTrang.filter((x) => x.loai === 'loi').slice(0, 2)
+    const kq = [...muc, ...loi]
+    if (kq.length) return kq
+  }
+  return hoiDap.filter((x) => x.loai === 'hoi').slice(0, 6)
+}
+
+function cuon() {
+  nextTick(() => {
+    const el = khungTin.value
+    if (el) el.scrollTop = el.scrollHeight
+  })
+}
+
+function loiChao() {
+  const ten = tenManHinh.value
+  tinNhan.value.push({
+    ai: 'tro-ly',
+    html: ten
+      ? `<p>Chào anh/chị 👋 Anh/chị đang ở màn <b>${ten}</b>. Có thể hỏi em, hoặc bấm một câu gợi ý:</p>`
+      : '<p>Chào anh/chị 👋 Em là Trợ lý The Light, hướng dẫn dùng phần mềm TL GPP. Gõ câu hỏi (có dấu hay không dấu đều được), hoặc bấm một câu gợi ý:</p>',
+    goiY: goiYTheoMan()
+  })
+  cuon()
+}
+
+function traLoi(x: HoiDap, cauHoi?: string) {
+  tinNhan.value.push({ ai: 'ban', text: cauHoi || x.q })
+  const tieuDe = x.loai === 'loi' ? `<p class="cb-tieu-de">⚠️ ${x.q}</p>` : x.loai === 'hoi' ? '' : `<p class="cb-tieu-de">${x.q}</p>`
+  tinNhan.value.push({ ai: 'tro-ly', html: tieuDe + x.a, link: x.url, tenLink: x.trang })
+  cuon()
+}
+
+function gui() {
+  const q = nhap.value.trim()
+  if (!q) return
+  nhap.value = ''
+  const p = trangHienTai.value
+  const kq = search.search(q, {
+    boostDocument: (id) => {
+      const x = byId.get(String(id))
+      if (!x) return 1
+      let b = x.loai === 'hoi' ? 1.3 : x.loai === 'loi' ? 1.1 : 1
+      if (p && x.url.split('#')[0] === p) b *= 1.4
+      return b
+    }
+  })
+  if (!kq.length) {
+    tinNhan.value.push({ ai: 'ban', text: q })
+    tinNhan.value.push({
+      ai: 'tro-ly',
+      html: `<p>Em chưa tìm thấy hướng dẫn cho câu này 😥. Anh/chị thử gõ ngắn hơn (vd "nhập tồn đầu kỳ", "khách nợ"), hoặc gọi hỗ trợ <a href="tel:${HOTLINE_TEL}"><b>${HOTLINE}</b></a>.</p>`,
+      goiY: goiYTheoMan().slice(0, 3)
+    })
+    cuon()
+    return
+  }
+  const dau = byId.get(String(kq[0].id))!
+  traLoi(dau, q)
+  const khac = kq
+    .slice(1)
+    .map((r) => byId.get(String(r.id))!)
+    .filter((x) => x && x.url !== dau.url)
+    .slice(0, 3)
+  if (khac.length) {
+    tinNhan.value.push({ ai: 'tro-ly', html: '<p>Có thể anh/chị cũng cần:</p>', goiY: khac })
+    cuon()
+  }
+}
+
+function lamMoi() {
+  tinNhan.value = []
+  loiChao()
+  oNhap.value?.focus()
+}
+
+// Link trong câu trả lời: mở trang hướng dẫn đầy đủ ở tab mới
+function moLink(e: MouseEvent) {
+  const a = (e.target as HTMLElement).closest('a') as HTMLAnchorElement | null
+  if (!a) return
+  const href = a.getAttribute('href') || ''
+  if (href.startsWith('tel:')) return
+  e.preventDefault()
+  if (props.trongSite) {
+    router.go(withBase(href))
+    emit('di')
+    return
+  }
+  window.open(withBase(href.includes('?') ? href : href.replace(/(#|$)/, '?nhung=0$1')), '_blank', 'noopener')
+}
+
+function linkDayDu(u: string) {
+  if (props.trongSite) return withBase(u)
+  return withBase(u.replace(/(#|$)/, '?nhung=0$1'))
+}
+
+function nhanTin(e: MessageEvent) {
+  const d = e.data
+  if (!d || d.type !== 'tlgpp-route' || typeof d.route !== 'string') return
+  if (d.route === route.value) return
+  const cu = trangHienTai.value
+  route.value = d.route
+  if (trangHienTai.value && trangHienTai.value !== cu) {
+    tinNhan.value.push({ ai: 'tro-ly', html: `<p>Anh/chị vừa chuyển sang màn <b>${tenManHinh.value}</b>. Gợi ý:</p>`, goiY: goiYTheoMan() })
+    cuon()
+  }
+}
+
+onMounted(() => {
+  const qs = new URLSearchParams(window.location.search)
+  route.value = qs.get('route') || ''
+  window.addEventListener('message', nhanTin)
+  loiChao()
+})
+onBeforeUnmount(() => window.removeEventListener('message', nhanTin))
+</script>
+
+<template>
+  <div class="cb" :class="{ 'cb--noi': trongSite }">
+    <header class="cb-dau">
+      <div class="cb-dau__ten">
+        <span class="cb-dau__icon">💬</span>
+        <div>
+          <b>Trợ lý The Light</b>
+        </div>
+      </div>
+      <div class="cb-dau__nut">
+        <button class="cb-nut-nho" title="Bắt đầu lại" @click="lamMoi">↻</button>
+        <button v-if="trongSite" class="cb-nut-nho" title="Đóng" aria-label="Đóng trợ lý" @click="emit('dong')">✕</button>
+      </div>
+    </header>
+
+    <div ref="khungTin" class="cb-tin" @click="moLink">
+      <div v-for="(m, i) in tinNhan" :key="i" class="cb-dong" :class="m.ai === 'ban' ? 'cb-dong--ban' : 'cb-dong--tl'">
+        <div class="cb-bong">
+          <template v-if="m.text">{{ m.text }}</template>
+          <div v-else v-html="m.html" />
+          <a v-if="m.link && trongSite" class="cb-xem" :href="linkDayDu(m.link)" @click.stop.prevent="router.go(linkDayDu(m.link)); emit('di')">Xem hướng dẫn: {{ m.tenLink }} →</a>
+          <a v-else-if="m.link" class="cb-xem" :href="linkDayDu(m.link)" target="_blank" rel="noopener" @click.stop>Xem hướng dẫn: {{ m.tenLink }} ↗</a>
+          <div v-if="m.goiY && m.goiY.length" class="cb-goi-y">
+            <button v-for="g in m.goiY" :key="g.id" class="cb-chip" @click.stop="traLoi(g)">{{ g.loai === 'loi' ? '⚠️ ' : '' }}{{ g.q }}</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <form class="cb-nhap" @submit.prevent="gui">
+      <input ref="oNhap" v-model="nhap" placeholder="Gõ câu hỏi, vd: nhập tồn đầu kỳ" aria-label="Câu hỏi" />
+      <button type="submit" :disabled="!nhap.trim()">Gửi</button>
+    </form>
+    <div class="cb-chan">Cần người hỗ trợ? Gọi <a :href="'tel:' + HOTLINE_TEL">{{ HOTLINE }}</a></div>
+  </div>
+</template>
+
+<style scoped>
+.cb {
+  --xanh: #2f63ed;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-height: 100vh;
+  font-family: Roboto, 'Segoe UI', Arial, sans-serif;
+  font-size: 14px;
+  color: #172033;
+  background: #f4f6fb;
+}
+.cb--noi {
+  height: 100%;
+  max-height: 100%;
+}
+.cb-dau__nut {
+  display: flex;
+  gap: 6px;
+}
+.cb-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: var(--xanh);
+  color: #fff;
+}
+.cb-dau__ten {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.cb-dau__ten small {
+  display: block;
+  opacity: 0.85;
+  font-size: 11px;
+}
+.cb-dau__icon {
+  font-size: 22px;
+}
+.cb-nut-nho {
+  background: rgba(255, 255, 255, 0.18);
+  border: 0;
+  color: #fff;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+}
+.cb-tin {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+}
+.cb-dong {
+  display: flex;
+  margin-bottom: 10px;
+}
+.cb-dong--ban {
+  justify-content: flex-end;
+}
+.cb-bong {
+  max-width: 88%;
+  padding: 8px 11px;
+  border-radius: 12px;
+  line-height: 1.5;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(23, 32, 51, 0.08);
+}
+.cb-dong--ban .cb-bong {
+  background: var(--xanh);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+.cb-dong--tl .cb-bong {
+  border-bottom-left-radius: 4px;
+}
+.cb-bong :deep(p) {
+  margin: 0 0 6px;
+}
+.cb-bong :deep(p:last-child) {
+  margin-bottom: 0;
+}
+.cb-bong :deep(ol),
+.cb-bong :deep(ul) {
+  margin: 4px 0 6px;
+  padding-left: 20px;
+}
+.cb-bong :deep(ol) {
+  list-style: decimal;
+}
+.cb-bong :deep(ul) {
+  list-style: disc;
+}
+.cb-bong :deep(li) {
+  margin: 2px 0;
+}
+.cb-bong :deep(a) {
+  color: var(--xanh);
+}
+.cb-bong :deep(kbd) {
+  border: 1px solid #c9d2e3;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  padding: 0 5px;
+  font-size: 12px;
+  background: #f4f6fb;
+}
+.cb-bong :deep(.cb-tieu-de) {
+  font-weight: 600;
+}
+.cb-bong :deep(.cb-con) {
+  color: #6b7280;
+}
+.cb-bong :deep(.the) {
+  font-size: 11px;
+  padding: 0 6px;
+  border-radius: 8px;
+  background: #fff3cd;
+}
+.cb-xem {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--xanh);
+  text-decoration: none;
+}
+.cb-goi-y {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.cb-chip {
+  border: 1px solid #c9d7fb;
+  background: #eef3fe;
+  color: #1f4fd1;
+  border-radius: 14px;
+  padding: 4px 10px;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+}
+.cb-chip:hover {
+  background: #dfe8fd;
+}
+.cb-nhap {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px 6px;
+  background: #fff;
+  border-top: 1px solid #e3e8f2;
+}
+.cb-nhap input {
+  flex: 1;
+  border: 1px solid #c9d2e3;
+  border-radius: 18px;
+  padding: 8px 14px;
+  font-size: 14px;
+  outline: none;
+}
+.cb-nhap input:focus {
+  border-color: var(--xanh);
+}
+.cb-nhap button {
+  border: 0;
+  background: var(--xanh);
+  color: #fff;
+  border-radius: 18px;
+  padding: 0 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.cb-nhap button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.cb-chan {
+  background: #fff;
+  padding: 0 12px 8px;
+  font-size: 12px;
+  color: #6b7280;
+  text-align: center;
+}
+.cb-chan a {
+  color: var(--xanh);
+  font-weight: 600;
+}
+</style>

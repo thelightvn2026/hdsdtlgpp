@@ -4,6 +4,7 @@ import Layout from './Layout.vue'
 import Anh from './components/Anh.vue'
 import MoMenu from './components/MoMenu.vue'
 import HelpRedirect from './components/HelpRedirect.vue'
+import ChatBox from './components/ChatBox.vue'
 import './custom.css'
 
 const KHOA_NHUNG = 'hdsd-nhung'
@@ -26,6 +27,7 @@ export default {
     app.component('Anh', Anh)
     app.component('MoMenu', MoMenu)
     app.component('HelpRedirect', HelpRedirect)
+    app.component('ChatBox', ChatBox)
     if (typeof window !== 'undefined') {
       capNhatCheDoNhung()
       router.onAfterRouteChange = () => capNhatCheDoNhung()
