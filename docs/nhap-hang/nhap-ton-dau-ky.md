@@ -1,0 +1,75 @@
+---
+title: "Nhập tồn đầu kỳ"
+menu:
+  - "Tạo phiếu → Nhập hàng, nhà cung cấp → Nhập tồn đầu kỳ"
+routes:
+  - "/declare/inventory"
+---
+
+# Nhập tồn đầu kỳ
+
+<MoMenu />
+
+## Dùng để làm gì
+
+Lúc mới dùng phần mềm, nhà thuốc đã có sẵn hàng trên kệ. Màn này dùng để nhập **số lượng, số lô, hạn dùng, giá** của hàng đang có, rồi đưa tất cả vào tồn kho bằng một lần bấm.
+
+Làm xong, phần mềm tạo một phiếu nhập mã **NTKxxxxx**, nhà cung cấp ghi **"Kiểm kê tồn đầu"**.
+
+<Anh src="/anh/nhap-hang/nhap-ton-dau-ky-01.jpg" alt="Màn Nhập tồn đầu kỳ: ô tìm, cột trái, bảng nhập số lượng" />
+
+## Các bước thao tác
+
+### 1. Chọn danh mục và ngày
+
+Ở cột bên trái:
+
+- **Danh mục**: nơi lấy sản phẩm để nhập.
+  - Tài khoản liên thông DQG: **Danh mục quốc gia** (mặc định), **Danh mục nội bộ** (nếu có quyền), **SP thêm mới**.
+  - Tài khoản không liên thông: **Danh mục nội bộ**, **SP thêm mới**.
+- **Ngày nhập tồn**: ngày ghi trên phiếu tồn đầu.
+
+### 2. Tìm sản phẩm và nhập số liệu
+
+1. Gõ tên hoặc mã vào ô tìm ở đầu trang (<kbd>F3</kbd>).
+2. Ở dòng sản phẩm, nhập vào các ô **gạch chân xanh**: ĐVT, **Số lô**, **Hạn dùng**, **Số lượng**, **Giá nhập**, Giá bán lẻ, Giá bán buôn…
+3. Chuyển trang hoặc tìm sản phẩm khác: số đã nhập được **tự lưu tạm**, không mất.
+
+::: info Tài khoản liên thông DQG
+Các cột Số ĐK, Hoạt chất, Hãng SX, Nước SX, Hàm lượng chỉ xem (có biểu tượng ổ khóa). ĐVT lấy theo quy cách của Dược quốc gia. Có thêm cột Loại thuốc.
+:::
+
+### 3. Kiểm tra lại
+
+Tích **Chỉ xem sản phẩm đã nhập** để xem các dòng đã nhập tạm. Dòng nào nhầm thì bấm **Xóa** để bỏ.
+
+### 4. Chuyển vào tồn kho
+
+Bấm **Chuyển vào tồn kho** › xác nhận. Phần mềm chuyển **tất cả** dòng đã nhập tạm thành một phiếu nhập tồn đầu.
+
+<Anh src="/anh/nhap-hang/nhap-ton-dau-ky-02.jpg" alt="Hộp xác nhận chuyển số lượng vào tồn kho" />
+
+## Thêm sản phẩm chưa có trong danh mục {#them-san-pham}
+
+Bấm **Thêm sản phẩm mới**. Hộp thêm có 3 nhóm:
+
+- **Thông tin chính**: tên, nhóm, hoạt chất, số ĐK…
+- **Tồn đầu kỳ**: ĐVT, Số lô, Hạn dùng, Số lượng, Giá nhập, Giá bán lẻ, Giá bán buôn.
+- **Thông tin khác**.
+
+Ô ĐVT, Nhóm, Vị trí có dòng **+ Thêm … mới** ở cuối danh sách. Lưu bằng **Lưu và sao chép** / **Lưu và thêm mới** / **Lưu và đóng**. Sản phẩm vừa lưu nằm ở danh mục **SP thêm mới** và đã có sẵn dòng tồn đầu tạm.
+
+## Phím tắt
+
+| Phím | Tác dụng |
+|---|---|
+| <kbd>F3</kbd> | Vào ô tìm sản phẩm |
+| <kbd>Tab</kbd> / <kbd>Enter</kbd> | Sang ô tiếp theo trong bảng |
+
+## Lỗi hay gặp
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| Bấm Chuyển vào tồn kho báo lỗi, không dòng nào vào kho | Chỉ cần **một dòng lỗi** (thiếu số lô, hạn dùng sai, số lượng 0…) là cả lần chuyển thất bại. Tích **Chỉ xem sản phẩm đã nhập**, sửa hoặc xóa dòng lỗi rồi chuyển lại. |
+| Sản phẩm vừa thêm không thấy trong danh sách | Chọn **Danh mục** là **SP thêm mới**. |
+| Đã chuyển vào kho mà nhập sai | Sửa phiếu NTK ở [Danh sách phiếu nhập](/nhap-hang/danh-sach-phieu-nhap), hoặc điều chỉnh bằng [Kiểm kê](/kho/kiem-ke). |
