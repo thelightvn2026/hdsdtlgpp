@@ -20,7 +20,7 @@ export default defineConfig({
     nav: [
       { text: 'Bắt đầu', link: '/bat-dau/gioi-thieu' },
       { text: 'Câu hỏi thường gặp', link: '/hoi-dap/' },
-      { text: 'Trợ lý The Light', link: '/chat.html' } // mở khung chat nổi (Layout.vue), không sang trang
+      { text: 'Hỏi trợ lý', link: '/chat.html' } // mở khung chat nổi (Layout.vue), không sang trang
     ],
     sidebar,
     outline: { level: [2, 3], label: 'Trong trang này' },

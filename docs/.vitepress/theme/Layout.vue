@@ -22,7 +22,7 @@ function batChat() {
 function sauKhiDi() {
   if (window.innerWidth < 640) moChat.value = false
 }
-// Nút "Trợ lý The Light" trên thanh menu (link /chat.html) → mở khung nổi thay vì sang trang khác.
+// Nút "Hỏi trợ lý" trên thanh menu (link /chat.html) → mở khung nổi thay vì sang trang khác.
 // Router của VitePress bắt click link trước, nên chặn ở bước đổi trang.
 const router = useRouter()
 function chanTrangChat(to: string): boolean | void {
@@ -62,8 +62,8 @@ onBeforeUnmount(() => {
         <button
           class="tro-ly-noi__nut"
           :class="{ mo: moChat }"
-          :title="moChat ? 'Đóng trợ lý' : 'Trợ lý The Light'"
-          :aria-label="moChat ? 'Đóng trợ lý' : 'Trợ lý The Light'"
+          :title="moChat ? 'Đóng trợ lý' : 'Hỏi trợ lý'"
+          :aria-label="moChat ? 'Đóng trợ lý' : 'Hỏi trợ lý'"
           @click="batChat"
         >
           <span v-if="moChat">✕</span>

@@ -61,7 +61,7 @@ dqg: true                   # nhãn "Tài khoản liên thông DQG"
 
 ## Chatbox (trợ lý hỏi đáp, không dùng AI)
 
-- Trang: `/chat.html` (khung gọn ~380×560 để nhúng vào góc phần mềm). Nút "Trợ lý The Light" trên thanh menu (mở khung chat nổi) của site.
+- Trang: `/chat.html` (khung gọn ~380×560 để nhúng vào góc phần mềm). Nút "Hỏi trợ lý" trên thanh menu (mở khung chat nổi) của site.
 - **Dữ liệu lấy từ chính các trang hướng dẫn**, sinh lúc build (`docs/.vitepress/hoidap.ts`):
   câu trong Câu hỏi thường gặp (`### ... {#id}`), từng dòng bảng **Lỗi hay gặp**, các mục `##`/`###`, đoạn "Dùng để làm gì".
   Bản build có thêm `hoi-dap.json` (dùng lại được cho chatbox AI sau này).
@@ -81,7 +81,7 @@ Nút tròn cố định ở **góc dưới bên trái** (góc phải có nút L�
 <!-- App.vue -->
 <div class="chat-bubble" :class="{ mo: moChat }">
   <iframe v-if="daMoChat" v-show="moChat" ref="chatFrame" :src="linkChat" title="Trợ lý The Light" />
-  <button @click="moChat = !moChat; daMoChat = true" v-tooltip.right="'Trợ lý The Light'">
+  <button @click="moChat = !moChat; daMoChat = true" v-tooltip.right="'Hỏi trợ lý'">
     <i :class="moChat ? 'pi pi-times' : 'pi pi-comments'" />
   </button>
 </div>
