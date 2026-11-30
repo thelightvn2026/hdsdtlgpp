@@ -41,13 +41,13 @@ Các cột Số ĐK, Hoạt chất, Hãng SX, Nước SX, Hàm lượng chỉ xe
 
 ### 3. Kiểm tra lại
 
-Tích **Chỉ xem sản phẩm đã nhập** để xem các dòng đã nhập tạm. Dòng nào nhầm thì bấm **Xóa** để bỏ.
+Tích **Chỉ xem sản phẩm đã nhập** để xem các dòng đã nhập tạm. Dòng nào nhầm thì bấm **Xóa** → **Đồng ý** ("Bạn muốn xóa dữ liệu kiểm kê này?"). Nếu dòng chưa mất, tải lại danh sách và xóa lại.
 
 ### 4. Chuyển vào tồn kho
 
-Bấm **Chuyển vào tồn kho** › xác nhận. Phần mềm chuyển **tất cả** dòng đã nhập tạm thành một phiếu nhập tồn đầu.
+Bấm **Chuyển vào tồn kho**. Ô hỏi "Bạn muốn chuyển số lượng kiểm kê vào tồn kho?" hiện ngay cạnh nút: bấm **Đồng ý** để chuyển, **Hủy** để quay lại. Phần mềm chuyển **tất cả** dòng đã nhập tạm thành một phiếu nhập tồn đầu. Tài khoản liên thông thì dữ liệu được gửi lên Dược quốc gia.
 
-<Anh src="/anh/nhap-hang/nhap-ton-dau-ky-02.jpg" alt="Hộp xác nhận chuyển số lượng vào tồn kho" />
+<Anh src="/anh/nhap-hang/nhap-ton-dau-ky-02.jpg" alt="Ô hỏi Bạn muốn chuyển số lượng kiểm kê vào tồn kho? với nút Hủy và Đồng ý" />
 
 ## Thêm sản phẩm chưa có trong danh mục {#them-san-pham}
 

@@ -34,7 +34,7 @@ Bấm nút xanh **Thêm sản phẩm mới**. Mũi tên ▾ bên cạnh có các
 |---|---|---|
 | **Thêm sản phẩm mới** | Tự nhập từng thông tin | [Thêm, sửa hàng hóa](/khai-bao/them-sua-hang-hoa) |
 | **Thêm sản phẩm từ thư viện** | Thuốc đã có trong thư viện, chỉ cần chọn và điền giá | [Thêm hàng từ thư viện thuốc](/khai-bao/thu-vien-thuoc) |
-| **Thêm sản phẩm từ Excel** | Có sẵn danh sách nhiều sản phẩm trong file Excel (tài khoản không liên thông) | [Thêm sản phẩm từ Excel](/khai-bao/them-tu-excel) |
+| **Thêm sản phẩm từ Excel** | Có sẵn danh sách nhiều sản phẩm trong file Excel | [Thêm sản phẩm từ Excel](/khai-bao/them-tu-excel) |
 
 ## Sửa, xóa sản phẩm {#sua-xoa}
 
@@ -51,23 +51,28 @@ Mỗi sản phẩm cần được ghép với một thuốc trong danh mục Dư
 1. Ở cột liên thông, bấm nhãn **Liên thông DQG** (chưa ghép) hoặc **Đã liên thông DQG**.
 2. Hộp **Thông tin liên thông sản phẩm Dược Quốc Gia** mở ra: bên trái là sản phẩm của bạn, bên phải là thuốc DQG.
 3. Bấm **Chọn sản phẩm DQG**. Thư viện thuốc quốc gia mở ra, ô tìm đã điền sẵn số đăng ký. Bấm **Chọn** ở thuốc đúng.
-4. Kiểm tra thông tin bên phải rồi bấm **Liên thông DQG** để lưu.
+4. Kiểm tra thông tin bên phải rồi bấm **Liên thông DQG** để lưu. Nút này chỉ bấm được sau khi đã chọn thuốc DQG.
 
-<Anh src="/anh/khai-bao/danh-muc-san-pham-02.jpg" alt="Hộp ghép sản phẩm với Dược quốc gia" />
+<Anh src="/anh/khai-bao/danh-muc-san-pham-02.jpg" alt="Hộp Thông tin liên thông sản phẩm Dược Quốc Gia: trái là sản phẩm hệ thống, phải còn trống, nút Chọn sản phẩm DQG" />
+
+Sản phẩm **đã liên thông**: hộp hiện đủ hai bên và có nút **Hủy liên thông** nếu cần ghép lại.
 
 ### Ghép hàng loạt: Map liên thông với AI {#map-ai}
 
-Có nhiều sản phẩm chưa ghép thì dùng nút **Map liên thông với AI** ở hàng nút trên. Phần mềm so số đăng ký / giấy phép nhập khẩu (GPNK) và đơn vị tính gốc của sản phẩm với Dược quốc gia rồi chia thành 4 loại:
+Có nhiều sản phẩm chưa ghép thì bấm **Map liên thông với AI** ở hàng nút trên. AI đối chiếu toàn bộ sản phẩm với thư viện Dược quốc gia theo **số đăng ký** và **đơn vị tính**, rồi chia kết quả thành 4 nhóm:
 
-| Loại | Việc cần làm |
+| Nhóm | Việc cần làm |
 |---|---|
-| **Maps sản phẩm** (giống GPNK và ĐVT gốc) | Kiểm tra danh sách rồi bấm **Maps sản phẩm DQG** để ghép hàng loạt. |
-| **Chưa maps** – giống GPNK, khác ĐVT gốc (1 ĐVT) | Bấm **+** ở dòng để thêm ĐVT cho khớp, hoặc nhãn **Sửa ĐVT**. |
-| **Chưa maps** – giống GPNK, khác ĐVT gốc (nhiều ĐVT) | Sửa ĐVT từng sản phẩm như trên. |
-| **Không maps** (khác GPNK) | Bấm nhãn **LT Thủ công** để ghép tay như phần trên. |
+| **Sản phẩm khớp hoàn toàn** (nhãn Sẵn sàng liên thông) | Bấm **Xem kết quả** → kiểm tra danh sách → bấm **Maps sản phẩm DQG** để ghép hàng loạt. |
+| **Cần quy đổi đơn vị tính gốc trên phần mềm** | Khớp số đăng ký nhưng sai ĐVT gốc. Bấm **Kiểm tra** → thêm hoặc sửa ĐVT cho khớp. |
+| **Cần kiểm tra đơn vị tính trên thư viện DQG** | Khớp số đăng ký, nhưng thuốc DQG có nhiều quy cách. Bấm **Kiểm tra** để chọn đúng. |
+| **Chưa tìm thấy trên CSDL quốc gia** | Bấm **Xem danh sách**, kiểm tra lại số đăng ký hoặc ghép tay như phần trên. |
 
-Chọn loại ở ô lọc, bấm **Tìm kiếm** để xem danh sách. Bấm **Thoát** để đóng.
-<!-- KIỂM TRA: chụp ảnh và thử bằng tài khoản liên thông DQG (viết theo mã nguồn, chưa thử trên màn thật). -->
+<Anh src="/anh/khai-bao/map-ai-01.jpg" alt="Map liên thông với AI: AI đã hoàn tất đối chiếu, 4 nhóm kết quả" />
+
+Trong màn **Maps dữ liệu**, mỗi dòng đặt sản phẩm nội bộ cạnh sản phẩm Dược quốc gia, nhãn **Đã khớp** ở giữa. Lọc loại thuốc, **Tìm kiếm**, rồi bấm **Maps sản phẩm DQG**. Bấm **Thoát** rồi **Đóng** để ra.
+
+<Anh src="/anh/khai-bao/map-ai-02.jpg" alt="Màn Maps dữ liệu: sản phẩm nội bộ bên trái, sản phẩm Dược quốc gia bên phải, nút Maps sản phẩm DQG" />
 
 ## Xuất Excel, chọn cột {#excel}
 
@@ -86,5 +91,5 @@ Chọn loại ở ô lọc, bấm **Tìm kiếm** để xem danh sách. Bấm **
 | Hiện tượng | Cách xử lý |
 |---|---|
 | Không thấy nút **Map liên thông với AI**, không có bộ lọc DQG | Tài khoản không liên thông DQG. Đây là bình thường. |
-| Không thấy **Thêm sản phẩm từ Excel** | Lựa chọn này chỉ có ở tài khoản không liên thông. Tài khoản liên thông vào **Tiện ích › Thêm sản phẩm từ Excel**. |
+| Không thấy **Thêm sản phẩm từ Excel** | Tài khoản chưa có quyền. Có thể vào **Tiện ích › Thiết lập bán hàng › Thêm sản phẩm từ Excel**, hoặc nhờ người quản lý cấp quyền. |
 | Tìm không ra sản phẩm vừa thêm | Kiểm tra các ô lọc khác (Nhóm, Vị trí…) có đang chọn giá trị cũ không; đặt lại về **Tất cả**. |

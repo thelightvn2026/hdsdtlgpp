@@ -26,7 +26,7 @@ Thư viện còn mở được từ: Phiếu nhập (**Thêm sản phẩm mới 
 
 ## Thư viện thuốc quốc gia {#thu-vien-dqg}
 
-<Anh src="/anh/khai-bao/thu-vien-dqg-01.jpg" alt="Thư viện thuốc quốc gia toàn màn hình" />
+<Anh src="/anh/khai-bao/thu-vien-dqg-01.jpg" alt="Thư viện thuốc quốc gia (hơn 53.000 thuốc): ô tìm, lọc Loại thuốc và Kiểm soát đặc biệt, nút + Thêm ở mỗi dòng" />
 
 1. Gõ tìm theo **tên thuốc**, **mã quốc gia** hoặc **số đăng ký** (cả số mới và số cũ dạng VD-xxxxx-xx). Lọc thêm **Loại thuốc**, **Kiểm soát đặc biệt** nếu cần.
 2. Ở dòng thuốc cần thêm, điền các ô **gạch chân xanh**: ĐVT, Giá nhập, Giá bán lẻ, Giá bán buôn, Mã vạch, Tồn tối thiểu, Chiết khấu, Quy cách, HDSD, **Nhóm** (bắt buộc, mặc định nhóm đầu tiên), Vị trí, Nhà cung cấp.

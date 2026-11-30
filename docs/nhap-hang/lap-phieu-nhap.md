@@ -91,5 +91,5 @@ Phiếu đang làm được tự lưu tạm trên máy khoảng 1 giây sau mỗ
 | Không thấy nút In phiếu, In BBKN | Hai nút này chỉ hiện sau khi phiếu đã lưu. |
 | Không thấy nút Nhập từ HĐĐT | Nút chỉ có ở phiếu mới và tài khoản có quyền hóa đơn điện tử. |
 | ĐVT nhập (Hộp) chưa có trong sản phẩm | Chuột phải dòng › **Thêm ĐVT**, chọn **Lớn hơn**, nhập tỉ lệ. |
-| Lưu báo lỗi hạn dùng | Hạn dùng nhập dạng dd/mm/yyyy và phải sau ngày nhập. |
-<!-- KIỂM TRA: thông báo lỗi thật khi hạn dùng sai. -->
+| Báo "Hạn dụng không đúng định dạng(dd/mm/yyyy)" | Nhập hạn dùng đúng dạng ngày/tháng/năm, vd 31/12/2027. |
+| Nhập nhầm hạn dùng đã qua | Phần mềm **không chặn** hàng đã hết hạn. Kiểm tra cột Hạn dùng trước khi lưu, sửa ngay trong bảng nếu sai. |
