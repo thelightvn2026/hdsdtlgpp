@@ -31,9 +31,11 @@ Bấm **Xem chi tiết** ở hóa đơn mua vào. Hộp có 2 bước:
 1. **Chi tiết hóa đơn**: người bán, các dòng hàng, dòng tổng theo hóa đơn. Sửa **Ngày nhập** (= ngày của phiếu nhập) nếu cần → **Tiếp**.
 2. **Ghép sản phẩm**: chọn nhà cung cấp (hoặc để phần mềm tự tạo theo MST), gõ tìm sản phẩm cho từng dòng, chọn ĐVT, **+** thêm ĐVT lớn hơn; theo dõi **Đã ghép x/y**, dòng chưa ghép nền vàng → **Tạo phiếu nhập**.
 
-Cách ghép giống hệt [Nhập từ hóa đơn điện tử (XML)](/nhap-hang/nhap-tu-hddt#buoc-2). Phiếu nhập tạo ra **chưa lưu**: bổ sung số lô, hạn dùng rồi **Lưu**.
+Cách ghép giống hệt [Nhập từ hóa đơn điện tử (XML)](/nhap-hang/nhap-tu-hddt#buoc-2). Phiếu nhập tạo ra **chưa lưu**: bổ sung số lô, hạn dùng rồi **Lưu**. Dòng nào chưa ghép sẽ không vào phiếu.
 
-<Anh src="/anh/thue-hkd/hddt-cqt-02.jpg" alt="Hộp chi tiết hóa đơn, bước ghép sản phẩm" />
+<Anh src="/anh/thue-hkd/hddt-cqt-03.jpg" alt="Bước 2 Ghép sản phẩm: chọn sản phẩm và ĐVT cho từng dòng hóa đơn, đếm Đã ghép x/y" />
+
+<Anh src="/anh/thue-hkd/hddt-cqt-02.jpg" alt="Hộp Chi tiết hóa đơn, bước 1: người bán, MST, số hóa đơn, Ngày nhập, các dòng hàng, nút Tiếp: Ghép sản phẩm" />
 
 ## Lỗi hay gặp
 

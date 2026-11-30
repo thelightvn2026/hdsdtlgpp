@@ -36,10 +36,10 @@ Không có file XML thì lấy hóa đơn thẳng từ hệ thống thuế ở [
 3. ĐVT trên hóa đơn (vd Hộp) chưa có trong sản phẩm: bấm **+** để thêm đơn vị lớn hơn.
 4. Theo dõi trạng thái từng dòng: **Đã ghép**, **Chưa chọn ĐVT**, **Chưa ghép** (nền vàng). Đầu bảng đếm **Đã ghép x/y**.
 5. Sản phẩm chưa có trong phần mềm: **Thêm sản phẩm mới ▾** (thêm mới / từ thư viện).
-6. Bấm **Tạo phiếu nhập**. Dữ liệu đổ sang màn phiếu nhập (**chưa lưu**).
+6. Bấm **Tạo phiếu nhập**. Các dòng **đã ghép** đổ sang màn phiếu nhập (**chưa lưu**). Dòng nào còn **chưa ghép sẽ bị bỏ qua**, không vào phiếu, nên kiểm tra đếm **Đã ghép x/y** trước khi bấm.
 7. Ở phiếu nhập, nhập **Số lô**, **Hạn dùng** (hóa đơn thường không có), kiểm tra lại rồi **Lưu** (<kbd>F6</kbd>).
 
-<Anh src="/anh/nhap-hang/nhap-tu-hddt-02.jpg" alt="Bước 2: ghép từng dòng hóa đơn với sản phẩm, đếm Đã ghép x/y" />
+<Anh src="/anh/nhap-hang/nhap-tu-hddt-02.jpg" alt="Bước 2 Ghép sản phẩm: ô Chọn sản phẩm và Chọn ĐVT ở mỗi dòng, đếm Đã ghép 0/4, nút Tạo phiếu nhập (chụp từ hộp hóa đơn cơ quan thuế, giao diện giống hộp XML)" />
 
 Bấm **Quay lại** để về bước 1.
 
@@ -48,7 +48,9 @@ Bấm **Quay lại** để về bước 1.
 | Hiện tượng | Cách xử lý |
 |---|---|
 | Chọn file không đọc được | File phải là **.xml** của hóa đơn điện tử, không phải file PDF hay ảnh. Nút "Chọn hóa đơn PDF" đang ghi "Sắp có". |
-| Không bấm được Tạo phiếu nhập | Còn dòng **Chưa ghép** hoặc **Chưa chọn ĐVT** (nền vàng). Ghép hết các dòng. |
+| Báo "Sản phẩm chưa được chọn" | Chưa ghép dòng nào. Ghép ít nhất một dòng với sản phẩm trong phần mềm. |
+| Báo "Sản phẩm chưa được chọn đơn vị tính" | Có dòng đã chọn sản phẩm nhưng chưa chọn **ĐVT nhập**. |
+| Phiếu nhập thiếu mặt hàng so với hóa đơn | Các dòng chưa ghép bị bỏ qua. Quay lại hóa đơn, ghép đủ rồi tạo lại. |
 | Số lượng trên phiếu lệch hóa đơn | Kiểm tra ĐVT đã chọn: hóa đơn tính theo Hộp mà chọn Viên sẽ lệch. Thêm ĐVT Hộp bằng nút **+**. |
 | Tạo ra nhà cung cấp trùng | Lần sau tích **Chọn nhà cung cấp** và chọn nhà cung cấp có sẵn. |
-<!-- KIỂM TRA: phần mềm có nhớ ghép sản phẩm cho lần nhập sau của cùng NCC không; nút Tạo phiếu nhập có bị khóa khi còn dòng chưa ghép không. -->
+<!-- KIỂM TRA: phần mềm có nhớ ghép sản phẩm cho lần nhập sau của cùng NCC không. -->
