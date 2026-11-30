@@ -55,8 +55,19 @@ Mỗi sản phẩm cần được ghép với một thuốc trong danh mục Dư
 
 <Anh src="/anh/khai-bao/danh-muc-san-pham-02.jpg" alt="Hộp ghép sản phẩm với Dược quốc gia" />
 
-Có nhiều sản phẩm chưa ghép? Dùng nút **Map liên thông với AI** ở hàng nút trên để phần mềm gợi ý ghép hàng loạt.
-<!-- KIỂM TRA: mô tả các bước trong màn Map liên thông với AI. -->
+### Ghép hàng loạt: Map liên thông với AI {#map-ai}
+
+Có nhiều sản phẩm chưa ghép thì dùng nút **Map liên thông với AI** ở hàng nút trên. Phần mềm so số đăng ký / giấy phép nhập khẩu (GPNK) và đơn vị tính gốc của sản phẩm với Dược quốc gia rồi chia thành 4 loại:
+
+| Loại | Việc cần làm |
+|---|---|
+| **Maps sản phẩm** (giống GPNK và ĐVT gốc) | Kiểm tra danh sách rồi bấm **Maps sản phẩm DQG** để ghép hàng loạt. |
+| **Chưa maps** – giống GPNK, khác ĐVT gốc (1 ĐVT) | Bấm **+** ở dòng để thêm ĐVT cho khớp, hoặc nhãn **Sửa ĐVT**. |
+| **Chưa maps** – giống GPNK, khác ĐVT gốc (nhiều ĐVT) | Sửa ĐVT từng sản phẩm như trên. |
+| **Không maps** (khác GPNK) | Bấm nhãn **LT Thủ công** để ghép tay như phần trên. |
+
+Chọn loại ở ô lọc, bấm **Tìm kiếm** để xem danh sách. Bấm **Thoát** để đóng.
+<!-- KIỂM TRA: chụp ảnh và thử bằng tài khoản liên thông DQG (viết theo mã nguồn, chưa thử trên màn thật). -->
 
 ## Xuất Excel, chọn cột {#excel}
 

@@ -18,8 +18,22 @@ Mục **Thêm sản phẩm từ Excel** trong nhóm này: xem [Thêm sản phẩ
 
 ## Thiết lập chung {#thiet-lap-chung}
 
-Các tùy chọn áp dụng cho cả phần mềm. Ô tìm ở đầu trang (<kbd>Enter</kbd>), nút thêm, **Sửa** / **Xóa** trên từng dòng.
-<!-- KIỂM TRA: liệt kê các thiết lập quan trọng (vd bán âm kho, làm tròn tiền). -->
+Các tùy chọn áp dụng cho cả nhà thuốc. Bảng có 2 cột **Cài đặt** và **Giá trị cài đặt**; ô tìm ở đầu trang (<kbd>Enter</kbd>), nút thêm, **Sửa** / **Xóa** trên từng dòng.
+
+Một số thiết lập hay dùng:
+
+| Cài đặt | Tác dụng |
+|---|---|
+| **Bán tồn kho không vượt số lượng tổng** | Không cho bán quá số đang tồn |
+| **Tự động tính giá bán lẻ theo tỉ lệ quy đổi của ĐVT gốc** | Giá các ĐVT lớn tự tính từ giá ĐVT gốc |
+| **Ẩn các cột trên phiếu nhập** | Ẩn cột (vd Giá bán buôn) ở màn Nhập hàng |
+| **Thiết lập số tiền thanh toán** | Cách điền sẵn số tiền khách trả |
+| **In phiếu điều chuyển dạng A6** | Khổ in phiếu điều chuyển |
+| **Tạo hóa đơn điện tử cho mobile** | Cho phép tạo HĐĐT từ App điện thoại |
+| **SĐT nhà thuốc**, **Địa chỉ nhà thuốc** | Thông tin in trên phiếu |
+
+Muốn đổi: bấm **Sửa** ở dòng, chọn hoặc nhập giá trị, lưu.
+<!-- KIỂM TRA: ý nghĩa chính xác "Thiết lập số tiền thanh toán" (viết theo tên cài đặt). -->
 
 ## Thiết lập thanh toán (QR ngân hàng) {#thanh-toan}
 

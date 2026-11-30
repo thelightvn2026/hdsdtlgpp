@@ -96,4 +96,3 @@ Hóa đơn bán hàng và phiếu nhập **chưa lưu** được phần mềm t�
 ## Khi gặp trang "Không có quyền truy cập" {#khong-co-quyen}
 
 Bạn đã mở một màn hình mà tài khoản chưa được cấp quyền. Bấm menu hoặc nút quay lại để sang màn khác, và nhờ người quản lý cấp quyền nếu cần dùng màn này.
-<!-- KIỂM TRA: lỗi menu biến mất sau khi vào /access (CLAUDE.md 6.7) — nếu chưa sửa thì hướng dẫn tải lại trang. -->

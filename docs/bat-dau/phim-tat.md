@@ -19,7 +19,7 @@ Dùng phím tắt giúp bán hàng, nhập hàng nhanh hơn, ít phải cầm ch
 | <kbd>F5</kbd> | Mở hộp **Tiền thừa** (nhập tiền khách đưa) | Bán hàng |
 | <kbd>Esc</kbd> | Đóng hộp thoại đang mở | Mọi hộp thoại |
 
-<!-- KIỂM TRA: F5 ở trình duyệt là tải lại trang; xác nhận phần mềm chặn F5 ở màn Bán hàng. -->
+Phím <kbd>F5</kbd> ở màn Bán hàng được phần mềm giữ lại để mở hộp Tiền thừa, không làm tải lại trang (kể cả khi con trỏ không nằm trong ô nhập).
 
 ## Dùng ở trang hướng dẫn này
 

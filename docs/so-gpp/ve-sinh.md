@@ -21,13 +21,12 @@ routes:
 1. Chọn **Tháng / Năm**.
 2. Bảng có sẵn các đối tượng: **Lau nền, Lau tủ, Lau bàn ghế, Lau tường, Quét trần, Sắp xếp thuốc**; dòng **Tất cả** để tích nhanh cả cột. Mỗi ngày trong tháng là một cột, cột **hôm nay** tô vàng.
 3. Tích ô ngày đã vệ sinh ở từng đối tượng.
-4. Bấm **Lưu** (cần quyền).
+4. Nút **Lưu** chỉ hiện sau khi anh/chị tích hoặc bỏ tích ít nhất một ô. Bấm **Lưu** để ghi lại.
 5. **Xuất Excel** để in sổ.
 
 ## Lỗi hay gặp
 
 | Hiện tượng | Cách xử lý |
 |---|---|
-| Không có nút Lưu | Tài khoản chưa có quyền ghi sổ vệ sinh. |
+| Không thấy nút Lưu | Nút chỉ hiện sau khi tích hoặc bỏ tích ít nhất một ô. |
 | Tích xong chuyển tháng thì mất | Phải bấm **Lưu** trước khi đổi tháng. |
-<!-- KIỂM TRA: nút Lưu không thấy với tài khoản admin lúc chụp (30/11/2026) – xác nhận điều kiện hiện nút. -->

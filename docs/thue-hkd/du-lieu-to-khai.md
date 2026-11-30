@@ -28,8 +28,7 @@ Dải hướng dẫn có 3 nút: **Kê khai thuế online**, **Video hướng d�
 
 **Dùng để**: lập bảng kê hàng hóa theo mẫu 01-2/CNKD (Thông tư 40) kèm tờ khai.
 
-Bảng kê dùng chung màn hình với báo cáo [Nhập – xuất – tồn](/bao-cao/kho-hang#nhap-xuat-ton): chọn thời gian, kho → **Xem báo cáo** → **Xuất Excel** theo mẫu.
-<!-- KIỂM TRA: nút xuất đúng mẫu 01-2 trên màn này. -->
+Menu **Dữ liệu bảng kê 01-2-CNKD-TT40** mở màn [Nhập – xuất – tồn](/bao-cao/kho-hang#nhap-xuat-ton): chọn thời gian, kho → **Xem báo cáo** → **Xuất Excel**. File (BAO_CAO_NHAP_XUAT_TON.xlsx) do máy chủ lập theo mẫu dùng cho kê khai thuế.
 
 ## Lỗi hay gặp
 

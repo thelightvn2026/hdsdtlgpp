@@ -29,6 +29,7 @@ Sau khi đăng nhập, phần mềm mở **trang chủ** của chi nhánh bạn 
 - **Quên mật khẩu?**: làm theo hướng dẫn để lấy lại mật khẩu.
 - **Đăng ký mới**: dành cho nhà thuốc chưa có tài khoản.
 - **Hotline** hỗ trợ ở cuối màn hình.
+- **Tải app**: tải App TL GPP cho điện thoại.
 
 ## Đổi chi nhánh {#doi-chi-nhanh}
 
@@ -47,9 +48,12 @@ Hóa đơn bán hàng và phiếu nhập đang làm dở được giữ lại th
 ## Đổi mật khẩu {#doi-mat-khau}
 
 1. Bấm **bánh răng** › **Đổi mật khẩu**.
-2. Nhập mật khẩu cũ, mật khẩu mới, nhập lại mật khẩu mới.
-3. Bấm lưu. Lần đăng nhập sau dùng mật khẩu mới.
-<!-- KIỂM TRA: tên các ô và nút trong hộp Đổi mật khẩu. -->
+2. Hộp **Đổi mật khẩu** mở ra. Nhập **Mật khẩu hiện tại**, **Mật khẩu mới**, **Nhập lại mật khẩu mới**.
+3. Bấm **Đổi mật khẩu** (hoặc **Thoát** để bỏ). Lần đăng nhập sau dùng mật khẩu mới.
+
+::: warning Bấm cẩn thận
+Mục **Đăng xuất** nằm ngay dưới **Đổi mật khẩu** trong hộp tài khoản. Bấm nhầm là phải đăng nhập lại (phiếu đang làm dở vẫn được giữ).
+:::
 
 ## Đăng xuất {#dang-xuat}
 

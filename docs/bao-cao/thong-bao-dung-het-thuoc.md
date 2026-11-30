@@ -22,8 +22,7 @@ Nhắc khách quay lại mua khi thuốc đã mua sắp dùng hết (dựa vào 
 2. Tích chọn các khách cần nhắc. Chỉ khách **đã cài App** mới tích được; khách chưa cài có nhãn riêng.
 3. Bấm **Gửi thông báo (n)**.
 
-Nội dung tin theo [mẫu tin nhắn](/tien-ich/thong-bao-tin-nhan#mau-tin-nhan) đang áp dụng. Tin đã gửi xem ở [Lịch sử thông báo](/tien-ich/thong-bao-tin-nhan#lich-su-thong-bao).
-<!-- KIỂM TRA: tin dùng mẫu tin nhắn nào; điều kiện "sắp dùng hết" tính theo Số ngày dùng. -->
+Nội dung tin nhắc do máy chủ soạn sẵn, màn này không chọn mẫu. Tin đã gửi xem ở [Lịch sử thông báo](/tien-ich/thong-bao-tin-nhan#lich-su-thong-bao).
 
 ## Lỗi hay gặp
 

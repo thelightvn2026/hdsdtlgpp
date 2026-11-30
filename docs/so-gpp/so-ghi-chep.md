@@ -31,9 +31,13 @@ Bốn sổ theo chuẩn GPP mà nhà thuốc **tự ghi** khi có sự việc. P
 
 Ghi lại khiếu nại của khách (về thuốc, giá, thái độ phục vụ…) và cách nhà thuốc đã xử lý.
 
+Các ô trong hộp Thêm mới: **Ngày** *, **Họ tên khách hàng** *, Địa chỉ, điện thoại, Nội dung khiếu nại, Người nhận thông tin, Hướng xử trí.
+
 ## Sổ theo dõi tác dụng phụ của thuốc {#tac-dung-phu}
 
 Ghi lại phản ứng có hại của thuốc mà khách báo lại: người bệnh, thuốc nghi ngờ, biểu hiện, cách xử trí.
+
+Các ô: **Ngày phản ánh** *, **Họ tên bệnh nhân, tuổi** *, Địa chỉ, điện thoại, **Tên thuốc, nồng độ, hàm lượng** *, Số lô – hạn dùng, Nhà sản xuất, Dấu hiệu phản ứng, Người nhận, Hướng xử lý.
 
 ## Sổ theo dõi thu hồi – đình chỉ lưu hành {#thu-hoi-dinh-chi}
 
@@ -45,9 +49,13 @@ Sổ này có thêm:
 - **Tải mẫu nhập** → điền → **Nhập từ Excel**: nhập nhiều dòng một lúc.
 - Cột **Số – Cơ quan ban hành văn bản**.
 
+Các ô: **Ngày** *, **Số – Cơ quan ban hành văn bản** *, **Tên thuốc, nồng độ, hàm lượng, SĐK** *, Số lô, hạn dùng, Hãng SX, nhập khẩu, Đã mua, Đã bán, Còn tồn, Thu hồi từ khách, Tên khách hàng, Địa chỉ, Người nhận, Hướng xử lý, Lý do.
+
 ## Sổ theo dõi vi phạm điều kiện bảo quản {#vi-pham-bao-quan}
 
 Ghi những lần nhiệt độ, độ ẩm vượt mức cho phép và cách xử lý.
+
+Các ô: **Thời gian** *, Nhiệt độ, Độ ẩm, Cách xử lý, Kết quả.
 
 ## Lỗi hay gặp
 
@@ -55,4 +63,3 @@ Ghi những lần nhiệt độ, độ ẩm vượt mức cho phép và cách x�
 |---|---|
 | Không lưu được | Còn ô có dấu * chưa nhập. |
 | Excel thiếu dòng | Kiểm tra **Thời gian** và **Từ khóa** đang lọc. |
-<!-- KIỂM TRA: tên các ô trong hộp Thêm mới của từng sổ. -->

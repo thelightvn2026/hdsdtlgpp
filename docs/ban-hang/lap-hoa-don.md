@@ -130,7 +130,7 @@ Khách mua lại đúng đơn lần trước:
 |---|---|
 | <kbd>F3</kbd> | Vào ô Tìm sản phẩm |
 | <kbd>Enter</kbd> | Chọn sản phẩm, sang ô tiếp, thêm dòng |
-| <kbd>F5</kbd> | Mở hộp Tiền thừa |
+| <kbd>F5</kbd> | Mở hộp Tiền thừa (phần mềm chặn việc tải lại trang) |
 | <kbd>F6</kbd> | Lưu |
 | <kbd>F7</kbd> | Lưu & in |
 
@@ -142,5 +142,3 @@ Khách mua lại đúng đơn lần trước:
 | Lô không đủ tồn | Chọn thêm lô khác (thêm dòng thứ 2), hoặc kiểm tra phiếu nhập chưa lưu. |
 | Không lưu được khi khách trả thiếu | Phải chọn khách hàng thì mới ghi nợ được. |
 | Không thấy nút In phiếu | Chỉ hiện với phiếu đã lưu; phiếu mới dùng **Lưu & in** (<kbd>F7</kbd>). |
-| Bấm F5 trang bị tải lại | Bấm vào trong màn bán hàng trước rồi mới bấm F5, hoặc bấm nút **Tiền thừa (F5)**. Hóa đơn đang làm vẫn được giữ lại. |
-<!-- KIỂM TRA: hành vi F5 khi con trỏ ngoài ô nhập. -->

@@ -38,19 +38,15 @@ Một số sổ cũng mở được ở màn khác:
 | Sổ chi tiết vật liệu, hàng hóa (S2d) | [Thẻ kho](/bao-cao/kho-hang#the-kho) › **Mẫu sổ** |
 | Sổ quỹ tiền mặt, tiền gửi (S2e) | [Quản lý thu chi](/thu-chi/quan-ly-thu-chi#so-quy) |
 
-## Sổ theo dõi nghĩa vụ thuế {#so-nghia-vu-thue}
-
-Sổ theo dõi tình hình thực hiện nghĩa vụ thuế với ngân sách nhà nước: số phiếu, ngày, loại thuế, số phải nộp, đã nộp.
-
-## Sổ thanh toán tiền lương {#so-tien-luong}
-
-Sổ theo dõi tình hình thanh toán tiền lương và các khoản nộp theo lương.
-
-## Sổ theo dõi chi phí (S3) {#so-chi-phi}
+## Sổ theo dõi chi phí {#so-chi-phi}
 
 Các khoản chi trong kỳ (ngày, số phiếu, đối tượng chi…). Lấy từ phiếu chi ở [Quản lý thu chi](/thu-chi/quan-ly-thu-chi#thu-chi-khac); nhóm chi phí theo [nhóm thu chi](/khai-bao/nhom-thu-chi) đã gắn **Nhóm chi phí theo cơ quan Thuế**.
 
-<!-- KIỂM TRA: thao tác thêm dòng trong sổ nghĩa vụ thuế và sổ lương. -->
+## Sổ nghĩa vụ thuế, sổ tiền lương (mẫu cũ) {#so-nghia-vu-thue}
+
+<span id="so-tien-luong"></span>
+
+Hai sổ mẫu cũ (theo dõi nghĩa vụ thuế với ngân sách, thanh toán tiền lương) không còn trong menu và không mở được với tài khoản thường (báo "Không có quyền truy cập"). Dùng các sổ trong hộp **Sổ kế toán HKD** ở trên.
 
 ## Lỗi hay gặp
 

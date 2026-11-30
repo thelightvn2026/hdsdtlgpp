@@ -23,7 +23,7 @@ Tìm lại hóa đơn bán, phiếu trả hàng nhà cung cấp, phiếu xuất 
   - **Thời gian**.
   - **Sản phẩm trong phiếu** (<kbd>F3</kbd>).
   - **Loại phiếu**: Phiếu xuất / Trả NCC / Xuất hủy.
-  - **Người thực hiện**, **Hóa đơn điện tử** (đã xuất, chưa xuất…).
+  - **Người thực hiện**; **Hóa đơn điện tử**: Tất cả / Đã xuất hóa đơn / Hóa đơn xuất lỗi / Chưa xuất hóa đơn.
   - Ô tích **Chỉ phiếu chưa liên thông**, **Đơn hàng online**, **Bán theo đơn**.
 - Bấm **Tìm kiếm** (ghim ở đáy cột lọc). Dòng **TỔNG CỘNG** cố định đầu bảng.
 
@@ -54,4 +54,3 @@ Tìm lại hóa đơn bán, phiếu trả hàng nhà cung cấp, phiếu xuất 
 | Nhãn HĐĐT "Kiểm tra lỗi" | Bấm nhãn để xem lỗi; thường do thông tin người mua (MST, email) hoặc tài khoản HĐĐT ở [Thông tin đơn vị](/tien-ich/don-vi-tai-khoan#thong-tin-don-vi). |
 | Phiếu chưa liên thông | Bấm **Liên thông DL** để gửi lại. Kiểm tra sản phẩm đã ghép DQG chưa. |
 | Không xóa được phiếu | Tài khoản không có quyền, hoặc ngày đã [khóa sổ](/tien-ich/don-vi-tai-khoan#khoa-so). |
-<!-- KIỂM TRA: tên các mục lọc Hóa đơn điện tử. -->
