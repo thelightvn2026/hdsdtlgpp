@@ -57,7 +57,7 @@ onBeforeUnmount(() => {
     <template #layout-bottom>
       <div class="tro-ly-noi">
         <div v-if="daMoChat" v-show="moChat" class="tro-ly-noi__khung" role="dialog" aria-label="Trợ lý The Light">
-          <ChatBox trong-site :trang="route.path" @dong="moChat = false" @di="sauKhiDi" />
+          <ChatBox trong-site :mo="moChat" :trang="route.path" @dong="moChat = false" @di="sauKhiDi" />
         </div>
         <button
           class="tro-ly-noi__nut"

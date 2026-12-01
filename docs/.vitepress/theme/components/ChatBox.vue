@@ -3,7 +3,7 @@
 // Tìm trong dữ liệu sinh từ các trang hướng dẫn (hoidap.data.ts), không dấu, chạy trên trình duyệt.
 // Gợi ý theo màn hình: ?route=/apply/exportUpdateAdd  hoặc phần mềm gửi
 //   window.postMessage({ type: 'tlgpp-route', route: '/declare/product' }, '*')
-import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRouter, withBase } from 'vitepress'
 import MiniSearch from 'minisearch'
 import { data as hoiDap } from '../../hoidap.data'
@@ -39,7 +39,8 @@ function htmlHotline() {
 
 // trongSite: chatbox nổi ngay trong site hướng dẫn (không phải trang /chat.html riêng)
 //   trang: địa chỉ trang hướng dẫn đang xem (vd /nhap-hang/nhap-ton-dau-ky.html) để gợi ý theo trang
-const props = defineProps<{ trongSite?: boolean; trang?: string }>()
+// mo: khung nổi trên site đang mở (Layout truyền vào) → vừa mở thì cuộn xuống gợi ý mới nhất
+const props = defineProps<{ trongSite?: boolean; trang?: string; mo?: boolean }>()
 const emit = defineEmits<{ (e: 'dong'): void; (e: 'di'): void }>()
 const router = useRouter()
 
@@ -122,19 +123,13 @@ function goiYTheoMan(): GoiY[] {
   return hoiDap.filter((x) => x.loai === 'hoi').slice(0, 6)
 }
 
-// Khung đang ẩn (phần mềm đóng khung Trợ lý lúc khách chuyển màn) thì cuộn không có tác dụng:
-// ghi nhớ lại, khi khung hiện ra (ResizeObserver báo có chiều cao) mới cuộn xuống tin mới nhất.
-let choCuon = false
-let theoDoiKhung: ResizeObserver | null = null
+// Mỗi lần khung chat được bật lên thì cuộn xuống dưới cùng để thấy gợi ý mới nhất:
+//   - nhúng trong phần mềm (iframe): theo tin 'tlgpp-route' phần mềm gửi khi bật khung (xem nhanTin)
+//   - khung nổi trên site HDSD: theo prop "mo" Layout truyền vào
 function cuon() {
   nextTick(() => {
     const el = khungTin.value
-    if (!el) return
-    if (el.clientHeight === 0) {
-      choCuon = true
-      return
-    }
-    el.scrollTop = el.scrollHeight
+    if (el && el.clientHeight > 0) el.scrollTop = el.scrollHeight
   })
 }
 
@@ -286,13 +281,28 @@ function nhanTin(e: MessageEvent) {
   const d = e.data
   if (!d || d.type !== 'tlgpp-route' || typeof d.route !== 'string') return
   if (typeof d.hotline === 'string') datHotline(d.hotline)
-  if (d.route === route.value) return
-  const cu = trangHienTai.value
-  route.value = d.route
-  if (trangHienTai.value && trangHienTai.value !== cu) {
-    tinNhan.value.push({ ai: 'tro-ly', html: `<p>Anh/chị vừa chuyển sang màn <b>${tenManHinh.value}</b>. Gợi ý:</p>`, goiY: goiYTheoMan() })
-    cuon()
+  if (d.route !== route.value) {
+    const cu = trangHienTai.value
+    route.value = d.route
+    if (trangHienTai.value && trangHienTai.value !== cu) {
+      tinNhan.value.push({ ai: 'tro-ly', html: `<p>Anh/chị vừa chuyển sang màn <b>${tenManHinh.value}</b>. Gợi ý:</p>`, goiY: goiYTheoMan() })
+    }
   }
+  // Phần mềm gửi tin này mỗi lần bật khung Trợ lý và khi đổi màn: luôn cuộn xuống gợi ý mới nhất.
+  // (trang trong iframe không tự biết lúc khung được bật lại, nên dựa vào tin này)
+  cuonSauKhiHien()
+}
+function cuonSauKhiHien() {
+  // trình duyệt có thể khôi phục vị trí cuộn cũ ngay sau khi khung hiện lại: cuộn ngay, rồi cuộn lại vài lần ngắn
+  const xuong = () => {
+    const el = khungTin.value
+    if (el) el.scrollTop = el.scrollHeight
+  }
+  nextTick(() => {
+    xuong()
+    setTimeout(xuong, 60)
+    setTimeout(xuong, 250)
+  })
 }
 
 onMounted(() => {
@@ -300,23 +310,15 @@ onMounted(() => {
   route.value = qs.get('route') || ''
   datHotline(qs.get('hotline') || '')
   window.addEventListener('message', nhanTin)
-  if (khungTin.value && typeof ResizeObserver !== 'undefined') {
-    theoDoiKhung = new ResizeObserver(() => {
-      const el = khungTin.value
-      if (choCuon && el && el.clientHeight > 0) {
-        choCuon = false
-        // trình duyệt khôi phục vị trí cuộn cũ ngay sau khi khung hiện lại: cuộn sau đó 1 khung hình
-        requestAnimationFrame(() => requestAnimationFrame(() => (el.scrollTop = el.scrollHeight)))
-      }
-    })
-    theoDoiKhung.observe(khungTin.value)
-  }
   loiChao()
 })
-onBeforeUnmount(() => {
-  window.removeEventListener('message', nhanTin)
-  theoDoiKhung?.disconnect()
-})
+onBeforeUnmount(() => window.removeEventListener('message', nhanTin))
+watch(
+  () => props.mo,
+  (v) => {
+    if (v) cuonSauKhiHien()
+  }
+)
 </script>
 
 <template>
