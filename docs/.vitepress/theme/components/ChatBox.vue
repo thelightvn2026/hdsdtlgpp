@@ -11,7 +11,9 @@ import { data as helpMap } from '../../helpmap.data'
 import { timTrang } from '../../helpmap'
 
 type HoiDap = (typeof hoiDap)[number]
-type TinNhan = { ai: 'ban' | 'tro-ly'; html?: string; text?: string; goiY?: HoiDap[]; link?: string; tenLink?: string }
+// nhan: chữ hiện trên nút gợi ý thay cho tiêu đề bài (dùng ở câu hỏi rẽ nhánh)
+type GoiY = HoiDap & { nhan?: string }
+type TinNhan = { ai: 'ban' | 'tro-ly'; html?: string; text?: string; goiY?: GoiY[]; link?: string; tenLink?: string }
 
 const HOTLINE = '08.1800.3233' // hiện cho người dùng
 const HOTLINE_TEL = '0818003233' // dùng cho link gọi
@@ -108,10 +110,54 @@ function traLoi(x: HoiDap, cauHoi?: string) {
   cuon()
 }
 
+// CÂU HỎI RẼ NHÁNH: câu hỏi chung chung (vd "nhập hàng") thì hỏi lại khách muốn làm gì,
+// đưa các lựa chọn lên đầu thay vì đoán một bài.
+//   tu: các từ (không dấu) được phép có trong câu; phai: từ bắt buộc phải có.
+//   Câu khách gõ (bỏ từ phổ biến) chỉ gồm các từ trong "tu" thì khớp. Gõ cụ thể hơn (vd "nhập hàng XML") thì tìm như bình thường.
+type LuaChon = { nhan: string; url: string }
+const RE_NHANH: { tu: string[]; phai: string[]; hoi: string; lua: LuaChon[] }[] = [
+  {
+    tu: ['nhap', 'hang', 'kho', 'thuoc', 'huong', 'dan', 'hd', 'hdsd', 'su', 'dung'],
+    phai: ['nhap'],
+    hoi:
+      '<p>Anh/chị muốn nhập hàng trong trường hợp nào?</p><ul>' +
+      '<li><b>Nhập tồn khi bắt đầu dùng phần mềm</b>: hàng đã có sẵn trên kệ → <b>Nhập tồn đầu kỳ</b>.</li>' +
+      '<li><b>Nhập hàng mua từ nhà cung cấp</b>: nhập <b>thủ công</b> từng thuốc, hoặc nhập nhanh <b>từ file XML</b> hóa đơn điện tử.</li>' +
+      '</ul><p>Bấm một lựa chọn bên dưới:</p>',
+    lua: [
+      { nhan: 'Nhập tồn khi bắt đầu dùng phần mềm (Nhập tồn đầu kỳ)', url: '/nhap-hang/nhap-ton-dau-ky.html' },
+      { nhan: 'Nhập hàng từ nhà cung cấp: nhập thủ công', url: '/nhap-hang/lap-phieu-nhap.html' },
+      { nhan: 'Nhập hàng từ nhà cung cấp: từ file XML hóa đơn điện tử', url: '/nhap-hang/nhap-tu-hddt.html' }
+    ]
+  }
+]
+function timReNhanh(q: string) {
+  const tu = boDau(q)
+    .split(/[^a-z0-9]+/)
+    .filter((t) => t && !TU_BO.has(t))
+  if (!tu.length) return null
+  return (
+    RE_NHANH.find((r) => r.phai.every((p) => tu.includes(p)) && tu.every((t) => r.tu.includes(t))) || null
+  )
+}
+
 function gui() {
   const q = nhap.value.trim()
   if (!q) return
   nhap.value = ''
+  const rn = timReNhanh(q)
+  if (rn) {
+    const goiY = rn.lua
+      .map((l) => {
+        const x = hoiDap.find((h) => h.loai === 'trang' && h.url === l.url)
+        return x ? { ...x, nhan: l.nhan } : null
+      })
+      .filter(Boolean) as GoiY[]
+    tinNhan.value.push({ ai: 'ban', text: q })
+    tinNhan.value.push({ ai: 'tro-ly', html: rn.hoi, goiY })
+    cuon()
+    return
+  }
   const p = trangHienTai.value
   const kq = search.search(q, {
     boostDocument: (id) => {
@@ -215,7 +261,7 @@ onBeforeUnmount(() => window.removeEventListener('message', nhanTin))
           <a v-if="m.link && trongSite" class="cb-xem" :href="linkDayDu(m.link)" @click.stop.prevent="router.go(linkDayDu(m.link)); emit('di')">Xem hướng dẫn: {{ m.tenLink }} →</a>
           <a v-else-if="m.link" class="cb-xem" :href="linkDayDu(m.link)" target="_blank" rel="noopener" @click.stop>Xem hướng dẫn: {{ m.tenLink }} ↗</a>
           <div v-if="m.goiY && m.goiY.length" class="cb-goi-y">
-            <button v-for="g in m.goiY" :key="g.id" class="cb-chip" @click.stop="traLoi(g)">{{ g.loai === 'loi' ? '⚠️ ' : '' }}{{ g.q }}</button>
+            <button v-for="g in m.goiY" :key="g.id" class="cb-chip" @click.stop="traLoi(g, g.nhan)">{{ g.loai === 'loi' ? '⚠️ ' : '' }}{{ g.nhan || g.q }}</button>
           </div>
         </div>
       </div>
