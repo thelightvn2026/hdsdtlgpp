@@ -122,10 +122,19 @@ function goiYTheoMan(): GoiY[] {
   return hoiDap.filter((x) => x.loai === 'hoi').slice(0, 6)
 }
 
+// Khung đang ẩn (phần mềm đóng khung Trợ lý lúc khách chuyển màn) thì cuộn không có tác dụng:
+// ghi nhớ lại, khi khung hiện ra (ResizeObserver báo có chiều cao) mới cuộn xuống tin mới nhất.
+let choCuon = false
+let theoDoiKhung: ResizeObserver | null = null
 function cuon() {
   nextTick(() => {
     const el = khungTin.value
-    if (el) el.scrollTop = el.scrollHeight
+    if (!el) return
+    if (el.clientHeight === 0) {
+      choCuon = true
+      return
+    }
+    el.scrollTop = el.scrollHeight
   })
 }
 
@@ -291,9 +300,23 @@ onMounted(() => {
   route.value = qs.get('route') || ''
   datHotline(qs.get('hotline') || '')
   window.addEventListener('message', nhanTin)
+  if (khungTin.value && typeof ResizeObserver !== 'undefined') {
+    theoDoiKhung = new ResizeObserver(() => {
+      const el = khungTin.value
+      if (choCuon && el && el.clientHeight > 0) {
+        choCuon = false
+        // trình duyệt khôi phục vị trí cuộn cũ ngay sau khi khung hiện lại: cuộn sau đó 1 khung hình
+        requestAnimationFrame(() => requestAnimationFrame(() => (el.scrollTop = el.scrollHeight)))
+      }
+    })
+    theoDoiKhung.observe(khungTin.value)
+  }
   loiChao()
 })
-onBeforeUnmount(() => window.removeEventListener('message', nhanTin))
+onBeforeUnmount(() => {
+  window.removeEventListener('message', nhanTin)
+  theoDoiKhung?.disconnect()
+})
 </script>
 
 <template>

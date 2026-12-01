@@ -14,6 +14,10 @@ routes:
 
 Lấy danh sách hóa đơn **mua vào** (nhà cung cấp xuất cho nhà thuốc) và **bán ra** từ hệ thống hóa đơn của cơ quan thuế. Từ hóa đơn mua vào, tạo luôn phiếu nhập hàng mà không cần file XML.
 
+::: warning Chỉ dành cho cơ sở có xuất hóa đơn điện tử
+Tính năng này chỉ dùng được ở cơ sở **có sử dụng xuất hóa đơn điện tử** (đã có tài khoản hệ thống hóa đơn của cơ quan thuế). Cơ sở chưa xuất hóa đơn điện tử thì nhập hàng bằng [file XML nhà cung cấp gửi](/nhap-hang/nhap-tu-hddt) hoặc [nhập thủ công](/nhap-hang/lap-phieu-nhap).
+:::
+
 <Anh src="/anh/thue-hkd/hddt-cqt-01.jpg" alt="Màn hóa đơn từ cơ quan thuế: bộ lọc bên trái, hộp Đăng nhập hệ thống thuế đòi mã captcha" />
 
 ## Tìm hóa đơn {#tim}

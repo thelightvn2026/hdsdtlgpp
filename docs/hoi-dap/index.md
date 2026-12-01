@@ -44,7 +44,7 @@ Có thể do tài khoản chưa có quyền, hoặc nhà thuốc dùng bản kh�
 
 ### Nhập hàng từ hóa đơn điện tử của nhà cung cấp thế nào? {#nhap-hddt}
 
-Có file XML: ở màn Nhập hàng bấm **Nhập từ HĐĐT** ([hướng dẫn](/nhap-hang/nhap-tu-hddt)). Không có file: lấy hóa đơn từ hệ thống thuế ở [Hóa đơn điện tử từ cơ quan thuế](/thue-hkd/hddt-co-quan-thue).
+Có file XML: ở màn Nhập hàng bấm **Nhập từ HĐĐT** ([hướng dẫn](/nhap-hang/nhap-tu-hddt)). Không có file: lấy hóa đơn từ hệ thống thuế ở [Hóa đơn điện tử từ cơ quan thuế](/thue-hkd/hddt-co-quan-thue) (chỉ dành cho cơ sở có sử dụng xuất hóa đơn điện tử).
 
 ### Nhà cung cấp giao theo Hộp mà sản phẩm chỉ có Viên? {#them-don-vi-hop}
 

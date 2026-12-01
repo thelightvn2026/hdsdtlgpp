@@ -17,7 +17,7 @@ Nhà cung cấp gửi hóa đơn điện tử kèm file **XML**. Phần mềm đ
 Hộp gồm 2 bước, đánh số rõ ở đầu hộp: **1. Dữ liệu hóa đơn** và **2. Ghép sản phẩm**.
 
 ::: tip Hóa đơn đã có trên cơ quan thuế?
-Không có file XML thì lấy hóa đơn thẳng từ hệ thống thuế ở [Hóa đơn điện tử từ cơ quan thuế](/thue-hkd/hddt-co-quan-thue). Cách ghép sản phẩm giống hệt trang này.
+Không có file XML thì lấy hóa đơn thẳng từ hệ thống thuế ở [Hóa đơn điện tử từ cơ quan thuế](/thue-hkd/hddt-co-quan-thue). Cách ghép sản phẩm giống hệt trang này. Lưu ý: cách này chỉ dành cho cơ sở **có sử dụng xuất hóa đơn điện tử**.
 :::
 
 ## Bước 1: Dữ liệu hóa đơn {#buoc-1}
