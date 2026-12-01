@@ -15,8 +15,27 @@ type HoiDap = (typeof hoiDap)[number]
 type GoiY = HoiDap & { nhan?: string }
 type TinNhan = { ai: 'ban' | 'tro-ly'; html?: string; text?: string; goiY?: GoiY[]; link?: string; tenLink?: string }
 
-const HOTLINE = '08.1800.3233' // hiện cho người dùng
-const HOTLINE_TEL = '0818003233' // dùng cho link gọi
+// Số hỗ trợ mặc định. Phần mềm TL GPP truyền số hỗ trợ của đơn vị qua ?hotline=... hoặc postMessage (trường hotline),
+// có thể nhiều số cách nhau bằng "-", "," hoặc "/" (vd "0816.243.999 - 0812.480.999").
+const HOTLINE_MAC_DINH = '08.1800.3233'
+type SoHoTro = { hien: string; tel: string }
+function tachSo(s: string): SoHoTro[] {
+  const sach = String(s || '').replace(/[^0-9.+ ,/-]/g, '').slice(0, 80) // chỉ giữ số và dấu ngăn cách
+  return sach
+    .split(/\s[-–]\s|[,/]/)
+    .map((x) => x.trim())
+    .map((x) => ({ hien: x, tel: x.replace(/[^0-9+]/g, '') }))
+    .filter((x) => x.tel.length >= 8 && x.tel.length <= 13)
+    .slice(0, 3)
+}
+const soHoTro = ref<SoHoTro[]>(tachSo(HOTLINE_MAC_DINH))
+function datHotline(s: string) {
+  const ds = tachSo(s)
+  if (ds.length) soHoTro.value = ds
+}
+function htmlHotline() {
+  return soHoTro.value.map((x) => `<a href="tel:${x.tel}"><b>${x.hien}</b></a>`).join(' hoặc ')
+}
 
 // trongSite: chatbox nổi ngay trong site hướng dẫn (không phải trang /chat.html riêng)
 //   trang: địa chỉ trang hướng dẫn đang xem (vd /nhap-hang/nhap-ton-dau-ky.html) để gợi ý theo trang
@@ -72,13 +91,32 @@ const tenManHinh = computed(() => {
   return t ? t.trang : ''
 })
 
-function goiYTheoMan(): HoiDap[] {
+// GỢI Ý ƯU TIÊN THEO MÀN: đưa lên đầu danh sách gợi ý khi khách đang ở màn đó
+// (khóa = trang hướng dẫn của màn; url có #mục thì lấy đúng mục)
+const GOI_Y_DAU: Record<string, { nhan: string; url: string }[]> = {
+  '/nhap-hang/lap-phieu-nhap.html': [
+    { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML)', url: '/nhap-hang/nhap-tu-hddt.html' }
+  ],
+  '/nhap-hang/danh-sach-phieu-nhap.html': [
+    { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML)', url: '/nhap-hang/nhap-tu-hddt.html' }
+  ]
+}
+function timBai(url: string) {
+  return hoiDap.find((h) => h.loai === 'trang' && h.url === url) || hoiDap.find((h) => h.loai === 'muc' && h.url === url)
+}
+function goiYTheoMan(): GoiY[] {
   const p = trangHienTai.value
   if (p) {
+    const dau = (GOI_Y_DAU[p] || [])
+      .map((l) => {
+        const x = timBai(l.url)
+        return x ? { ...x, nhan: l.nhan } : null
+      })
+      .filter(Boolean) as GoiY[]
     const cuaTrang = hoiDap.filter((x) => x.url.split('#')[0] === p)
-    const muc = cuaTrang.filter((x) => x.loai === 'muc').slice(0, 4)
+    const muc = cuaTrang.filter((x) => x.loai === 'muc').slice(0, dau.length ? 3 : 4)
     const loi = cuaTrang.filter((x) => x.loai === 'loi').slice(0, 2)
-    const kq = [...muc, ...loi]
+    const kq = [...dau, ...muc, ...loi]
     if (kq.length) return kq
   }
   return hoiDap.filter((x) => x.loai === 'hoi').slice(0, 6)
@@ -129,6 +167,23 @@ const RE_NHANH: { tu: string[]; phai: string[]; hoi: string; lua: LuaChon[] }[] 
       { nhan: 'Nhập hàng từ nhà cung cấp: nhập thủ công', url: '/nhap-hang/lap-phieu-nhap.html' },
       { nhan: 'Nhập hàng từ nhà cung cấp: từ file XML hóa đơn điện tử', url: '/nhap-hang/nhap-tu-hddt.html' }
     ]
+  },
+  {
+    tu: ['ban', 'hang', 'thuoc', 'huong', 'dan', 'hd', 'hdsd', 'su', 'dung', 'cach', 'lam', 'sao', 'nao', 'the'],
+    phai: ['ban'],
+    hoi:
+      '<p>Anh/chị muốn bán hàng theo cách nào?</p><ul>' +
+      '<li><b>Bán lẻ thông thường</b>: khách mua tự do → <b>Lập hóa đơn bán hàng</b> (tìm thuốc, nhập số lượng, thu tiền).</li>' +
+      '<li><b>Bán thuốc theo đơn</b>: khách mang <b>đơn thuốc giấy</b> của bác sĩ, hoặc có <b>mã đơn thuốc quốc gia</b> để lấy đơn về tự động.</li>' +
+      '<li><b>Bán theo đơn mẫu</b>: chọn đơn thuốc mẫu nhà thuốc đã soạn sẵn để đưa nhanh cả đơn vào hóa đơn.</li>' +
+      '<li><b>Bán theo đơn phòng khám</b>: lấy đơn bác sĩ phòng khám liên kết đã kê và gửi sang.</li>' +
+      '</ul><p>Bấm một lựa chọn bên dưới:</p>',
+    lua: [
+      { nhan: 'Bán lẻ thông thường (Lập hóa đơn bán hàng)', url: '/ban-hang/lap-hoa-don.html' },
+      { nhan: 'Bán thuốc theo đơn (đơn giấy, đơn thuốc quốc gia)', url: '/ban-hang/ban-theo-don.html' },
+      { nhan: 'Bán theo đơn mẫu của nhà thuốc', url: '/ban-hang/don-mau-doi-diem-phong-kham.html#don-mau' },
+      { nhan: 'Bán theo đơn phòng khám gửi sang', url: '/ban-hang/don-mau-doi-diem-phong-kham.html#don-phong-kham' }
+    ]
   }
 ]
 function timReNhanh(q: string) {
@@ -149,7 +204,8 @@ function gui() {
   if (rn) {
     const goiY = rn.lua
       .map((l) => {
-        const x = hoiDap.find((h) => h.loai === 'trang' && h.url === l.url)
+        // url có #mục thì lấy đúng mục đó; url trang thì lấy phần "Dùng để làm gì"
+        const x = timBai(l.url)
         return x ? { ...x, nhan: l.nhan } : null
       })
       .filter(Boolean) as GoiY[]
@@ -172,7 +228,7 @@ function gui() {
     tinNhan.value.push({ ai: 'ban', text: q })
     tinNhan.value.push({
       ai: 'tro-ly',
-      html: `<p>Em chưa tìm thấy hướng dẫn cho câu này 😥. Anh/chị thử gõ ngắn hơn (vd "nhập tồn đầu kỳ", "khách nợ"), hoặc gọi hỗ trợ <a href="tel:${HOTLINE_TEL}"><b>${HOTLINE}</b></a>.</p>`,
+      html: `<p>Em chưa tìm thấy hướng dẫn cho câu này 😥. Anh/chị thử gõ ngắn hơn (vd "nhập tồn đầu kỳ", "khách nợ"), hoặc gọi hỗ trợ ${htmlHotline()}.</p>`,
       goiY: goiYTheoMan().slice(0, 3)
     })
     cuon()
@@ -220,6 +276,7 @@ function linkDayDu(u: string) {
 function nhanTin(e: MessageEvent) {
   const d = e.data
   if (!d || d.type !== 'tlgpp-route' || typeof d.route !== 'string') return
+  if (typeof d.hotline === 'string') datHotline(d.hotline)
   if (d.route === route.value) return
   const cu = trangHienTai.value
   route.value = d.route
@@ -232,6 +289,7 @@ function nhanTin(e: MessageEvent) {
 onMounted(() => {
   const qs = new URLSearchParams(window.location.search)
   route.value = qs.get('route') || ''
+  datHotline(qs.get('hotline') || '')
   window.addEventListener('message', nhanTin)
   loiChao()
 })
@@ -271,7 +329,10 @@ onBeforeUnmount(() => window.removeEventListener('message', nhanTin))
       <input ref="oNhap" v-model="nhap" placeholder="Gõ câu hỏi, vd: nhập tồn đầu kỳ" aria-label="Câu hỏi" />
       <button type="submit" :disabled="!nhap.trim()">Gửi</button>
     </form>
-    <div class="cb-chan">Cần người hỗ trợ? Gọi <a :href="'tel:' + HOTLINE_TEL">{{ HOTLINE }}</a></div>
+    <div class="cb-chan">
+      Cần người hỗ trợ? Gọi
+      <template v-for="(x, i) in soHoTro" :key="x.tel"><span v-if="i > 0"> hoặc </span><a :href="'tel:' + x.tel">{{ x.hien }}</a></template>
+    </div>
   </div>
 </template>
 
