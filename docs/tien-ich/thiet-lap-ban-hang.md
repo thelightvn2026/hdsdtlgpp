@@ -62,6 +62,8 @@ Danh sách mẫu in hóa đơn, phiếu nhập… Ô tìm ở đầu trang, **Th
 
 **Sửa mẫu in**: tên mẫu, loại phiếu, **Mặc định in**, có **QR thanh toán** không, soạn nội dung. Giữ nguyên các chỗ dạng <code v-pre>{{...}}</code> (phần mềm thay bằng dữ liệu thật khi in).
 
+Mẫu **Mặc định in** áp dụng cho mọi chi nhánh. Muốn một chi nhánh in phiếu bán theo mẫu khác: vào **Bán hàng** của chi nhánh đó, bấm nút **Mẫu in** trên dải tab (xem [Chọn mẫu in cho chi nhánh](/ban-hang/lap-hoa-don#mau-in)).
+
 **Chép mẫu sang chi nhánh / nhà thuốc khác**:
 
 1. Ở mẫu nguồn, bấm **Sao chép mẫu**.

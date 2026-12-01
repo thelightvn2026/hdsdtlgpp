@@ -27,6 +27,26 @@ Dải xanh trên cùng:
 - 🏠 **Về trang chủ**.
 - **Hóa đơn 1, Hóa đơn 2…** (1): mỗi tab là một hóa đơn. Bấm **+** (2) để mở thêm hóa đơn (tối đa 10), **×** để đóng.
 - Bên phải: chi nhánh và tài khoản đang bán.
+- Nút **Mẫu in** ở mép phải: chọn mẫu in phiếu bán cho chi nhánh này (xem [bên dưới](#mau-in)).
+
+## Chọn mẫu in phiếu bán cho chi nhánh {#mau-in}
+
+Mỗi chi nhánh có thể in phiếu bán theo một mẫu riêng, vd chi nhánh A in khổ A6 (máy in nhiệt), chi nhánh B in khổ A4.
+
+1. Đăng nhập vào đúng chi nhánh cần đặt mẫu, mở màn **Bán hàng**.
+2. Bấm nút **Mẫu in** ở mép phải dải tab xanh. Hộp **Mẫu in phiếu bán** ghi tên chi nhánh đang làm việc.
+3. Chọn một mẫu:
+   - **Mặc định**: in theo mẫu được đánh dấu **Mặc định in** trong danh mục [Mẫu in](/tien-ich/thiet-lap-ban-hang#mau-in).
+   - Hoặc một mẫu trong nhóm **Phiếu xuất A4** / **Phiếu xuất A6**.
+4. Bấm **Lưu**. Từ đó **Lưu & in** (<kbd>F7</kbd>) và **In phiếu** ở chi nhánh này dùng mẫu vừa chọn, kể cả cài đặt QR thanh toán của mẫu đó.
+
+Khi đã chọn mẫu riêng, chữ **Mẫu in** có chấm xanh; rê chuột lên nút để xem tên mẫu đang dùng.
+
+::: warning Lưu trên từng máy
+Lựa chọn này lưu trên **máy tính đang dùng**, chưa lưu lên máy chủ. Quầy có nhiều máy bán hàng thì đặt mẫu trên từng máy. Xóa dữ liệu trình duyệt thì phải chọn lại.
+:::
+
+Muốn có mẫu mới (vd thêm logo, đổi khổ giấy): tạo hoặc sửa ở [Thiết lập → Mẫu in](/tien-ich/thiet-lap-ban-hang#mau-in) trước, rồi quay lại chọn ở đây.
 
 ## Các bước bán hàng
 
@@ -152,4 +172,6 @@ Khách mua lại đúng đơn lần trước:
 | Không lưu được khi khách trả thiếu | Phải chọn khách hàng thì mới ghi nợ được. |
 | Bấm Enter báo "Sản phẩm chưa được chọn" | Ô tìm đang trống: gõ tên thuốc và chọn trong danh sách gợi ý trước. |
 | Nhãn **Tồn:** trống, không chọn được lô | Thuốc đã hết hàng ở chi nhánh này. Kiểm tra phiếu nhập hoặc [tồn các kho](/kho/ton-cac-chi-nhanh). |
+| Hộp **Mẫu in** báo "Chưa có mẫu phiếu xuất A4/A6 nào" | Danh mục Mẫu in chưa có mẫu loại phiếu xuất. Tạo ở [Thiết lập → Mẫu in](/tien-ich/thiet-lap-ban-hang#mau-in). |
+| Chi nhánh in sai mẫu | Bấm **Mẫu in** kiểm tra mẫu đã chọn **trên đúng máy đó**. Mẫu bị xóa khỏi danh mục thì phần mềm in theo mẫu mặc định: chọn lại mẫu khác. |
 | Không thấy nút In phiếu | Chỉ hiện với phiếu đã lưu; phiếu mới dùng **Lưu & in** (<kbd>F7</kbd>). |
