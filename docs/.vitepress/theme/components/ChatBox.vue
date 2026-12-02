@@ -134,6 +134,17 @@ function cuon() {
   })
 }
 
+// Bản giao diện mới: lời chào luôn có 2 gợi ý đầu, mở mục của trang "Có gì mới"
+const GOI_Y_BAN_MOI = [
+  { nhan: '🆕 Bản này có thay đổi gì?', url: '/bat-dau/co-gi-moi.html#thay-doi' },
+  { nhan: '✨ Bản này có chức năng gì mới?', url: '/bat-dau/co-gi-moi.html#chuc-nang-moi' }
+]
+function goiYBanMoi(): GoiY[] {
+  return GOI_Y_BAN_MOI.map((l) => {
+    const x = timBai(l.url)
+    return x ? { ...x, nhan: l.nhan } : null
+  }).filter(Boolean) as GoiY[]
+}
 function loiChao() {
   const ten = tenManHinh.value
   tinNhan.value.push({
@@ -141,7 +152,7 @@ function loiChao() {
     html: ten
       ? `<p>Chào anh/chị 👋 Anh/chị đang ở màn <b>${ten}</b>. Có thể hỏi em, hoặc bấm một câu gợi ý:</p>`
       : '<p>Chào anh/chị 👋 Em là Trợ lý The Light, hướng dẫn dùng phần mềm TL GPP. Gõ câu hỏi (có dấu hay không dấu đều được), hoặc bấm một câu gợi ý:</p>',
-    goiY: goiYTheoMan()
+    goiY: [...goiYBanMoi(), ...goiYTheoMan()]
   })
   cuon()
 }

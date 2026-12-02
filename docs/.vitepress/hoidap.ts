@@ -167,7 +167,8 @@ export function buildHoiDap(pages: Page[]): HoiDap[] {
         }
         continue
       }
-      const a = mdBlock(s.lines)
+      // Trang "Có gì mới": Trợ lý hiện đủ danh sách, không cắt ngắn
+      const a = mdBlock(s.lines, pageUrl.startsWith('/bat-dau/co-gi-moi') ? 4000 : 420)
       if (!stripTags(a)) continue
       // Mục kiểu "1. Khách hàng", "Bước 2: Ghép sản phẩm" → ghi kèm tên trang cho dễ hiểu
       const goc = s.text.replace(/^(\d+\.\s*|Bước\s*\d+\s*:\s*)/i, '')

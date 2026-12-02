@@ -10,6 +10,7 @@ export const nhom = [
     thuMuc: 'bat-dau',
     trang: [
       { slug: 'gioi-thieu', ten: 'Giới thiệu phần mềm' },
+      { slug: 'co-gi-moi', ten: 'Có gì mới trong bản này' },
       { slug: 'dang-nhap', ten: 'Đăng nhập, đổi chi nhánh, đổi mật khẩu', routes: ['/login', 'hop:tai-khoan'] },
       { slug: 'giao-dien-chung', ten: 'Giao diện chung', routes: ['/#trang-chu', '/access#khong-co-quyen'] },
       { slug: 'phim-tat', ten: 'Phím tắt' }
@@ -44,7 +45,7 @@ export const nhom = [
     trang: [
       { slug: 'nhap-ton-dau-ky', ten: 'Nhập tồn đầu kỳ', menu: 'Tạo phiếu → Nhập hàng, nhà cung cấp → Nhập tồn đầu kỳ', routes: ['/declare/inventory'], mota: 'Đưa hàng đang có sẵn ở nhà thuốc vào phần mềm lúc mới bắt đầu dùng.' },
       { slug: 'lap-phieu-nhap', ten: 'Lập phiếu nhập hàng', menu: 'Nhập hàng', routes: ['/apply/importUpdate'], mota: 'Nhập hàng mua từ nhà cung cấp: chọn NCC, thêm thuốc, số lô, hạn dùng, giá, rồi Lưu.' },
-      { slug: 'nhap-tu-hddt', ten: 'Nhập hàng từ hóa đơn điện tử (XML)', menu: 'Nhập hàng → Nhập từ HĐĐT', routes: ['hop:nhap-tu-hddt'], mota: 'Đọc file XML hóa đơn của nhà cung cấp, ghép sản phẩm rồi tạo phiếu nhập, đỡ gõ tay.' },
+      { slug: 'nhap-tu-hddt', ten: 'Nhập hàng từ hóa đơn điện tử (XML, PDF)', menu: 'Nhập hàng → Nhập từ HĐĐT', routes: ['hop:nhap-tu-hddt'], mota: 'Đọc file XML hóa đơn của nhà cung cấp, ghép sản phẩm rồi tạo phiếu nhập, đỡ gõ tay.' },
       { slug: 'danh-sach-phieu-nhap', ten: 'Danh sách phiếu nhập', menu: 'Tạo phiếu → Nhập hàng, nhà cung cấp → Danh sách phiếu nhập', routes: ['/apply/importManage'], mota: 'Tìm, xem nhanh, in, sửa, xóa phiếu nhập.' },
       { slug: 'tra-hang-ncc', ten: 'Trả hàng nhà cung cấp', menu: 'Tạo phiếu → Nhập hàng, nhà cung cấp → Trả hàng NCC', routes: ['/apply/exportUpdateReturn'], mota: 'Trả lại hàng đã nhập cho nhà cung cấp, chọn từ phiếu nhập cũ.' },
       { slug: 'du-tru-hang-hoa', ten: 'Dự trù hàng hóa', menu: 'Tạo phiếu → Nhập hàng, nhà cung cấp → Dự trù hàng hóa', routes: ['/apply/planProductManage', '/apply/planProductUpdate'], mota: 'Lập danh sách hàng cần đặt, sau đó lấy vào phiếu nhập.' },

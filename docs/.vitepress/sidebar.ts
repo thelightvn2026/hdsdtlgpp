@@ -11,6 +11,10 @@ export const sidebar: DefaultTheme.Sidebar = [
         "link": "/bat-dau/gioi-thieu"
       },
       {
+        "text": "Có gì mới trong bản này",
+        "link": "/bat-dau/co-gi-moi"
+      },
+      {
         "text": "Đăng nhập, đổi chi nhánh, đổi mật khẩu",
         "link": "/bat-dau/dang-nhap"
       },
