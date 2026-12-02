@@ -94,13 +94,14 @@ const tenManHinh = computed(() => {
 
 // GỢI Ý ƯU TIÊN THEO MÀN: đưa lên đầu danh sách gợi ý khi khách đang ở màn đó
 // (khóa = trang hướng dẫn của màn; url có #mục thì lấy đúng mục)
+const GOI_Y_HDDT = [
+  { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML)', url: '/nhap-hang/nhap-tu-hddt.html' },
+  { nhan: '📄 Nhập từ hóa đơn PDF (Bản PRO)', url: '/nhap-hang/nhap-tu-hddt.html#pdf' }
+]
 const GOI_Y_DAU: Record<string, { nhan: string; url: string }[]> = {
-  '/nhap-hang/lap-phieu-nhap.html': [
-    { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML, PDF)', url: '/nhap-hang/nhap-tu-hddt.html' }
-  ],
-  '/nhap-hang/danh-sach-phieu-nhap.html': [
-    { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML, PDF)', url: '/nhap-hang/nhap-tu-hddt.html' }
-  ]
+  '/nhap-hang/lap-phieu-nhap.html': GOI_Y_HDDT,
+  '/nhap-hang/danh-sach-phieu-nhap.html': GOI_Y_HDDT,
+  '/nhap-hang/nhap-tu-hddt.html': [{ nhan: '📄 Nhập từ hóa đơn PDF (Bản PRO)', url: '/nhap-hang/nhap-tu-hddt.html#pdf' }]
 }
 function timBai(url: string) {
   return hoiDap.find((h) => h.loai === 'trang' && h.url === url) || hoiDap.find((h) => h.loai === 'muc' && h.url === url)
@@ -115,7 +116,7 @@ function goiYTheoMan(): GoiY[] {
       })
       .filter(Boolean) as GoiY[]
     const cuaTrang = hoiDap.filter((x) => x.url.split('#')[0] === p)
-    const muc = cuaTrang.filter((x) => x.loai === 'muc').slice(0, dau.length ? 3 : 4)
+    const muc = cuaTrang.filter((x) => x.loai === 'muc' && !dau.some((d) => d.url === x.url)).slice(0, Math.max(2, 4 - dau.length))
     const loi = cuaTrang.filter((x) => x.loai === 'loi').slice(0, 2)
     const kq = [...dau, ...muc, ...loi]
     if (kq.length) return kq
