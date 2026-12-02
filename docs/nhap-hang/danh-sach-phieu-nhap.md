@@ -47,6 +47,8 @@ Bấm **Xem** trên dòng. Hộp xem nhanh hiện thông tin phiếu, trạng th
 
 Sau khi gửi lên Dược quốc gia, phiếu nhập thường hiện nhãn vàng **Đã tiếp nhận**: DQG đã nhận nhưng chưa xử lý xong. Phần mềm không tự đổi nhãn này, cần hỏi lại DQG.
 
+<Anh src="/anh/nhap-hang/danh-sach-phieu-nhap-03.jpg" alt="Hộp Cập nhật trạng thái DQG: số phiếu Đã tiếp nhận, thời gian ước tính, nút Bắt đầu" />
+
 - **Một phiếu**: bấm nhãn **Đã tiếp nhận** trên dòng › xác nhận.
 - **Cả trang đang xem**: bấm nút **Cập nhật trạng thái DQG (N)** trên bảng, N là số phiếu nhập Đã tiếp nhận trong trang.
   1. Hộp **Cập nhật trạng thái DQG** báo số phiếu và thời gian ước tính. Bấm **Bắt đầu**.

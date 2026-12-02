@@ -47,6 +47,8 @@ Tìm lại hóa đơn bán, phiếu trả hàng nhà cung cấp, phiếu xuất 
 
 Sau khi gửi lên Dược quốc gia, phiếu xuất thường hiện nhãn vàng **Đã tiếp nhận**: DQG đã nhận nhưng chưa xử lý xong. Phần mềm không tự đổi nhãn này, cần hỏi lại DQG.
 
+<Anh src="/anh/ban-hang/danh-sach-phieu-xuat-03.jpg" alt="Nút Cập nhật trạng thái DQG (15) và cột Liên thông với nhãn Đã tiếp nhận" />
+
 - **Một phiếu**: bấm nhãn **Đã tiếp nhận** trên dòng › xác nhận.
 - **Cả trang đang xem**: bấm nút **Cập nhật trạng thái DQG (N)** trên bảng, N là số phiếu xuất Đã tiếp nhận trong trang.
   1. Hộp **Cập nhật trạng thái DQG** báo số phiếu và thời gian ước tính. Bấm **Bắt đầu**.
