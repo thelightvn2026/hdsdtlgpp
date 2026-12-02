@@ -357,6 +357,8 @@ watch(
     <div class="cb-chan">
       Cần người hỗ trợ? Gọi
       <template v-for="(x, i) in soHoTro" :key="x.tel"><span v-if="i > 0"> hoặc </span><a :href="'tel:' + x.tel">{{ x.hien }}</a></template>
+      <!-- Hotline ngoài giờ cố định; ẩn nếu dòng trên đã là số này (khi không có số của đơn vị) -->
+      <div v-if="!soHoTro.some((x) => x.tel === '0818003233')">Hotline ngoài giờ: <a href="tel:0818003233">08.1800.3233</a></div>
     </div>
   </div>
 </template>
