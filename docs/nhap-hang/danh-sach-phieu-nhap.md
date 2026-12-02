@@ -41,6 +41,23 @@ Bấm **Xem** trên dòng. Hộp xem nhanh hiện thông tin phiếu, trạng th
 
 <Anh src="/anh/nhap-hang/danh-sach-phieu-nhap-02.jpg" alt="Hộp xem nhanh phiếu nhập" />
 
+## Cập nhật trạng thái Dược quốc gia {#cap-nhat-trang-thai-dqg}
+
+<span class="the the--dqg">Tài khoản liên thông DQG</span>
+
+Sau khi gửi lên Dược quốc gia, phiếu nhập thường hiện nhãn vàng **Đã tiếp nhận**: DQG đã nhận nhưng chưa xử lý xong. Phần mềm không tự đổi nhãn này, cần hỏi lại DQG.
+
+- **Một phiếu**: bấm nhãn **Đã tiếp nhận** trên dòng › xác nhận.
+- **Cả trang đang xem**: bấm nút **Cập nhật trạng thái DQG (N)** trên bảng, N là số phiếu nhập Đã tiếp nhận trong trang.
+  1. Hộp **Cập nhật trạng thái DQG** báo số phiếu và thời gian ước tính. Bấm **Bắt đầu**.
+  2. Phần mềm hỏi DQG lần lượt từng phiếu, nghỉ 1 giây giữa các phiếu. Thanh tiến độ đếm **Đã liên thông**, **DQG vẫn đang xử lý**, **Lỗi** (kèm số phiếu và lý do).
+  3. Muốn ngừng giữa chừng: bấm **Dừng**.
+  4. Bấm **Đóng**: danh sách tải lại với trạng thái mới.
+
+::: tip
+Nút chỉ tính các phiếu trên **trang đang xem**. Nhiều trang thì chuyển trang rồi bấm tiếp, hoặc lọc **Thời gian** hẹp lại. Phiếu còn ở mục "DQG vẫn đang xử lý" thì để một lúc rồi chạy lại.
+:::
+
 ## Xóa phiếu {#xoa}
 
 Bấm **Xóa** trên dòng › xác nhận. Cần có quyền xóa. Hàng của phiếu bị trừ khỏi tồn kho.
@@ -48,6 +65,7 @@ Bấm **Xóa** trên dòng › xác nhận. Cần có quyền xóa. Hàng của 
 ## Nút khác
 
 - **+ Phiếu nhập**: lập phiếu mới.
+- **Cập nhật trạng thái DQG (N)**: hỏi lại DQG cho các phiếu Đã tiếp nhận trên trang ([xem trên](#cap-nhat-trang-thai-dqg)).
 - **Xuất Excel**: tải danh sách theo bộ lọc.
 - **☰ Chọn cột**: mặc định ẩn Số phiếu, Ghi chú, Người tạo.
 
@@ -58,3 +76,6 @@ Bấm **Xóa** trên dòng › xác nhận. Cần có quyền xóa. Hàng của 
 | Không tìm thấy phiếu vừa nhập | Kiểm tra **Thời gian** có gồm ngày nhập của phiếu; đặt các ô lọc khác về Tất cả. |
 | Không có nút Xóa | Tài khoản chưa có quyền xóa phiếu nhập. |
 | Không sửa được phiếu | Ngày của phiếu đã bị [khóa sổ](/tien-ich/don-vi-tai-khoan#khoa-so). |
+| Nút **Cập nhật trạng thái DQG** bị mờ | Trang đang xem không có phiếu **Đã tiếp nhận**. |
+| Hộp cập nhật báo chưa đăng nhập liên thông | Đăng nhập liên thông Dược quốc gia trên máy này rồi thử lại. |
+| Đang chạy thì dừng, báo hết phiên | Đăng nhập lại rồi bấm nút lần nữa: chỉ các phiếu còn Đã tiếp nhận được hỏi tiếp. |

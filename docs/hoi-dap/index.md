@@ -58,6 +58,10 @@ Mở phiếu ở [Danh sách phiếu nhập](/nhap-hang/danh-sach-phieu-nhap) �
 
 Dùng [Trả hàng nhà cung cấp](/nhap-hang/tra-hang-ncc): chọn nhà cung cấp, chọn phiếu nhập cũ, chọn hàng và số lượng trả.
 
+### Phiếu cứ hiện "Đã tiếp nhận" mà không chuyển sang Đã liên thông? {#da-tiep-nhan-dqg}
+
+DQG đã nhận phiếu nhưng phần mềm cần hỏi lại trạng thái. Ở danh sách phiếu, bấm nhãn **Đã tiếp nhận** của một phiếu, hoặc nút **Cập nhật trạng thái DQG (N)** để hỏi cả trang. Xem [phiếu nhập](/nhap-hang/danh-sach-phieu-nhap#cap-nhat-trang-thai-dqg), [phiếu xuất](/ban-hang/danh-sach-phieu-xuat#cap-nhat-trang-thai-dqg). Chỉ dùng với tài khoản liên thông DQG.
+
 ## Bán hàng
 
 ### Đang bán thì mất điện, hóa đơn có mất không? {#mat-dien}
