@@ -114,7 +114,7 @@ export const sidebar: DefaultTheme.Sidebar = [
         "link": "/nhap-hang/lap-phieu-nhap"
       },
       {
-        "text": "Nhập hàng từ hóa đơn điện tử (XML)",
+        "text": "Nhập hàng từ hóa đơn điện tử (XML, PDF)",
         "link": "/nhap-hang/nhap-tu-hddt"
       },
       {

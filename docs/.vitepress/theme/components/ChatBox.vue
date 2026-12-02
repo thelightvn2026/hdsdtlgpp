@@ -96,10 +96,10 @@ const tenManHinh = computed(() => {
 // (khóa = trang hướng dẫn của màn; url có #mục thì lấy đúng mục)
 const GOI_Y_DAU: Record<string, { nhan: string; url: string }[]> = {
   '/nhap-hang/lap-phieu-nhap.html': [
-    { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML)', url: '/nhap-hang/nhap-tu-hddt.html' }
+    { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML, PDF)', url: '/nhap-hang/nhap-tu-hddt.html' }
   ],
   '/nhap-hang/danh-sach-phieu-nhap.html': [
-    { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML)', url: '/nhap-hang/nhap-tu-hddt.html' }
+    { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML, PDF)', url: '/nhap-hang/nhap-tu-hddt.html' }
   ]
 }
 function timBai(url: string) {
@@ -169,7 +169,7 @@ const RE_NHANH: { tu: string[]; phai: string[]; hoi: string; lua: LuaChon[] }[] 
     lua: [
       { nhan: 'Nhập tồn khi bắt đầu dùng phần mềm (Nhập tồn đầu kỳ)', url: '/nhap-hang/nhap-ton-dau-ky.html' },
       { nhan: 'Nhập hàng từ nhà cung cấp: nhập thủ công', url: '/nhap-hang/lap-phieu-nhap.html' },
-      { nhan: 'Nhập hàng từ nhà cung cấp: từ file XML hóa đơn điện tử', url: '/nhap-hang/nhap-tu-hddt.html' }
+      { nhan: 'Nhập hàng từ nhà cung cấp: từ file XML, PDF hóa đơn điện tử', url: '/nhap-hang/nhap-tu-hddt.html' }
     ]
   },
   {
