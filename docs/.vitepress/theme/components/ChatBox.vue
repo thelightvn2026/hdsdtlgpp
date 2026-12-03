@@ -56,23 +56,75 @@ function boDau(s: string) {
 // Từ quá phổ biến, bỏ khi tìm để kết quả sát hơn
 const TU_BO = new Set(['the', 'nao', 'lam', 'sao', 'o', 'dau', 'cach', 'khi', 'thi', 'co', 'duoc', 'khong', 'cho', 'toi', 'minh', 'em', 'anh', 'chi', 'gi', 'la', 'va', 'de', 'cua', 'mot', 'nhu', 'bang', 'tren', 'vao', 'ra', 'muon', 'can', 'phai', 'hay', 'nhe', 'a', 'oi', 'giup'])
 
+// Khóa GIỮ DẤU của một từ, để phân biệt "nhanh" (nhanh chóng) với "nhánh" (chi nhánh), "nhập" với "nháp".
+// Dấu thanh được tách ra ghi thành số ở đầu, nên "hoá" và "hóa" (đặt dấu kiểu cũ/mới) vẫn là một từ.
+// Giữ nguyên ă â ê ô ơ ư đ. Bắt đầu bằng "~" để không lẫn với từ không dấu.
+const THANH: Record<string, string> = { '̀': '2', '́': '1', '̃': '4', '̉': '3', '̣': '5' }
+function khoaDau(s: string) {
+  let t = ''
+  const x = s.normalize('NFD').replace(/[̣̀́̃̉]/g, (m) => {
+    t = THANH[m]
+    return ''
+  })
+  return '~' + t + x.normalize('NFC')
+}
+const thuong = (s: string) => s.normalize('NFC').toLowerCase()
+
+// Mỗi từ trong bài được lưu 2 dạng: không dấu (cho khách gõ không dấu) và giữ dấu (cho khách gõ có dấu).
 const search = new MiniSearch<HoiDap>({
   idField: 'id',
   fields: ['q', 'khac', 'trang', 'aText'],
   storeFields: ['id'],
   processTerm: (t) => {
-    const x = boDau(t)
-    return x.length < 1 || TU_BO.has(x) ? null : x
+    const l = thuong(t)
+    const d = boDau(l)
+    return !d || TU_BO.has(d) ? null : [d, khoaDau(l)]
   },
-  searchOptions: { boost: { q: 3, khac: 3, trang: 1.5, aText: 1 }, fuzzy: 0.2, prefix: true, combineWith: 'OR' }
+  // từ giữ dấu: tìm đúng từ (không cho sai chữ, kẻo "nhanh" lại khớp "nhánh"); từ không dấu: cho gõ sai 1 chữ
+  searchOptions: { boost: { q: 3, khac: 3, trang: 1.5, aText: 1 }, fuzzy: (t: string) => (t[0] === '~' ? false : 0.2), prefix: true }
 })
 const byId = new Map<string, HoiDap>()
+// Chữ không dấu của tiêu đề và thân bài, để cộng điểm khi có đúng CỤM 2 từ khách gõ (vd "nhap hang")
+const chuBai = new Map<string, { tieuDe: string; than: string }>()
+const chuoiKhongDau = (s: string) => ' ' + boDau(s).replace(/[^a-z0-9]+/g, ' ') + ' '
 search.addAll(
   hoiDap.map((x) => {
     byId.set(x.id, x)
-    return { ...x, aText: x.a.replace(/<[^>]+>/g, ' ') } as any
+    const aText = x.a.replace(/<[^>]+>/g, ' ')
+    chuBai.set(x.id, { tieuDe: chuoiKhongDau([x.q, x.khac, x.trang].join(' · ')), than: chuoiKhongDau(aText) })
+    return { ...x, aText } as any
   })
 )
+
+// Tìm bài: khách gõ có dấu thì so từ có dấu, không dấu thì so không dấu.
+// Bài có ĐỦ các từ đứng trước, bài chỉ có một phần đứng sau. Bài có đúng cụm từ khách gõ được cộng điểm.
+function timBaiTheoCau(q: string, p: string) {
+  const tu = boDau(q)
+    .split(/[^a-z0-9]+/)
+    .filter((t) => t && !TU_BO.has(t))
+  const cum: string[] = []
+  for (let i = 0; i < tu.length - 1; i++) cum.push(' ' + tu[i] + ' ' + tu[i + 1] + ' ')
+  const coDau = thuong(q) !== boDau(q)
+  const processTerm = (t: string) => {
+    const l = thuong(t)
+    const d = boDau(l)
+    if (!d || TU_BO.has(d)) return null
+    return coDau ? khoaDau(l) : d
+  }
+  const boostDocument = (id: any) => {
+    const x = byId.get(String(id))
+    if (!x) return 1
+    let b = x.loai === 'hoi' ? 1.3 : x.loai === 'loi' ? 1.1 : 1
+    if (p && x.url.split('#')[0] === p) b *= 1.4
+    const c = chuBai.get(x.id)
+    if (c) for (const k of cum) b *= c.tieuDe.includes(k) ? 3 : c.than.includes(k) ? 1.5 : 1
+    return b
+  }
+  const du = search.search(q, { processTerm, boostDocument, combineWith: 'AND' })
+  const motPhan = search.search(q, { processTerm, boostDocument, combineWith: 'OR' })
+  const da = new Set(du.map((r) => r.id))
+  return [...du, ...motPhan.filter((r) => !da.has(r.id))]
+}
 
 const route = ref('')
 const tinNhan = ref<TinNhan[]>([])
@@ -175,6 +227,22 @@ function traLoi(x: HoiDap, cauHoi?: string) {
 type LuaChon = { nhan: string; url: string }
 const RE_NHANH: { tu: string[]; phai: string[]; hoi: string; lua: LuaChon[] }[] = [
   {
+    // "nhập hàng thế nào cho nhanh", "cách nhập hàng nhanh nhất"…
+    tu: ['nhap', 'hang', 'kho', 'thuoc', 'phieu', 'nhanh', 'hon', 'nhat', 'huong', 'dan', 'su', 'dung'],
+    phai: ['nhap', 'nhanh'],
+    hoi:
+      '<p>Các cách nhập hàng nhanh:</p><ul>' +
+      '<li><b>Nhà cung cấp gửi hóa đơn điện tử (file XML)</b>: ở màn Nhập hàng bấm <b>Nhập từ HĐĐT</b>, phần mềm tự điền cả phiếu, chỉ cần ghép sản phẩm.</li>' +
+      '<li><b>Chỉ có file PDF hóa đơn</b>: cũng trong hộp đó, bấm <b>Chọn hóa đơn PDF</b> (Bản PRO).</li>' +
+      '<li><b>Không có hóa đơn điện tử</b>: lập phiếu nhập, bấm <kbd>F3</kbd> tìm thuốc hoặc quét mã vạch, <kbd>Enter</kbd> để sang ô tiếp theo, <kbd>F6</kbd> để lưu.</li>' +
+      '</ul><p>Bấm một lựa chọn bên dưới:</p>',
+    lua: [
+      { nhan: '⚡ Nhập từ hóa đơn điện tử (file XML)', url: '/nhap-hang/nhap-tu-hddt.html' },
+      { nhan: '📄 Nhập từ hóa đơn PDF (Bản PRO)', url: '/nhap-hang/nhap-tu-hddt.html#pdf' },
+      { nhan: 'Không có hóa đơn: lập phiếu nhập, thêm hàng nhanh', url: '/nhap-hang/lap-phieu-nhap.html#_2-them-hang-vao-phieu' }
+    ]
+  },
+  {
     tu: ['nhap', 'hang', 'kho', 'thuoc', 'huong', 'dan', 'hd', 'hdsd', 'su', 'dung'],
     phai: ['nhap'],
     hoi:
@@ -189,7 +257,7 @@ const RE_NHANH: { tu: string[]; phai: string[]; hoi: string; lua: LuaChon[] }[] 
     ]
   },
   {
-    tu: ['ban', 'hang', 'thuoc', 'huong', 'dan', 'hd', 'hdsd', 'su', 'dung', 'cach', 'lam', 'sao', 'nao', 'the'],
+    tu: ['ban', 'hang', 'thuoc', 'huong', 'dan', 'hd', 'hdsd', 'su', 'dung', 'cach', 'lam', 'sao', 'nao', 'the', 'nhanh', 'hon', 'nhat'],
     phai: ['ban'],
     hoi:
       '<p>Anh/chị muốn bán hàng theo cách nào?</p><ul>' +
@@ -234,16 +302,7 @@ function gui() {
     cuon()
     return
   }
-  const p = trangHienTai.value
-  const kq = search.search(q, {
-    boostDocument: (id) => {
-      const x = byId.get(String(id))
-      if (!x) return 1
-      let b = x.loai === 'hoi' ? 1.3 : x.loai === 'loi' ? 1.1 : 1
-      if (p && x.url.split('#')[0] === p) b *= 1.4
-      return b
-    }
-  })
+  const kq = timBaiTheoCau(q, trangHienTai.value)
   if (!kq.length) {
     tinNhan.value.push({ ai: 'ban', text: q })
     tinNhan.value.push({
