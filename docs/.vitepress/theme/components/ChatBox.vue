@@ -98,13 +98,17 @@ const GOI_Y_HDDT = [
   { nhan: '⚡ Nhập nhanh từ hóa đơn điện tử (file XML)', url: '/nhap-hang/nhap-tu-hddt.html' },
   { nhan: '📄 Nhập từ hóa đơn PDF (Bản PRO)', url: '/nhap-hang/nhap-tu-hddt.html#pdf' }
 ]
+const GOI_Y_KHONG_DQG = [{ nhan: '❓ Sản phẩm không có trên Dược quốc gia thì sao?', url: '/hoi-dap/#khong-co-tren-dqg' }]
 const GOI_Y_DAU: Record<string, { nhan: string; url: string }[]> = {
   '/nhap-hang/lap-phieu-nhap.html': GOI_Y_HDDT,
   '/nhap-hang/danh-sach-phieu-nhap.html': GOI_Y_HDDT,
-  '/nhap-hang/nhap-tu-hddt.html': [{ nhan: '📄 Nhập từ hóa đơn PDF (Bản PRO)', url: '/nhap-hang/nhap-tu-hddt.html#pdf' }]
+  '/nhap-hang/nhap-tu-hddt.html': [{ nhan: '📄 Nhập từ hóa đơn PDF (Bản PRO)', url: '/nhap-hang/nhap-tu-hddt.html#pdf' }],
+  '/khai-bao/danh-muc-san-pham.html': GOI_Y_KHONG_DQG,
+  '/khai-bao/them-sua-hang-hoa.html': GOI_Y_KHONG_DQG,
+  '/khai-bao/thu-vien-thuoc.html': GOI_Y_KHONG_DQG
 }
 function timBai(url: string) {
-  return hoiDap.find((h) => h.loai === 'trang' && h.url === url) || hoiDap.find((h) => h.loai === 'muc' && h.url === url)
+  return hoiDap.find((h) => h.loai === 'trang' && h.url === url) || hoiDap.find((h) => (h.loai === 'muc' || h.loai === 'hoi') && h.url === url)
 }
 function goiYTheoMan(): GoiY[] {
   const p = trangHienTai.value

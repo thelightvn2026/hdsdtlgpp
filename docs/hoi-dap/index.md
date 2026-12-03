@@ -40,6 +40,15 @@ Có thể do tài khoản chưa có quyền, hoặc nhà thuốc dùng bản kh�
 
 Được. Tải file mẫu, điền rồi tải lên ở [Thêm sản phẩm từ Excel](/khai-bao/them-tu-excel). File có thể kèm số lô, hạn dùng, số lượng.
 
+### Sản phẩm không có trên Dược quốc gia (DQG) thì sao? {#khong-co-tren-dqg}
+
+- **Sản phẩm là thuốc**: nếu thư viện Dược quốc gia chưa cập nhật, bạn vẫn thêm mới sản phẩm và điền đầy đủ thông tin. Khi DQG cập nhật thì ghép (Map) ở màn Danh mục sản phẩm.
+- **Sản phẩm không phải thuốc**: thêm mới thông tin để quản lý trong cơ sở của mình.
+
+**Lưu ý:** sản phẩm không chọn thêm từ thư viện DQG, hoặc chưa Map liên thông, thì **không được đẩy lên CSDL Dược quốc gia**.
+
+Xem: [Hướng dẫn thêm sản phẩm mới](/khai-bao/them-sua-hang-hoa) · [Hướng dẫn Map liên thông](/khai-bao/danh-muc-san-pham#lien-thong-dqg)
+
 ## Nhập hàng
 
 ### Nhập hàng từ hóa đơn điện tử của nhà cung cấp thế nào? {#nhap-hddt}
