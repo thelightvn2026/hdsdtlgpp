@@ -16,14 +16,15 @@ routes:
 
 ## Dùng để làm gì
 
-Bốn sổ theo chuẩn GPP mà nhà thuốc **tự ghi** khi có sự việc. Phần mềm lưu và xuất ra Excel để in khi đoàn kiểm tra đến.
+Bốn sổ theo chuẩn GPP mà nhà thuốc **tự ghi** khi có sự việc. Phần mềm lưu lại; khi đoàn kiểm tra đến, bấm **In sổ** để in ra giấy (hoặc **Xuất Excel**).
 
 ## Cách dùng chung cho 4 sổ {#cach-dung}
 
 1. Chọn **Thời gian**, nhập **Từ khóa** nếu cần → **Xem sổ**.
 2. Bấm **Thêm mới**. Hộp nhập chia nhóm; ô có dấu * là bắt buộc. Bấm **Lưu** (hoặc **Thoát**, ✕, <kbd>Esc</kbd> để đóng).
 3. Sửa: bấm **Sửa** ở cột trái. Xóa: bấm thùng rác.
-4. **Xuất Excel**: toàn bộ sổ theo bộ lọc, để in.
+4. **In sổ**: in toàn bộ sổ theo bộ lọc, theo các cột đang hiện (bỏ cột không cần ở nút **☰ Chọn cột**). Xem [cách in sổ](/so-gpp/so-bao-cao#in-so).
+5. **Xuất Excel**: tải toàn bộ sổ theo bộ lọc ra file Excel.
 
 <Anh src="/anh/so-gpp/so-ghi-chep-01.jpg" alt="Sổ ghi chép: bộ lọc, nút Thêm mới, bảng" />
 
@@ -62,4 +63,5 @@ Các ô: **Thời gian** *, Nhiệt độ, Độ ẩm, Cách xử lý, Kết qu�
 | Hiện tượng | Cách xử lý |
 |---|---|
 | Không lưu được | Còn ô có dấu * chưa nhập. |
-| Excel thiếu dòng | Kiểm tra **Thời gian** và **Từ khóa** đang lọc. |
+| Excel, bản in thiếu dòng | Kiểm tra **Thời gian** và **Từ khóa** đang lọc. |
+| Bản in thiếu cột | Cột đó đang ẩn. Bấm **☰ Chọn cột**, tích lại cột cần in. |

@@ -28,6 +28,7 @@ Xem thêm: [Giao diện chung](/bat-dau/giao-dien-chung).
 - **Lưu tạm tự động** phiếu nhập và hóa đơn bán: mất điện, tắt trình duyệt vẫn mở lại được. [Xem](/ban-hang/lap-hoa-don#luu-tam)
 - **Nhập phiếu từ hóa đơn điện tử**: file XML, và file **PDF** (Bản PRO). [Xem](/nhap-hang/nhap-tu-hddt)
 - **Cập nhật trạng thái DQG cả trang** ở danh sách phiếu nhập, phiếu xuất (tài khoản liên thông DQG). [Xem](/nhap-hang/danh-sach-phieu-nhap#cap-nhat-trang-thai-dqg)
+- **In sổ GPP ngay trên trình duyệt**: nút **In sổ** ở mọi sổ GPP và Thẻ kho, in theo các cột đang hiện, có tên nhà thuốc và chỗ ký. [Xem](/so-gpp/so-bao-cao#in-so)
 - **In mã vạch ngay trên trình duyệt**: đủ các khổ tem, thêm tem mã QR, nhớ tùy chọn in. [Xem](/khai-bao/in-ma-vach)
 - **Mẫu in phiếu bán riêng cho từng chi nhánh**: nút **Mẫu in** trên dải tab Bán hàng.
 - **Lịch sử mua hàng của khách** (Bản PRO, có tab Hàng trả lại) và **Lịch sử nhà cung cấp**.

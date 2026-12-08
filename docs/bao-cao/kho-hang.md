@@ -43,6 +43,7 @@ Cách lọc, xuất Excel, chọn cột giống nhau ở mọi báo cáo: xem [C
 3. Cột **Chứng từ N/X**: bấm số phiếu để mở phiếu.
 
 - **Xuất Excel** thẻ kho.
+- **In sổ**: in thẻ kho của sản phẩm đang chọn (A4 dọc), theo các cột đang hiện trong **☰ Chọn cột**. Xem [cách in sổ](/so-gpp/so-bao-cao#in-so).
 - **Mẫu sổ ▾**: Sổ nhập xuất tồn thuốc kiểm soát đặc biệt; S2d-HKD <span class="the the--pro">Bản PRO</span>.
 
 <Anh src="/anh/bao-cao/the-kho-01.jpg" alt="Thẻ kho của một sản phẩm" />
