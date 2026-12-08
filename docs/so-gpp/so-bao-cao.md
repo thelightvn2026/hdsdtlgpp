@@ -36,12 +36,16 @@ Nút **In sổ** (biểu tượng máy in, cạnh **Xuất Excel**) in sổ ngay
 2. Bấm **☰ Chọn cột**, bỏ tích các cột không cần in. **Cột đang ẩn thì không in.** Lựa chọn cột được nhớ trên máy này cho lần sau.
 3. Bấm **In sổ**. Hộp in của trình duyệt mở ra: chọn máy in (hoặc **Lưu dưới dạng PDF**), rồi bấm **In**.
 
+<Anh src="/anh/so-gpp/in-so-chon-cot.jpg" alt="Nút In sổ và hộp Chọn cột: nhóm Cột hiển thị / cột in" />
+
 Bản in gồm:
 
 - Tên, địa chỉ nhà thuốc; tên sổ; khoảng thời gian đang lọc.
 - **Toàn bộ** các dòng theo bộ lọc, không chỉ trang đang xem trên màn hình.
 - Ngày in và chỗ ký **Người lập**, **Dược sĩ phụ trách chuyên môn**.
 - Khổ A4 ngang. Sổ nhiều cột thì chữ tự nhỏ lại cho vừa trang; muốn chữ to hơn, bỏ bớt cột trong **☰ Chọn cột**.
+
+<Anh src="/anh/so-gpp/in-so-mau.jpg" alt="Bản in mẫu Sổ nhập thuốc (dữ liệu minh họa)" />
 
 ## Sổ kiểm nhập thuốc {#kiem-nhap-thuoc}
 

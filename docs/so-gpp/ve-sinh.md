@@ -24,6 +24,8 @@ routes:
 4. Nút **Lưu** chỉ hiện sau khi anh/chị tích hoặc bỏ tích ít nhất một ô. Bấm **Lưu** để ghi lại.
 5. **In sổ**: in bảng vệ sinh của tháng đang xem, ô đã tích in dấu ✓. Bấm **Lưu** trước khi in để sổ trên máy khớp với bản in. Hoặc **Xuất Excel**.
 
+<Anh src="/anh/so-gpp/ve-sinh-in-mau.jpg" alt="Bản in mẫu Sổ theo dõi vệ sinh (dữ liệu minh họa)" />
+
 ## Lỗi hay gặp
 
 | Hiện tượng | Cách xử lý |
