@@ -169,7 +169,7 @@ export function buildHoiDap(pages: Page[]): HoiDap[] {
             id: 'loi-' + slugify(p.url + '-' + cells[1]).slice(0, 80),
             loai: 'loi',
             q: stripTags(mdInline(cells[1])),
-            a: `<p>${mdInline(cells[2])}</p>`,
+            a: `<p>${mdInline(cells[2])}</p>` + videoTrang,
             url: pageUrl,
             trang: tenTrang,
             khac: '',
@@ -185,7 +185,7 @@ export function buildHoiDap(pages: Page[]): HoiDap[] {
         continue
       }
       // Trang "Có gì mới": Trợ lý hiện đủ danh sách, không cắt ngắn
-      // Mục không có video riêng: dùng video của trang nếu trang chỉ có một video (vd hỏi "nhập hóa đơn PDF" ra mục PDF vẫn có link video)
+      // Mục (và dòng "Lỗi hay gặp") không có video riêng: dùng video của trang nếu trang chỉ có một video (vd hỏi "nhập hóa đơn PDF" vẫn có link video)
       const a = mdBlock(s.lines, pageUrl.startsWith('/bat-dau/co-gi-moi') ? 4000 : 420) + (videoTrong(s.lines) || videoTrang)
       if (!stripTags(a)) continue
       // Mục kiểu "1. Khách hàng", "Bước 2: Ghép sản phẩm" → ghi kèm tên trang cho dễ hiểu
