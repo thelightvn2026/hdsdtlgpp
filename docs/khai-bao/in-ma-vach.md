@@ -16,9 +16,13 @@ In tem **mã vạch** hoặc tem **mã QR** (có thể kèm giá bán) dán lên
 
 Mở nhanh từ **Phiếu nhập** hoặc **Phiếu điều chuyển** (nút **In mã vạch**): màn này mở sẵn tab 2 với các sản phẩm của phiếu.
 
+<VideoHD id="nDF6hy3PjtI" tieu-de="In mã vạch theo phiếu nhập" thoi-luong="1:37" />
+
 <Anh src="/anh/khai-bao/in-ma-vach-01.jpg" alt="In mã vạch: tab Chọn sản phẩm, thiết lập in" />
 
 ## Các bước thao tác
+
+<VideoHD id="m8IOxgYPox0" tieu-de="In tem mã vạch" thoi-luong="1:57" />
 
 ### Tab "1. Chọn sản phẩm"
 

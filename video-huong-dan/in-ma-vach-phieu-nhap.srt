@@ -1,0 +1,23 @@
+1
+00:00:00,350 --> 00:00:09,719
+Nhập hàng xong, muốn in tem mã vạch cho đúng các thuốc vừa nhập, anh chị vào menu Tạo phiếu, chọn Danh sách phiếu nhập. Chọn thời gian rồi bấm Tìm kiếm.
+
+2
+00:00:20,396 --> 00:00:29,015
+Bấm Xem ở phiếu vừa nhập. Trong hộp xem nhanh, bấm In mã vạch. Trên màn Phiếu nhập cũng có nút In mã vạch ở chân trang.
+
+3
+00:00:34,250 --> 00:00:43,119
+Hộp In mã vạch mở sẵn tab Sản phẩm đã chọn với các thuốc của phiếu. Số tem in lấy bằng số lượng nhập, anh chị sửa lại nếu không cần in hết.
+
+4
+00:00:44,037 --> 00:00:50,920
+Muốn in tem theo đơn vị khác, ví dụ Hộp thay cho Viên, sang tab Chọn sản phẩm, đổi đơn vị tính ngay trên dòng.
+
+5
+00:00:56,474 --> 00:01:00,821
+Chọn khổ tem, tích hoặc bỏ In giá bán, rồi bấm In tem.
+
+6
+00:01:09,676 --> 00:01:18,485
+File PDF tem mở ở tab mới. Bấm biểu tượng máy in, chọn máy in tem, để tỉ lệ mặc định hoặc kích thước thực, rồi bấm In.

@@ -1,0 +1,27 @@
+1
+00:00:00,350 --> 00:00:09,909
+Để in tem mã vạch dán lên hộp thuốc, anh chị vào menu Khai báo, chọn In mã vạch. Màn này có hai tab: Chọn sản phẩm, và Sản phẩm đã chọn.
+
+2
+00:00:15,007 --> 00:00:29,507
+Ở cột lọc bên trái, chọn Danh sách: tất cả sản phẩm, in sản phẩm theo ngày nhập, hoặc danh mục quốc gia. Có thể lọc theo nhóm, vị trí, hoặc gõ tên, mã vạch rồi bấm Tìm kiếm. Sản phẩm ghi Chưa có mã thì chưa in được.
+
+3
+00:00:30,357 --> 00:00:40,987
+Tích chọn sản phẩm cần in. Số tem in tự lấy bằng số tồn kho, anh chị bấm vào ô để sửa lại số tem cần in. Có thể đổi đơn vị tính ngay trên dòng.
+
+4
+00:00:48,079 --> 00:00:53,355
+Tab Sản phẩm đã chọn để xem lại danh sách sẽ in, sửa số tem hoặc xóa dòng không cần.
+
+5
+00:00:59,855 --> 00:01:13,843
+Phần Thiết lập in: chọn Loại mã là mã vạch hoặc mã QR. Chọn Khổ tem đúng loại giấy đang lắp trên máy in. Không muốn in giá lên tem thì bỏ tích In giá bán. Tem in bị lệch thì chỉnh ở ô Căn lệch khổ này.
+
+6
+00:01:19,503 --> 00:01:25,062
+Bấm nút In tem. Phần mềm tạo file PDF tem và mở ở tab mới.
+
+7
+00:01:30,202 --> 00:01:45,190
+Kiểm tra tem trong file PDF, rồi bấm biểu tượng máy in. Chọn máy in tem, để tỉ lệ mặc định hoặc kích thước thực, rồi bấm In. Tên ở đầu tem lấy từ ô Ký hiệu mã vạch, trong Tiện ích, Thông tin đơn vị sử dụng, phần Thông tin khác.

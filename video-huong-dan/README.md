@@ -24,5 +24,8 @@ Danh sách phát YouTube: https://www.youtube.com/playlist?list=PLaM7AeKZSbws
 | Sửa phiếu bán hàng đã lưu | `sua-phieu-ban.mp4` (+ .srt) | https://youtu.be/iCpTh1Hh9v0 | [/ban-hang/lap-hoa-don](https://hdsdtlgpp.tlgo.vn/ban-hang/lap-hoa-don) |
 | Xem lại danh sách phiếu bán hàng | `xem-phieu-ban.mp4` (+ .srt) | https://youtu.be/dOlqpt3pmq0 | [/ban-hang/danh-sach-phieu-xuat](https://hdsdtlgpp.tlgo.vn/ban-hang/danh-sach-phieu-xuat) |
 | Trả hàng cho nhà cung cấp | `tra-hang-ncc.mp4` (+ .srt) | https://youtu.be/9APnp-HJZ2U | [/nhap-hang/tra-hang-ncc](https://hdsdtlgpp.tlgo.vn/nhap-hang/tra-hang-ncc) |
+| Khách trả lại hàng | `khach-tra-lai.mp4` (+ .srt) | https://youtu.be/RAvtWDpeMz0 | [/ban-hang/khach-tra-lai](https://hdsdtlgpp.tlgo.vn/ban-hang/khach-tra-lai) |
+| In tem mã vạch | `in-ma-vach.mp4` (+ .srt) | https://youtu.be/m8IOxgYPox0 | [/khai-bao/in-ma-vach](https://hdsdtlgpp.tlgo.vn/khai-bao/in-ma-vach) |
+| In mã vạch theo phiếu nhập | `in-ma-vach-phieu-nhap.mp4` (+ .srt) | https://youtu.be/nDF6hy3PjtI | [/khai-bao/in-ma-vach](https://hdsdtlgpp.tlgo.vn/khai-bao/in-ma-vach) |
 
 Thêm video mới: tải lên kênh YouTube, rồi đặt `<VideoHD id="<mã video>" tieu-de="..." thoi-luong="m:ss" />` ngay dưới tiêu đề mục trong trang `.md`. Chatbox tự gắn link "Xem video" vào câu trả lời của mục đó.

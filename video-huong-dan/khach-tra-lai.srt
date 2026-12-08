@@ -1,0 +1,27 @@
+1
+00:00:00,350 --> 00:00:08,873
+Khi khách mang thuốc đã mua đến trả lại, anh chị vào menu Tạo phiếu, chọn Khách trả lại. Phiếu làm theo ba bước ghi ở đầu màn hình.
+
+2
+00:00:16,387 --> 00:00:21,672
+Bước một, chọn khách hàng. Gõ tên hoặc số điện thoại rồi chọn đúng khách.
+
+3
+00:00:25,019 --> 00:00:33,638
+Bước hai, bấm Chọn phiếu bán để trả. Hộp chọn liệt kê các phiếu bán của khách này. Bấm Chọn ở phiếu khách đã mua.
+
+4
+00:00:40,636 --> 00:00:49,409
+Tích chọn thuốc khách trả, nhập số lượng trả lại, không quá số khách đã mua. Rồi bấm Áp dụng. Thuốc được đưa vào phiếu.
+
+5
+00:01:00,372 --> 00:01:08,705
+Ghi lý do trả nếu cần. Chân trang hiện số tiền trả lại khách. Ô Đã trả khách là số tiền anh chị đưa lại cho khách.
+
+6
+00:01:15,167 --> 00:01:21,167
+Kiểm tra xong, bấm Lưu, hoặc phím F chín. Thuốc trả được cộng lại vào kho.
+
+7
+00:01:22,017 --> 00:01:31,409
+Muốn xem lại phiếu khách trả, bấm Danh sách phiếu nhập, chọn Loại phiếu là Khách trả lại, rồi bấm Tìm kiếm. Bấm Xem để xem chi tiết thuốc khách đã trả.

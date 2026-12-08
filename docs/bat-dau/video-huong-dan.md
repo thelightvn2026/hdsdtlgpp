@@ -125,3 +125,23 @@ Bài chi tiết: [Xem, sửa hóa đơn đã lưu](/ban-hang/lap-hoa-don#sua-phi
 <VideoHD id="dOlqpt3pmq0" tieu-de="Xem lại danh sách phiếu bán hàng" thoi-luong="1:24" />
 
 Bài chi tiết: [Danh sách phiếu xuất](/ban-hang/danh-sach-phieu-xuat#tim)
+
+### Khách trả lại hàng
+
+<VideoHD id="RAvtWDpeMz0" tieu-de="Khách trả lại hàng" thoi-luong="1:53" />
+
+Bài chi tiết: [Khách trả lại](/ban-hang/khach-tra-lai)
+
+## Mã vạch {#ma-vach}
+
+### In tem mã vạch
+
+<VideoHD id="m8IOxgYPox0" tieu-de="In tem mã vạch" thoi-luong="1:57" />
+
+Bài chi tiết: [In mã vạch](/khai-bao/in-ma-vach)
+
+### In mã vạch theo phiếu nhập
+
+<VideoHD id="nDF6hy3PjtI" tieu-de="In mã vạch theo phiếu nhập" thoi-luong="1:37" />
+
+Bài chi tiết: [In mã vạch](/khai-bao/in-ma-vach)

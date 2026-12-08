@@ -18,6 +18,8 @@ Nhận lại thuốc khách đã mua (đổi ý, mua thừa…). Hàng trả đ�
 
 ## Các bước thao tác
 
+<VideoHD id="RAvtWDpeMz0" tieu-de="Khách trả lại hàng" thoi-luong="1:53" />
+
 1. Chọn **Khách hàng**.
 2. Bấm **Chọn phiếu bán để trả**. Hộp chọn có 2 bước:
    - **1. Chọn phiếu bán**: lọc số phiếu, sản phẩm (<kbd>F3</kbd>), thời gian; bấm **Chọn** ở phiếu khách đã mua.
