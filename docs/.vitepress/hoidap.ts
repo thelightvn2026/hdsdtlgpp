@@ -135,6 +135,8 @@ export function buildHoiDap(pages: Page[]): HoiDap[] {
     const body = p.src.replace(/^---[\s\S]*?\n---\n/, '')
     const lines = body.split(/\r?\n/)
     const laTrangHoiDap = p.url.startsWith('/hoi-dap')
+    const videoCuaTrang = lines.filter((l) => /^<VideoHD\s/.test(l.trim()))
+    const videoTrang = new Set(videoCuaTrang.map((l) => (l.match(/id="([^"]*)"/) || [])[1])).size === 1 ? videoTrong(videoCuaTrang.slice(0, 1)) : ''
 
     // Chia theo tiêu đề ## / ###
     type Sec = { level: number; text: string; id: string; lines: string[] }
@@ -153,7 +155,7 @@ export function buildHoiDap(pages: Page[]): HoiDap[] {
     for (const s of secs) {
       if (laTrangHoiDap) {
         if (s.level === 3) {
-          list.push({ id: 'hoi-' + s.id, loai: 'hoi', q: s.text, a: mdBlock(s.lines, 900), url: pageUrl + '#' + s.id, trang: tenTrang, khac: '', routes: [] })
+          list.push({ id: 'hoi-' + s.id, loai: 'hoi', q: s.text, a: mdBlock(s.lines, 900) + videoTrong(s.lines), url: pageUrl + '#' + s.id, trang: tenTrang, khac: '', routes: [] })
         }
         continue
       }
@@ -183,7 +185,8 @@ export function buildHoiDap(pages: Page[]): HoiDap[] {
         continue
       }
       // Trang "Có gì mới": Trợ lý hiện đủ danh sách, không cắt ngắn
-      const a = mdBlock(s.lines, pageUrl.startsWith('/bat-dau/co-gi-moi') ? 4000 : 420) + videoTrong(s.lines)
+      // Mục không có video riêng: dùng video của trang nếu trang chỉ có một video (vd hỏi "nhập hóa đơn PDF" ra mục PDF vẫn có link video)
+      const a = mdBlock(s.lines, pageUrl.startsWith('/bat-dau/co-gi-moi') ? 4000 : 420) + (videoTrong(s.lines) || videoTrang)
       if (!stripTags(a)) continue
       // Mục kiểu "1. Khách hàng", "Bước 2: Ghép sản phẩm" → ghi kèm tên trang cho dễ hiểu
       const goc = s.text.replace(/^(\d+\.\s*|Bước\s*\d+\s*:\s*)/i, '')

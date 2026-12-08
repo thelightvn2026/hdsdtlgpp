@@ -56,6 +56,12 @@ Bài chi tiết: [Xóa phiếu nhập](/nhap-hang/danh-sach-phieu-nhap#xoa)
 
 Bài chi tiết: [Nhập hàng từ hóa đơn điện tử (XML, PDF)](/nhap-hang/nhap-tu-hddt)
 
+### Trả hàng cho nhà cung cấp
+
+<VideoHD id="9APnp-HJZ2U" tieu-de="Trả hàng cho nhà cung cấp" thoi-luong="1:58" />
+
+Bài chi tiết: [Trả hàng nhà cung cấp](/nhap-hang/tra-hang-ncc)
+
 ## Đơn vị tính {#don-vi-tinh}
 
 ### Thêm nhiều đơn vị tính cho sản phẩm (Viên, Vỉ, Hộp)
@@ -102,3 +108,20 @@ Bài chi tiết: [Bán thuốc theo đơn thuốc điện tử (đơn quốc gia
 
 Bài chi tiết: [Xóa phiếu bán hàng](/ban-hang/danh-sach-phieu-xuat#dong)
 
+### Bán hàng cho khách nợ, trả trước một phần
+
+<VideoHD id="JKOUBTKFXd4" tieu-de="Bán hàng cho khách nợ, trả trước một phần" thoi-luong="1:07" />
+
+Bài chi tiết: [Thu tiền và lưu](/ban-hang/lap-hoa-don#_4-thu-tien-va-luu)
+
+### Sửa phiếu bán hàng đã lưu
+
+<VideoHD id="iCpTh1Hh9v0" tieu-de="Sửa phiếu bán hàng đã lưu" thoi-luong="1:12" />
+
+Bài chi tiết: [Xem, sửa hóa đơn đã lưu](/ban-hang/lap-hoa-don#sua-phieu)
+
+### Xem lại danh sách phiếu bán hàng
+
+<VideoHD id="dOlqpt3pmq0" tieu-de="Xem lại danh sách phiếu bán hàng" thoi-luong="1:24" />
+
+Bài chi tiết: [Danh sách phiếu xuất](/ban-hang/danh-sach-phieu-xuat#tim)

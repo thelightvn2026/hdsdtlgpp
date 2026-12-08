@@ -1,0 +1,19 @@
+1
+00:00:00,350 --> 00:00:14,123
+Khi khách mua hàng mà chưa trả đủ tiền, anh chị vẫn bán như bình thường, nhưng phải chọn đúng khách hàng, không dùng Khách lẻ. Gõ tên hoặc số điện thoại vào ô Khách hàng rồi chọn. Góc dưới bên trái hiện số tiền khách đang còn nợ.
+
+2
+00:00:14,973 --> 00:00:22,032
+Tìm thuốc, chọn lô, nhập số lượng rồi bấm Enter. Ô Tiền phải thu hiện tổng số tiền của phiếu.
+
+3
+00:00:32,408 --> 00:00:43,265
+Ô Khách trả mặc định bằng tiền phải thu. Khách trả thiếu thì sửa lại số tiền khách đưa thực tế, ví dụ khách chỉ trả một nửa. Phần còn thiếu sẽ ghi vào công nợ của khách.
+
+4
+00:00:44,115 --> 00:00:48,343
+Bấm Lưu F sáu, hoặc Lưu và In F bảy để lưu phiếu.
+
+5
+00:00:49,421 --> 00:01:00,159
+Lần sau chọn lại khách này, dòng Còn nợ ở góc dưới bên trái hiện số tiền khách còn nợ. Khi khách trả nợ, anh chị ghi phiếu thu ở menu Thu chi, mục Thu chi công nợ.

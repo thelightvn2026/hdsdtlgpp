@@ -18,6 +18,8 @@ Trả lại cho nhà cung cấp hàng lỗi, cận date, nhập thừa… Hàng 
 
 ## Các bước thao tác
 
+<VideoHD id="9APnp-HJZ2U" tieu-de="Trả hàng cho nhà cung cấp" thoi-luong="1:58" />
+
 1. Chọn **Nhà cung cấp**.
 2. Bấm **Chọn phiếu nhập để trả**. Hộp chọn có 2 bước:
    - **1. Chọn phiếu nhập**: lọc theo số phiếu, sản phẩm (<kbd>F3</kbd>), thời gian; bấm **Chọn** ở phiếu cần trả.

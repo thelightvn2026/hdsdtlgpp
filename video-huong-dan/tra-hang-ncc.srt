@@ -1,0 +1,27 @@
+1
+00:00:00,350 --> 00:00:11,207
+Khi cần trả lại hàng lỗi, hàng cận date hoặc nhập thừa cho nhà cung cấp, anh chị vào menu Tạo phiếu, chọn Trả hàng NCC. Phiếu trả làm theo ba bước ghi ở đầu màn hình.
+
+2
+00:00:16,042 --> 00:00:19,199
+Bước một, chọn nhà cung cấp cần trả hàng.
+
+3
+00:00:23,235 --> 00:00:32,639
+Bước hai, bấm Chọn phiếu nhập để trả. Hộp chọn liệt kê các phiếu nhập của nhà cung cấp này. Bấm Chọn ở phiếu nhập có hàng cần trả.
+
+4
+00:00:38,002 --> 00:00:47,002
+Tích chọn mặt hàng cần trả, nhập số lượng trả lại, không quá số đã nhập. Rồi bấm Áp dụng. Hàng được đưa vào phiếu trả.
+
+5
+00:00:54,333 --> 00:01:10,523
+Bước ba, kiểm tra lại số lượng, giá nhập. Ghi lý do trả ở ô Ghi chú. Ô Nhà cung cấp phải hoàn là số tiền được trả lại. Ô Đã nhận là số tiền nhà cung cấp đã hoàn thực tế, nếu chưa nhận đủ thì sửa lại, phần còn lại ghi vào công nợ.
+
+6
+00:01:11,373 --> 00:01:17,575
+Bấm Lưu F chín, hoặc Lưu và In F bảy. Hàng trả bị trừ khỏi tồn kho.
+
+7
+00:01:19,796 --> 00:01:35,915
+Để xem lại phiếu trả, bấm Danh sách phiếu xuất ở góc trên. Chọn Loại phiếu là Trả NCC rồi bấm Tìm kiếm. Phiếu xuất hủy cũng xem ở đây, chọn Loại phiếu là Phiếu xuất hủy. Bấm Xem ở đầu dòng để mở lại phiếu, in phiếu hoặc sửa.

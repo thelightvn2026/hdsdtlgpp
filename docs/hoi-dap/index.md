@@ -53,6 +53,8 @@ Xem: [Hướng dẫn thêm sản phẩm mới](/khai-bao/them-sua-hang-hoa) · [
 
 ### Nhập hàng từ hóa đơn điện tử của nhà cung cấp thế nào? {#nhap-hddt}
 
+<VideoHD id="MTX3ukJqZCo" tieu-de="Nhập hàng từ hóa đơn điện tử (XML, PDF)" thoi-luong="1:57" />
+
 Có file XML: ở màn Nhập hàng bấm **Nhập từ HĐĐT** ([hướng dẫn](/nhap-hang/nhap-tu-hddt)). Chỉ có file PDF: cũng ở hộp này, bấm **Chọn hóa đơn PDF** ([Bản PRO](/nhap-hang/nhap-tu-hddt#pdf)). Không có file: lấy hóa đơn từ hệ thống thuế ở [Hóa đơn điện tử từ cơ quan thuế](/thue-hkd/hddt-co-quan-thue) (chỉ dành cho cơ sở có sử dụng xuất hóa đơn điện tử).
 
 ### Nhà cung cấp giao theo Hộp mà sản phẩm chỉ có Viên? {#them-don-vi-hop}

@@ -20,5 +20,9 @@ Danh sách phát YouTube: https://www.youtube.com/playlist?list=PLaM7AeKZSbws
 | Bán thuốc kê đơn theo đơn bác sĩ (đơn giấy) | `ban-thuoc-ke-don.mp4` (+ .srt) | https://youtu.be/hCOQAgACCm4 | [/ban-hang/ban-theo-don](https://hdsdtlgpp.tlgo.vn/ban-hang/ban-theo-don) |
 | Bán thuốc theo đơn thuốc điện tử (đơn quốc gia) | `ban-don-thuoc-dien-tu.mp4` (+ .srt) | https://youtu.be/fv1yCxjj9l4 | [/ban-hang/ban-theo-don](https://hdsdtlgpp.tlgo.vn/ban-hang/ban-theo-don) |
 | Xóa phiếu bán hàng | `xoa-phieu-ban.mp4` (+ .srt) | https://youtu.be/0TgFUOkUgq8 | [/ban-hang/danh-sach-phieu-xuat](https://hdsdtlgpp.tlgo.vn/ban-hang/danh-sach-phieu-xuat) |
+| Bán hàng cho khách nợ, trả trước một phần | `ban-hang-no.mp4` (+ .srt) | https://youtu.be/JKOUBTKFXd4 | [/ban-hang/lap-hoa-don](https://hdsdtlgpp.tlgo.vn/ban-hang/lap-hoa-don) |
+| Sửa phiếu bán hàng đã lưu | `sua-phieu-ban.mp4` (+ .srt) | https://youtu.be/iCpTh1Hh9v0 | [/ban-hang/lap-hoa-don](https://hdsdtlgpp.tlgo.vn/ban-hang/lap-hoa-don) |
+| Xem lại danh sách phiếu bán hàng | `xem-phieu-ban.mp4` (+ .srt) | https://youtu.be/dOlqpt3pmq0 | [/ban-hang/danh-sach-phieu-xuat](https://hdsdtlgpp.tlgo.vn/ban-hang/danh-sach-phieu-xuat) |
+| Trả hàng cho nhà cung cấp | `tra-hang-ncc.mp4` (+ .srt) | https://youtu.be/9APnp-HJZ2U | [/nhap-hang/tra-hang-ncc](https://hdsdtlgpp.tlgo.vn/nhap-hang/tra-hang-ncc) |
 
 Thêm video mới: tải lên kênh YouTube, rồi đặt `<VideoHD id="<mã video>" tieu-de="..." thoi-luong="m:ss" />` ngay dưới tiêu đề mục trong trang `.md`. Chatbox tự gắn link "Xem video" vào câu trả lời của mục đó.

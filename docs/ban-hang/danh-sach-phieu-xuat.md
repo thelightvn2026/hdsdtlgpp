@@ -18,6 +18,8 @@ Tìm lại hóa đơn bán, phiếu trả hàng nhà cung cấp, phiếu xuất 
 
 ## Tìm phiếu {#tim}
 
+<VideoHD id="dOlqpt3pmq0" tieu-de="Xem lại danh sách phiếu bán hàng" thoi-luong="1:24" />
+
 - Ô **Tìm phiếu** ở hàng nút: theo khách hàng, số phiếu, số điện thoại, bác sĩ.
 - Cột lọc bên trái:
   - **Thời gian**.
@@ -28,6 +30,8 @@ Tìm lại hóa đơn bán, phiếu trả hàng nhà cung cấp, phiếu xuất 
 - Bấm **Tìm kiếm** (ghim ở đáy cột lọc). Dòng **TỔNG CỘNG** cố định đầu bảng.
 
 ## Trên mỗi dòng {#dong}
+
+<VideoHD id="iCpTh1Hh9v0" tieu-de="Sửa phiếu bán hàng đã lưu" thoi-luong="1:12" />
 
 <VideoHD id="0TgFUOkUgq8" tieu-de="Xóa phiếu bán hàng" thoi-luong="0:59" />
 

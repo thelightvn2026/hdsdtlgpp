@@ -1,0 +1,19 @@
+1
+00:00:00,350 --> 00:00:09,123
+Khi lỡ bán sai giá hoặc sai số lượng, anh chị không cần xóa phiếu mà có thể sửa lại. Vào menu Tạo phiếu, chọn Danh sách phiếu xuất.
+
+2
+00:00:10,729 --> 00:00:17,731
+Chọn ngày bán ở cột lọc bên trái, gõ tên khách, số điện thoại hoặc số phiếu vào ô tìm phía trên, rồi bấm Tìm kiếm.
+
+3
+00:00:27,027 --> 00:00:36,788
+Bấm Xem ở đầu dòng để xem nhanh các thuốc trong phiếu. Đúng phiếu cần sửa thì bấm Mở phiếu. Phiếu mở ra ở chế độ Đang xem, chưa sửa được.
+
+4
+00:00:42,254 --> 00:00:52,277
+Bấm nút Sửa phiếu, nhãn đổi thành Đang sửa. Bấm vào ô Số lượng hoặc Giá bán trên dòng thuốc để sửa lại. Tổng tiền và tiền phải thu tự tính lại.
+
+5
+00:01:01,666 --> 00:01:09,904
+Sửa xong bấm Lưu F sáu, hoặc Lưu và In F bảy nếu cần in lại phiếu. Tồn kho và doanh thu được cập nhật theo số mới.

@@ -98,6 +98,8 @@ Rê chuột lên các nút biểu tượng để xem chú thích.
 
 ### 4. Thu tiền và lưu
 
+<VideoHD id="JKOUBTKFXd4" tieu-de="Bán hàng cho khách nợ, trả trước một phần" thoi-luong="1:07" />
+
 Chân trang dính dưới đáy màn hình:
 
 - **Tiền phải thu** (1, chữ đỏ) = tổng tiền − chiết khấu − tiền đổi điểm (+ VAT nếu có).
@@ -143,6 +145,8 @@ Bấm **Tiền thừa (F5)**:
 - Bản tạm tự xóa khi hóa đơn lưu thành công, khi xóa hết thuốc hoặc đóng tab hóa đơn.
 
 ## Xem, sửa hóa đơn đã lưu {#sua-phieu}
+
+<VideoHD id="iCpTh1Hh9v0" tieu-de="Sửa phiếu bán hàng đã lưu" thoi-luong="1:12" />
 
 Mở từ [Danh sách phiếu xuất](/ban-hang/danh-sach-phieu-xuat). Nhãn đầu phiếu: **Phiếu mới** / **Đang xem** / **Đang sửa**. Bấm **Sửa phiếu** để sửa.
 

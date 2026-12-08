@@ -1,0 +1,23 @@
+1
+00:00:00,350 --> 00:00:10,933
+Để xem lại các phiếu bán, hóa đơn đã xuất, anh chị vào menu Tạo phiếu, chọn Danh sách phiếu xuất. Màn này gồm phiếu bán hàng, phiếu trả nhà cung cấp và phiếu xuất hủy.
+
+2
+00:00:13,605 --> 00:00:23,259
+Ở cột lọc bên trái, chọn thời gian theo ngày, tháng, quý hoặc năm, rồi bấm Tìm kiếm. Dòng Tổng cộng ở đầu bảng cho biết tổng tiền các phiếu trong kỳ.
+
+3
+00:00:30,489 --> 00:00:37,824
+Muốn tìm nhanh một phiếu, gõ tên khách, số điện thoại, số phiếu hoặc tên bác sĩ vào ô tìm phía trên, rồi bấm Tìm kiếm.
+
+4
+00:00:43,316 --> 00:00:52,363
+Bấm Xem ở đầu dòng để xem nhanh phiếu: khách hàng, các thuốc, tổng tiền và số tiền khách đã trả. Bấm Mở phiếu nếu cần in lại hoặc sửa.
+
+5
+00:00:59,499 --> 00:01:09,046
+Ô Loại phiếu dùng để chuyển sang xem phiếu trả nhà cung cấp hoặc phiếu xuất hủy. Có thể lọc thêm theo người bán, hóa đơn điện tử, hoặc chỉ các phiếu bán theo đơn.
+
+6
+00:01:09,896 --> 00:01:17,074
+Nút Xuất Excel để tải danh sách phiếu trong kỳ về máy. Nút Xóa ở đầu dòng để xóa phiếu bán bị lập sai.
