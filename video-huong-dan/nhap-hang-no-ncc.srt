@@ -1,0 +1,19 @@
+1
+00:00:00,350 --> 00:00:17,885
+Khi nhập hàng mà chưa trả đủ tiền cho nhà cung cấp, anh chị vẫn lập phiếu nhập như bình thường. Vào menu Nhập hàng, chọn nhà cung cấp, rồi thêm từng dòng hàng với số lô, hạn dùng, số lượng và giá nhập. Trước khi lưu, anh chị chỉ cần sửa số tiền ở ô Tiền thanh toán, ngay cạnh nút Lưu.
+
+2
+00:00:29,604 --> 00:00:42,365
+Ô Tiền phải trả là tổng tiền của phiếu. Ở ô Tiền thanh toán, nhập số tiền thực trả. Nợ toàn bộ thì nhập số không. Trả một phần thì nhập số đã trả, ví dụ một trăm nghìn.
+
+3
+00:00:43,215 --> 00:00:49,131
+Bấm Lưu, hoặc phím F6. Phần còn thiếu được ghi vào công nợ nhà cung cấp.
+
+4
+00:00:49,981 --> 00:00:59,623
+Để theo dõi, vào menu Báo cáo, chọn Báo cáo tổng hợp doanh thu, công nợ. Chọn đối tượng Nhà cung cấp, chọn thời gian rồi bấm Xem báo cáo.
+
+5
+00:01:08,137 --> 00:01:18,541
+Mỗi nhà cung cấp có số phát sinh trong kỳ, số đã thanh toán và số nợ cuối kỳ. Ở đây phiếu hai trăm ba mươi nghìn, đã trả một trăm nghìn, còn nợ một trăm ba mươi nghìn.

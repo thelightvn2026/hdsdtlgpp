@@ -15,6 +15,10 @@ export const sidebar: DefaultTheme.Sidebar = [
         "link": "/bat-dau/co-gi-moi"
       },
       {
+        "text": "Video hướng dẫn",
+        "link": "/bat-dau/video-huong-dan"
+      },
+      {
         "text": "Đăng nhập, đổi chi nhánh, đổi mật khẩu",
         "link": "/bat-dau/dang-nhap"
       },

@@ -1,0 +1,19 @@
+1
+00:00:00,350 --> 00:00:11,730
+Khi đang bán hàng mà khách muốn mua theo hộp, nhưng sản phẩm mới chỉ có đơn vị viên, anh chị có thể thêm đơn vị tính ngay trên phiếu bán. Trước tiên, tìm và thêm sản phẩm vào phiếu như bình thường.
+
+2
+00:00:15,787 --> 00:00:22,894
+Bấm chuột phải vào dòng sản phẩm, chọn Thêm ĐVT. Hoặc bấm nút Thêm ĐVT ở góc dưới màn hình.
+
+3
+00:00:23,744 --> 00:00:35,517
+Hộp thoại hiện các đơn vị đang có. Chọn loại Lớn hơn, chọn đơn vị Hộp, rồi nhập tỉ lệ, ví dụ một hộp bằng mười hai viên. Phần xem trước cho biết đơn vị sẽ được thêm thế nào.
+
+4
+00:00:38,305 --> 00:00:40,509
+Bấm Lưu đơn vị tính.
+
+5
+00:00:41,805 --> 00:00:54,269
+Bây giờ bấm vào ô đơn vị tính trên dòng, chọn Hộp, rồi bấm ra ngoài. Giá bán và tổng tiền tự đổi theo hộp, bằng mười hai lần giá viên. Anh chị nhập số lượng và lưu phiếu như bình thường.

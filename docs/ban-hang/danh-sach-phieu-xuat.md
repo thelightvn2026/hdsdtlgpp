@@ -29,6 +29,8 @@ Tìm lại hóa đơn bán, phiếu trả hàng nhà cung cấp, phiếu xuất 
 
 ## Trên mỗi dòng {#dong}
 
+<VideoHD id="0TgFUOkUgq8" tieu-de="Xóa phiếu bán hàng" thoi-luong="0:59" />
+
 | Mục | Dùng để |
 |---|---|
 | **Xem** | Hộp xem nhanh: thông tin phiếu, các thuốc, tổng tiền; nút **Mở phiếu**, **Xem hóa đơn ĐT** |

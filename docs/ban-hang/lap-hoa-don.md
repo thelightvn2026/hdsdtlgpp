@@ -50,6 +50,8 @@ Muốn có mẫu mới (vd thêm logo, đổi khổ giấy): tạo hoặc sửa 
 
 ## Các bước bán hàng
 
+<VideoHD id="NcdwfKVNxUM" tieu-de="Bán hàng cho khách lẻ" thoi-luong="1:05" />
+
 ### 1. Khách hàng
 
 - Gõ tên hoặc số điện thoại vào ô **Khách hàng** (3). Khách lẻ thì để khách mặc định.

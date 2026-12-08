@@ -19,6 +19,8 @@ routes:
 
 ## Các bước thao tác
 
+<VideoHD id="GBqvf8nbmSk" tieu-de="Thêm đơn vị tính ngay khi bán hàng" thoi-luong="1:02" />
+
 Đầu hộp có thẻ xanh ghi tên sản phẩm và các ĐVT đang có (ĐVT gốc được đánh dấu).
 
 1. **Bước 1**: chọn loại đơn vị mới:

@@ -1,0 +1,27 @@
+1
+00:00:00,350 --> 00:00:06,564
+Phiếu nhập có nhiều cột. Cột nào nhà thuốc không dùng đến, anh chị có thể ẩn đi cho gọn.
+
+2
+00:00:08,573 --> 00:00:17,989
+Cách thứ nhất: bấm nút Chọn cột hiển thị, cạnh nút Thêm sản phẩm mới. Ở đây có các cột Số lô, Hạn dùng, Mã sản phẩm và Số đăng ký.
+
+3
+00:00:18,839 --> 00:00:32,124
+Bỏ tích một cột thì cột đó ẩn đi, cả ở dòng nhập và trong bảng. Ví dụ bỏ tích Hạn dùng, cột Hạn dùng biến mất. Tích lại để hiện lại. Với thuốc, nên luôn hiện Số lô và Hạn dùng.
+
+4
+00:00:39,141 --> 00:00:53,724
+Cách thứ hai dùng cho các cột giá, chiết khấu và thuế. Vào menu Tiện ích, chọn Thiết lập chung. Tìm dòng Ẩn các cột trên phiếu nhập và bấm Sửa. Nếu chưa có dòng này, bấm Thêm cài đặt rồi chọn loại cài đặt đó.
+
+5
+00:00:56,048 --> 00:01:04,190
+Ở ô Giá trị, tích chọn các cột muốn ẩn, ví dụ phần trăm chiết khấu và giá trị chiết khấu. Bấm dấu X để đóng danh sách.
+
+6
+00:01:09,154 --> 00:01:10,858
+Bấm Lưu lại.
+
+7
+00:01:13,365 --> 00:01:21,067
+Mở lại phiếu nhập: hai cột chiết khấu đã được ẩn. Muốn hiện lại, anh chị vào cài đặt này và bỏ tích cột đó.

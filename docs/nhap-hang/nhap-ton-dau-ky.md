@@ -20,6 +20,8 @@ Làm xong, phần mềm tạo một phiếu nhập mã **NTKxxxxx**, nhà cung c
 
 ## Các bước thao tác
 
+<VideoHD id="LrdCyEJW_Gw" tieu-de="Nhập tồn đầu kỳ" thoi-luong="1:27" />
+
 ### 1. Chọn danh mục và ngày
 
 Ở cột bên trái:

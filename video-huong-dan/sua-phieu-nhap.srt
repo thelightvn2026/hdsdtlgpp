@@ -1,0 +1,19 @@
+1
+00:00:00,350 --> 00:00:10,278
+Khi lỡ nhập sai giá, số lô, hạn dùng hoặc số lượng, anh chị không cần xóa phiếu mà có thể sửa lại. Vào menu Tạo phiếu, chọn Danh sách phiếu nhập.
+
+2
+00:00:11,128 --> 00:00:22,497
+Chọn ngày nhập, nhà cung cấp. Nếu không nhớ phiếu nào, gõ tên sản phẩm bị sai vào ô Sản phẩm trong phiếu, rồi bấm Tìm kiếm. Danh sách chỉ còn các phiếu có sản phẩm đó.
+
+3
+00:00:34,240 --> 00:00:45,299
+Bấm Xem để mở phiếu và kiểm tra. Ở đây dòng lô PX hai năm không hai bị nhập giá một nghìn hai trăm năm mươi, trong khi giá đúng là một nghìn hai trăm. Bấm Sửa phiếu.
+
+4
+00:00:50,588 --> 00:01:02,599
+Phiếu mở ở chế độ Đang xem. Bấm nút Sửa phiếu ở góc trên. Sau đó bấm vào ô cần sửa, nhập giá đúng rồi bấm Enter. Thành tiền và tổng tiền được tính lại.
+
+5
+00:01:03,449 --> 00:01:07,284
+Bấm Lưu, hoặc phím F6, để lưu lại phiếu.

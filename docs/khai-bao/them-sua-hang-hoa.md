@@ -42,6 +42,8 @@ Form này cũng mở được từ: Phiếu nhập, Nhập tồn đầu kỳ, D�
 
 ### 2. Đơn vị tính và giá {#don-vi-tinh}
 
+<VideoHD id="DHGnIYbICvo" tieu-de="Thêm nhiều đơn vị tính cho sản phẩm (Viên, Vỉ, Hộp)" thoi-luong="1:11" />
+
 Dòng đầu tiên là **ĐVT gốc** (đơn vị nhỏ nhất, tỉ lệ = 1), ví dụ **Viên**.
 
 1. Ở dòng đầu, chọn ĐVT gốc và nhập **Giá nhập**, **Giá bán lẻ**, **Giá bán buôn**.

@@ -1,0 +1,15 @@
+1
+00:00:00,350 --> 00:00:05,983
+Để xóa một phiếu nhập bị lập sai, anh chị vào menu Tạo phiếu, chọn Danh sách phiếu nhập.
+
+2
+00:00:10,744 --> 00:00:20,148
+Ở cột lọc bên trái, chọn ngày nhập và nhà cung cấp, rồi bấm Tìm kiếm. Kiểm tra lại ngày, nhà cung cấp và số tiền để chắc chắn đúng phiếu cần xóa.
+
+3
+00:00:28,489 --> 00:00:36,691
+Bấm nút Xóa ở đầu dòng. Phần mềm hỏi lại, anh chị bấm Đồng ý. Phiếu bị xóa và số hàng của phiếu được trừ khỏi kho.
+
+4
+00:00:44,802 --> 00:00:55,218
+Lưu ý: nếu sản phẩm trong phiếu nhập đã được bán, phần mềm sẽ không cho xóa phiếu. Khi đó anh chị cần xóa các phiếu bán của sản phẩm đó trước, rồi mới xóa được phiếu nhập.

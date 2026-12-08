@@ -1,0 +1,43 @@
+1
+00:00:00,350 --> 00:00:08,230
+Với các bệnh hay gặp, anh chị có thể soạn sẵn đơn thuốc mẫu để bán nhanh. Trước tiên vào Khai báo, chọn Danh mục đơn thuốc.
+
+2
+00:00:12,687 --> 00:00:20,389
+Bấm Thêm đơn thuốc. Mã vạch đơn được tạo sẵn. Gõ tên đơn, ví dụ Cảm cúm người lớn ba ngày.
+
+3
+00:00:24,936 --> 00:00:33,400
+Ở ô tìm thuốc, gõ tên hoặc mã vạch và chọn thuốc. Bấm vào ô số lượng để sửa, rồi bấm vào ô cách dùng để ghi hướng dẫn.
+
+4
+00:00:38,279 --> 00:00:43,707
+Thêm lần lượt các thuốc khác trong đơn. Tổng tiền của đơn được tính ở góc dưới.
+
+5
+00:00:55,735 --> 00:00:59,746
+Bấm Lưu lại. Đơn mẫu xuất hiện trong danh sách.
+
+6
+00:01:04,592 --> 00:01:08,046
+Khi bán hàng, anh chị bấm menu Bán hàng.
+
+7
+00:01:08,896 --> 00:01:15,148
+Ở màn bán hàng, bấm nút Chọn đơn mẫu, biểu tượng hai ô vuông chồng nhau, cạnh nút Bán theo đơn.
+
+8
+00:01:17,602 --> 00:01:24,673
+Danh sách đơn mẫu hiện ra. Có thể gõ tên đơn để tìm. Bấm Chọn ở đơn cần bán.
+
+9
+00:01:25,523 --> 00:01:34,915
+Tab Chi tiết đơn hiện các thuốc, số lượng và cách dùng. Nếu khách mua nhiều đơn, sửa ô Số lượng đơn. Bấm Áp dụng vào phiếu.
+
+10
+00:01:38,309 --> 00:01:44,287
+Toàn bộ thuốc được đưa vào phiếu bán, phần mềm tự chọn lô có hạn dùng gần nhất và điền sẵn chỉ dẫn.
+
+11
+00:01:45,137 --> 00:01:51,684
+Kiểm tra lại rồi bấm Lưu, hoặc phím F6. Hàng được trừ khỏi kho như phiếu bán bình thường.

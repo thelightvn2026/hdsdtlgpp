@@ -18,6 +18,8 @@ Hộp **Đơn thuốc** có 2 tab: **1. Đơn thuốc giấy** và **2. Đơn th
 
 ## Đơn thuốc giấy {#don-giay}
 
+<VideoHD id="hCOQAgACCm4" tieu-de="Bán thuốc kê đơn theo đơn bác sĩ (đơn giấy)" thoi-luong="1:39" />
+
 1. Chọn **Bác sĩ kê đơn** (nút **+** để thêm bác sĩ mới).
 2. Nhập **Chẩn đoán – ghi chú**.
 3. **Ảnh đơn thuốc** (tối đa 1 MB): tải ảnh chụp đơn. Bấm ảnh nhỏ để xem to (phóng to, xoay). **Xóa ảnh** nếu chọn nhầm.
@@ -30,6 +32,8 @@ Hộp **Đơn thuốc** có 2 tab: **1. Đơn thuốc giấy** và **2. Đơn th
 Sau khi lưu, trên bảng thuốc có dòng tóm tắt (bác sĩ, mã đơn, "Có ảnh"); bấm vào để mở lại hộp.
 
 ## Đơn thuốc quốc gia {#don-quoc-gia}
+
+<VideoHD id="fv1yCxjj9l4" tieu-de="Bán thuốc theo đơn thuốc điện tử (đơn quốc gia)" thoi-luong="1:21" />
 
 <span class="the the--dqg">Tài khoản liên thông DQG</span>
 

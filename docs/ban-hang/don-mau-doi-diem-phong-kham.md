@@ -16,6 +16,8 @@ Ba hộp phụ ở màn [Bán hàng](/ban-hang/lap-hoa-don), mở bằng các n�
 
 ## Chọn đơn mẫu {#don-mau}
 
+<VideoHD id="X8bKA_73Dqo" tieu-de="Tạo và bán đơn thuốc mẫu" thoi-luong="1:52" />
+
 Nút có biểu tượng **2 tờ giấy**. Dùng để đưa nhanh cả một [đơn thuốc mẫu](/khai-bao/don-thuoc-mau) vào hóa đơn.
 
 1. Tab **1**: tìm đơn mẫu theo mã hoặc tên → **Chọn**.

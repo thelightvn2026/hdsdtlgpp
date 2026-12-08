@@ -1,0 +1,23 @@
+1
+00:00:00,350 --> 00:00:10,540
+Một sản phẩm có thể bán theo viên, theo vỉ hoặc theo hộp. Để thêm đơn vị tính, anh chị vào Khai báo, Danh mục sản phẩm, rồi bấm Sửa ở sản phẩm cần thêm.
+
+2
+00:00:13,699 --> 00:00:20,329
+Kéo xuống phần Đơn vị tính và giá. Dòng đầu tiên là đơn vị tính gốc, là đơn vị nhỏ nhất.
+
+3
+00:00:21,179 --> 00:00:31,238
+Bấm Thêm đơn vị lớn hơn. Ở dòng mới, bấm vào ô Đơn vị tính và chọn Vỉ. Sau đó nhập tỉ lệ quy đổi: một vỉ bằng mười viên.
+
+4
+00:00:36,122 --> 00:00:46,205
+Làm tương tự để thêm Hộp, với tỉ lệ một hộp bằng một trăm viên. Tỉ lệ luôn tính theo đơn vị gốc. Dòng Quy đổi bên dưới giúp anh chị kiểm tra lại.
+
+5
+00:00:52,463 --> 00:00:59,701
+Giá nhập và giá bán của đơn vị lớn được tính sẵn theo tỉ lệ. Anh chị có thể sửa lại nếu bán theo giá khác.
+
+6
+00:01:00,551 --> 00:01:09,789
+Bấm Lưu và đóng. Từ giờ, khi nhập hàng hoặc bán hàng, anh chị chọn được Viên, Vỉ hoặc Hộp cho sản phẩm này, và tồn kho tự quy đổi.

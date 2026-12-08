@@ -1,0 +1,31 @@
+1
+00:00:00,350 --> 00:00:05,400
+Khi nhập hàng từ nhà cung cấp, anh chị bấm menu Nhập hàng để mở phiếu nhập mới.
+
+2
+00:00:06,987 --> 00:00:20,379
+Chọn nhà cung cấp, gõ vài chữ để lọc nhanh. Chưa có thì bấm Thêm nhà cung cấp mới ở cuối danh sách. Ghi số hóa đơn để sau này đối chiếu. Ngày nhập và hình thức thanh toán có sẵn, sửa nếu cần.
+
+3
+00:00:21,229 --> 00:00:34,252
+Ở ô tìm sản phẩm, gõ tên, mã vạch hoặc số đăng ký rồi chọn đúng thuốc. Con trỏ nhảy sang ô số lô. Nhập số lô, hạn dùng, số lượng và giá nhập, bấm Tab để sang ô tiếp theo.
+
+4
+00:00:41,052 --> 00:00:48,028
+Bấm Enter ở ô giá nhập để thêm dòng vào phiếu. Con trỏ quay về ô tìm để nhập mặt hàng tiếp theo.
+
+5
+00:01:00,690 --> 00:01:06,094
+Các ô gạch chân trong bảng sửa được ngay. Biểu tượng thùng rác để xóa dòng.
+
+6
+00:01:08,728 --> 00:01:19,097
+Chân trang tự cộng tổng tiền. Ô Tiền thanh toán là số tiền đã trả nhà cung cấp, phần còn thiếu thành công nợ. Tích Giá đã có VAT nếu giá nhập đã gồm thuế.
+
+7
+00:01:19,947 --> 00:01:23,449
+Kiểm tra lại rồi bấm Lưu, hoặc phím F6.
+
+8
+00:01:24,551 --> 00:01:32,431
+Lưu xong, hàng vào tồn kho ngay và phiếu được gửi lên Dược quốc gia. Phiếu nằm ở Danh sách phiếu nhập để xem lại hoặc in.

@@ -5,6 +5,7 @@ import Anh from './components/Anh.vue'
 import MoMenu from './components/MoMenu.vue'
 import HelpRedirect from './components/HelpRedirect.vue'
 import ChatBox from './components/ChatBox.vue'
+import VideoHD from './components/VideoHD.vue'
 import './custom.css'
 
 const KHOA_NHUNG = 'hdsd-nhung'
@@ -28,6 +29,7 @@ export default {
     app.component('MoMenu', MoMenu)
     app.component('HelpRedirect', HelpRedirect)
     app.component('ChatBox', ChatBox)
+    app.component('VideoHD', VideoHD)
     if (typeof window !== 'undefined') {
       capNhatCheDoNhung()
       router.onAfterRouteChange = () => capNhatCheDoNhung()

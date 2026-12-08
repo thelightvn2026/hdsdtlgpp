@@ -11,6 +11,7 @@ export const nhom = [
     trang: [
       { slug: 'gioi-thieu', ten: 'Giới thiệu phần mềm' },
       { slug: 'co-gi-moi', ten: 'Có gì mới trong bản này' },
+      { slug: 'video-huong-dan', ten: 'Video hướng dẫn' },
       { slug: 'dang-nhap', ten: 'Đăng nhập, đổi chi nhánh, đổi mật khẩu', routes: ['/login', 'hop:tai-khoan'] },
       { slug: 'giao-dien-chung', ten: 'Giao diện chung', routes: ['/#trang-chu', '/access#khong-co-quyen'] },
       { slug: 'phim-tat', ten: 'Phím tắt' }

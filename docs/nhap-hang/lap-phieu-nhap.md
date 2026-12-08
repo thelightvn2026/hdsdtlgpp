@@ -19,6 +19,8 @@ Ghi hàng mua về từ nhà cung cấp: thuốc gì, số lô, hạn dùng, s�
 
 ## Các bước thao tác
 
+<VideoHD id="YOyTJp6YpQ4" tieu-de="Lập phiếu nhập hàng" thoi-luong="1:42" />
+
 ### 1. Thông tin phiếu
 
 | Ô | Ghi chú |
@@ -54,6 +56,8 @@ Các nút cạnh khung:
 
 ### 3. Sửa trong bảng
 
+<VideoHD id="gVVWqe3XTxk" tieu-de="Ẩn, hiện cột trên phiếu nhập" thoi-luong="1:26" />
+
 - Các ô **gạch chân xanh** (1) sửa được ngay trong bảng: ĐVT, số lô, hạn dùng, số lượng, giá nhập, giá bán lẻ, %CK, %VAT. Bấm vào ô, sửa, <kbd>Enter</kbd>.
 - Chữ **(Chọn)** cạnh tên thuốc đánh dấu dòng đang chọn.
 - **Chuột phải** vào dòng (2): **Thêm ĐVT** (xem [Thêm đơn vị tính](/kho/them-don-vi-tinh)), **Sửa sản phẩm**, **Xem tồn các kho**.
@@ -62,6 +66,8 @@ Các nút cạnh khung:
 <Anh src="/anh/nhap-hang/phieu-nhap-buoc-3.jpg" alt="Bước 3: (1) dòng hàng sửa được trong bảng, (2) menu chuột phải, (3) xóa dòng" />
 
 ### 4. Chân trang và lưu
+
+<VideoHD id="2NVrYvxecTI" tieu-de="Nhập hàng nợ nhà cung cấp, trả trước một phần" thoi-luong="1:20" />
 
 Chân trang luôn nằm dưới đáy màn hình:
 
@@ -79,6 +85,8 @@ Các nút khác: **Nhập từ HĐĐT** (chỉ với phiếu mới, xem [Nhập 
 
 
 ## Xem và sửa phiếu đã lưu {#sua-phieu}
+
+<VideoHD id="6f2ee2co6AE" tieu-de="Sửa phiếu nhập đã lưu" thoi-luong="1:10" />
 
 Mở phiếu từ [Danh sách phiếu nhập](/nhap-hang/danh-sach-phieu-nhap). Đầu trang có nhãn trạng thái:
 

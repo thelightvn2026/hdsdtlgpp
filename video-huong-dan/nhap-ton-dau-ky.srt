@@ -1,0 +1,27 @@
+1
+00:00:00,350 --> 00:00:07,197
+Khi mới dùng phần mềm, để nhập hàng đang có sẵn trên kệ, anh chị vào menu Tạo phiếu, chọn Nhập tồn đầu kỳ.
+
+2
+00:00:10,850 --> 00:00:15,947
+Gõ tên thuốc, mã vạch hoặc số đăng ký vào ô tìm kiếm, rồi bấm Enter.
+
+3
+00:00:17,315 --> 00:00:33,088
+Ở dòng sản phẩm, bấm vào ô Số lô để nhập. Hạn dùng gõ liền tám số ngày tháng năm. Tiếp theo là số lượng theo đơn vị tính, giá nhập và giá bán lẻ. Bấm Tab để sang ô kế tiếp. Số đã nhập được tự lưu tạm.
+
+4
+00:00:33,938 --> 00:00:44,461
+Nếu tìm không thấy sản phẩm, bấm Thêm sản phẩm mới. Nhập thông tin chính và phần Tồn đầu kỳ gồm đơn vị tính, số lô, hạn dùng, số lượng, rồi bấm Lưu.
+
+5
+00:00:45,311 --> 00:00:50,846
+Tích Chỉ xem sản phẩm đã nhập để kiểm tra lại. Dòng nào nhầm thì bấm Xóa.
+
+6
+00:00:54,193 --> 00:00:57,909
+Cuối cùng bấm Chuyển vào tồn kho, rồi bấm Đồng ý.
+
+7
+00:01:00,828 --> 00:01:09,863
+Phần mềm báo nhập tồn đầu thành công và tạo một phiếu nhập tồn đầu. Anh chị kiểm tra phiếu ở Danh sách phiếu nhập và kiểm tra tồn kho trước khi bắt đầu bán hàng.

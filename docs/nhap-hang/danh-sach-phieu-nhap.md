@@ -62,7 +62,9 @@ Nút chỉ tính các phiếu trên **trang đang xem**. Nhiều trang thì chuy
 
 ## Xóa phiếu {#xoa}
 
-Bấm **Xóa** trên dòng › xác nhận. Cần có quyền xóa. Hàng của phiếu bị trừ khỏi tồn kho.
+<VideoHD id="91FumGkef1E" tieu-de="Xóa phiếu nhập" thoi-luong="0:56" />
+
+Bấm **Xóa** trên dòng › xác nhận. Cần có quyền xóa. Hàng của phiếu bị trừ khỏi tồn kho. Phiếu đã có hàng **bán ra** thì không xóa được.
 
 ## Nút khác
 

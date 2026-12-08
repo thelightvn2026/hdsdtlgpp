@@ -339,6 +339,11 @@ function moLink(e: MouseEvent) {
   const href = a.getAttribute('href') || ''
   if (href.startsWith('tel:')) return
   e.preventDefault()
+  // Link ngoài (video YouTube): mở thẳng tab mới
+  if (/^https?:\/\//.test(href)) {
+    window.open(href, '_blank', 'noopener')
+    return
+  }
   if (props.trongSite) {
     router.go(withBase(href))
     emit('di')

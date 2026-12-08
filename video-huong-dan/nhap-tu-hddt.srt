@@ -1,0 +1,27 @@
+1
+00:00:00,350 --> 00:00:09,826
+Khi nhập hàng có hóa đơn điện tử, anh chị không cần gõ tay từng dòng. Vào menu Nhập hàng, rồi bấm nút Nhập từ hóa đơn điện tử ở cuối màn hình.
+
+2
+00:00:10,923 --> 00:00:23,851
+Bấm Chọn file hóa đơn XML và chọn file hóa đơn nhà cung cấp gửi. Phần mềm đọc ngay người bán, mã số thuế, số hóa đơn và từng dòng hàng, có cả số lô, hạn dùng, số lượng và đơn giá.
+
+3
+00:00:24,701 --> 00:00:39,510
+Bấm Tiếp: Ghép sản phẩm. Ở mỗi dòng, gõ tên hoặc mã vạch để chọn đúng sản phẩm trong phần mềm và chọn đơn vị tính nhập. Nhà cung cấp chưa có trong danh mục sẽ được tạo tự động theo mã số thuế. Việc ghép này chỉ cần làm một lần.
+
+4
+00:00:48,087 --> 00:00:56,622
+Bấm Tạo phiếu nhập. Toàn bộ dòng hàng được điền sẵn vào phiếu. Anh chị kiểm tra lại rồi bấm Lưu, hoặc phím F6.
+
+5
+00:01:06,801 --> 00:01:19,146
+Nếu chỉ có hóa đơn dạng PDF, anh chị bấm Chọn hóa đơn PDF. Đây là tính năng của gói PRO. Phần mềm tự đọc nội dung hóa đơn PDF giống như file XML.
+
+6
+00:01:24,220 --> 00:01:32,386
+Lần nhập sau, các sản phẩm đã ghép trước đó được phần mềm tự nhớ và ghép sẵn. Anh chị chỉ cần kiểm tra số lượng rồi bấm tiếp.
+
+7
+00:01:37,921 --> 00:01:45,028
+Bấm Tạo phiếu nhập, rồi Lưu là xong. Hàng được cộng vào kho với đúng số lô và hạn dùng trên hóa đơn.

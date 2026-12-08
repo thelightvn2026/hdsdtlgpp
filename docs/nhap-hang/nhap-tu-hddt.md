@@ -12,6 +12,8 @@ routes:
 
 ## Dùng để làm gì
 
+<VideoHD id="MTX3ukJqZCo" tieu-de="Nhập hàng từ hóa đơn điện tử (XML, PDF)" thoi-luong="1:57" />
+
 Nhà cung cấp gửi hóa đơn điện tử kèm file **XML** (hoặc file **PDF** <span class="the the--pro">Bản PRO</span>). Phần mềm đọc file này để lấy sẵn nhà cung cấp, số hóa đơn, từng dòng hàng, số lượng, đơn giá. Bạn chỉ cần **ghép** mỗi dòng hàng với sản phẩm trong phần mềm, rồi tạo phiếu nhập. Không phải gõ tay từng dòng.
 
 Hộp gồm 2 bước, đánh số rõ ở đầu hộp: **1. Dữ liệu hóa đơn** và **2. Ghép sản phẩm**.

@@ -1,0 +1,27 @@
+1
+00:00:00,350 --> 00:00:06,552
+Để bán hàng, anh chị bấm menu Bán hàng. Màn bán hàng mở ở một tab mới.
+
+2
+00:00:07,402 --> 00:00:13,163
+Mỗi tab là một hóa đơn. Bấm dấu cộng để mở thêm hóa đơn cho khách tiếp theo.
+
+3
+00:00:14,013 --> 00:00:20,560
+Khách lẻ được chọn sẵn. Khách quen thì gõ tên hoặc số điện thoại, khách mới bấm dấu cộng để thêm.
+
+4
+00:00:21,410 --> 00:00:32,814
+Gõ tên thuốc hoặc quét mã vạch rồi chọn. Phần mềm tự chọn lô có hạn dùng gần nhất và hiện số tồn. Nhập số lượng, kiểm tra giá bán rồi bấm Enter để thêm vào hóa đơn.
+
+5
+00:00:36,465 --> 00:00:42,084
+Bấm vào ô Chỉ dẫn để ghi cách dùng. Phần này được in trên hóa đơn cho khách.
+
+6
+00:00:44,999 --> 00:00:51,665
+Bấm Tiền thừa, hoặc phím F5. Chọn số tiền khách đưa, phần mềm tính sẵn tiền trả lại khách.
+
+7
+00:00:56,484 --> 00:01:03,114
+Bấm Lưu, hoặc phím F6. Hàng được trừ khỏi kho và dữ liệu tự gửi lên Dược quốc gia.

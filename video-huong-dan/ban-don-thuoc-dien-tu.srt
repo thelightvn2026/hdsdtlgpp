@@ -1,0 +1,23 @@
+1
+00:00:00,350 --> 00:00:07,707
+Hướng dẫn bán thuốc theo đơn thuốc điện tử, hay đơn thuốc quốc gia. Tại màn Bán hàng, bấm nút Bán theo đơn.
+
+2
+00:00:09,266 --> 00:00:12,327
+Chọn tab số hai, Đơn thuốc quốc gia.
+
+3
+00:00:16,588 --> 00:00:32,076
+Nhập hoặc quét mã đơn thuốc in trên đơn, rồi bấm Tìm đơn. Phần mềm lấy về thông tin bệnh nhân, bác sĩ kê đơn, chẩn đoán và danh sách thuốc trên đơn, gồm tên thuốc, số lượng kê và cách dùng. Trong video, thông tin cá nhân đã được làm mờ.
+
+4
+00:00:35,314 --> 00:00:44,647
+Ở cột Thuốc trong phần mềm, gõ tên thuốc để ghép với thuốc có trong kho, rồi kiểm tra đơn vị tính và số lượng bán. Dòng đã ghép chuyển sang màu xanh.
+
+5
+00:00:53,165 --> 00:01:01,474
+Bấm Áp dụng đơn thuốc. Thuốc được đưa vào phiếu cùng cách dùng. Mã đơn, bác sĩ và chẩn đoán được ghi kèm phiếu.
+
+6
+00:01:09,895 --> 00:01:19,787
+Nếu muốn xuất hóa đơn điện tử từ máy tính tiền, tích chọn Tạo hóa đơn điện tử. Cuối cùng bấm Lưu F sáu, hoặc Lưu và In F bảy nếu cần in hóa đơn.

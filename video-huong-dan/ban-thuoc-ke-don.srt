@@ -1,0 +1,27 @@
+1
+00:00:00,350 --> 00:00:16,171
+Hướng dẫn bán thuốc kê đơn theo đơn bác sĩ, loại đơn giấy, không phải đơn thuốc điện tử. Tại màn Bán hàng, gõ tên hoặc số điện thoại vào ô Khách hàng để chọn. Nếu khách chưa có, bấm dấu cộng bên cạnh, nhập họ tên, số điện thoại rồi bấm Lưu lại.
+
+2
+00:00:21,514 --> 00:00:27,444
+Tiếp theo, gõ tên hoặc quét mã vạch thuốc trong đơn, chọn thuốc, nhập số lượng rồi bấm Enter.
+
+3
+00:00:32,418 --> 00:00:38,668
+Làm lần lượt cho đến hết các thuốc trong đơn. Thuốc kê đơn có ghi chú ngay trong ô tìm kiếm.
+
+4
+00:00:47,242 --> 00:00:56,408
+Sau đó bấm nút Bán theo đơn. Tab Đơn thuốc giấy dùng cho đơn bác sĩ viết tay hoặc in. Tab Đơn thuốc quốc gia dùng cho đơn điện tử.
+
+5
+00:00:58,137 --> 00:01:09,934
+Chọn bác sĩ kê đơn. Nếu chưa có, bấm dấu cộng, nhập tên bác sĩ, khoa, tên và địa chỉ cơ sở khám chữa bệnh, rồi bấm Lưu lại. Bác sĩ mới được chọn sẵn.
+
+6
+00:01:17,121 --> 00:01:25,121
+Nhập chẩn đoán, rồi bấm Chọn ảnh đơn thuốc để lưu lại ảnh chụp đơn, tối đa một mê ga bai. Bấm vào ảnh để xem to.
+
+7
+00:01:28,486 --> 00:01:36,224
+Bấm Lưu để ghi thông tin đơn vào phiếu. Cuối cùng bấm Lưu F sáu, hoặc Lưu và In F bảy nếu cần in hóa đơn.

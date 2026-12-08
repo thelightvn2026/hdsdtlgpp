@@ -72,7 +72,7 @@ function mdBlock(lines: string[], maxChars = 420): string {
   }
   for (const raw of lines) {
     const line = raw.trim()
-    if (!line || line.startsWith('<Anh') || line.startsWith('<MoMenu') || line.startsWith('<!--') || line.startsWith(':::') || line.startsWith('|') || line.startsWith('<span id=')) {
+    if (!line || line.startsWith('<Anh') || line.startsWith('<VideoHD') ||line.startsWith('<MoMenu') || line.startsWith('<!--') || line.startsWith(':::') || line.startsWith('|') || line.startsWith('<span id=')) {
       if (!line) closeList()
       continue
     }
@@ -106,6 +106,21 @@ function tieuDe(line: string): { text: string; id: string } {
   if (m) return { text: m[1].trim(), id: m[2] }
   const text = line.replace(/^#+\s*/, '').trim()
   return { text, id: slugify(text) }
+}
+
+// Dòng <VideoHD id="..." tieu-de="..." thoi-luong="..." /> trong trang → link "Xem video" kèm câu trả lời
+function videoTrong(lines: string[]): string {
+  const ds: string[] = []
+  for (const l of lines) {
+    const m = l.trim().match(/^<VideoHD\s([^>]*)\/?>/)
+    if (!m) continue
+    const thuoc = (k: string) => (m[1].match(new RegExp(k + '="([^"]*)"')) || [])[1] || ''
+    const id = thuoc('id')
+    if (!/^[\w-]{6,20}$/.test(id)) continue
+    const tg = thuoc('thoi-luong')
+    ds.push(`<p class="cb-video">🎬 <a href="https://youtu.be/${id}">Xem video: ${thuoc('tieu-de')}${tg ? ' (' + tg + ')' : ''}</a></p>`)
+  }
+  return ds.join('')
 }
 
 export function buildHoiDap(pages: Page[]): HoiDap[] {
@@ -163,12 +178,12 @@ export function buildHoiDap(pages: Page[]): HoiDap[] {
       }
       if (/^(phím tắt|dùng để làm gì)$/i.test(s.text)) {
         if (/dùng để làm gì/i.test(s.text)) {
-          list.push({ id: 'trang-' + slugify(p.url), loai: 'trang', q: tenTrang, a: mdBlock(s.lines), url: pageUrl, trang: tenTrang, khac: khacTrang, routes })
+          list.push({ id: 'trang-' + slugify(p.url), loai: 'trang', q: tenTrang, a: mdBlock(s.lines) + videoTrong(lines), url: pageUrl, trang: tenTrang, khac: khacTrang, routes })
         }
         continue
       }
       // Trang "Có gì mới": Trợ lý hiện đủ danh sách, không cắt ngắn
-      const a = mdBlock(s.lines, pageUrl.startsWith('/bat-dau/co-gi-moi') ? 4000 : 420)
+      const a = mdBlock(s.lines, pageUrl.startsWith('/bat-dau/co-gi-moi') ? 4000 : 420) + videoTrong(s.lines)
       if (!stripTags(a)) continue
       // Mục kiểu "1. Khách hàng", "Bước 2: Ghép sản phẩm" → ghi kèm tên trang cho dễ hiểu
       const goc = s.text.replace(/^(\d+\.\s*|Bước\s*\d+\s*:\s*)/i, '')
@@ -179,7 +194,7 @@ export function buildHoiDap(pages: Page[]): HoiDap[] {
     // Trang không có mục "Dùng để làm gì": dùng đoạn đầu trang
     if (!laTrangHoiDap && !list.some((x) => x.loai === 'trang' && x.url === pageUrl)) {
       const dau = secs[0]?.lines.filter((l) => !l.startsWith('#')) || []
-      const a = mdBlock(dau)
+      const a = mdBlock(dau) + videoTrong(lines)
       if (stripTags(a)) list.push({ id: 'trang-' + slugify(p.url), loai: 'trang', q: tenTrang, a, url: pageUrl, trang: tenTrang, khac: khacTrang, routes })
     }
   }

@@ -1,0 +1,15 @@
+1
+00:00:00,350 --> 00:00:06,209
+Để xóa một phiếu bán hàng bị lập sai, anh chị vào menu Tạo phiếu, chọn Danh sách phiếu xuất.
+
+2
+00:00:10,893 --> 00:00:24,738
+Chọn ngày bán ở cột lọc bên trái. Anh chị có thể gõ số phiếu, tên khách hàng ở ô tìm phía trên, hoặc gõ tên sản phẩm vào ô Sản phẩm trong phiếu, rồi bấm Tìm kiếm. Kiểm tra lại số phiếu, khách hàng và số tiền.
+
+3
+00:00:27,741 --> 00:00:36,967
+Bấm nút Xóa ở đầu dòng, rồi bấm Đồng ý. Phiếu bị xóa và số hàng đã bán được cộng trả lại vào kho. Bấm Tìm kiếm lại để làm mới danh sách.
+
+4
+00:00:48,286 --> 00:00:56,000
+Lưu ý: xóa phiếu bán sẽ làm thay đổi doanh thu và tồn kho của ngày đó. Chỉ nên xóa khi phiếu thật sự lập sai.
